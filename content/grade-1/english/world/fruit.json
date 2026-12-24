@@ -1,0 +1,163 @@
+{
+  "id": "g1-eng-fruit",
+  "title": "Các loại quả",
+  "objective": "Nhận biết vài từ chỉ quả",
+  "example": {
+    "text": "Fruit là hoa quả."
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-fruit-001",
+      "type": "choice",
+      "prompt": {
+        "text": "apple",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/banana.svg",
+            "alt": "Quả chuối"
+          },
+          {
+            "id": "o1",
+            "image": "img/apple.svg",
+            "alt": "Quả táo"
+          },
+          {
+            "id": "o2",
+            "image": "img/grapes.svg",
+            "alt": "Chùm nho"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-fruit-002",
+      "type": "choice",
+      "prompt": {
+        "text": "banana",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/mango.svg",
+            "alt": "Quả xoài"
+          },
+          {
+            "id": "o1",
+            "image": "img/orange.svg",
+            "alt": "Quả cam"
+          },
+          {
+            "id": "o2",
+            "image": "img/banana.svg",
+            "alt": "Quả chuối"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-eng-fruit-003",
+      "type": "choice",
+      "prompt": {
+        "text": "mango",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/apple.svg",
+            "alt": "Quả táo"
+          },
+          {
+            "id": "o1",
+            "image": "img/mango.svg",
+            "alt": "Quả xoài"
+          },
+          {
+            "id": "o2",
+            "image": "img/watermelon.svg",
+            "alt": "Miếng dưa hấu"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-fruit-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với hình.",
+        "lang": "vi"
+      },
+      "hint": "Nối từ con biết chắc trước.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "orange"
+          },
+          {
+            "id": "l1",
+            "text": "grapes"
+          },
+          {
+            "id": "l2",
+            "text": "watermelon"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/grapes.svg",
+            "alt": "Chùm nho"
+          },
+          {
+            "id": "r2",
+            "image": "img/watermelon.svg",
+            "alt": "Miếng dưa hấu"
+          },
+          {
+            "id": "r0",
+            "image": "img/orange.svg",
+            "alt": "Quả cam"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-fruit-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Nói tên một quả con thích bằng tiếng Anh.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con nói “I like …”", "Con nói rõ tên quả"]
+      }
+    }
+  ]
+}

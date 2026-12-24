@@ -1,0 +1,163 @@
+{
+  "id": "g1-eng-toys",
+  "title": "Đồ chơi",
+  "objective": "Nhận biết vài từ chỉ đồ chơi",
+  "example": {
+    "text": "Toy là đồ chơi."
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-toys-001",
+      "type": "choice",
+      "prompt": {
+        "text": "kite",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/car.svg",
+            "alt": "Ô tô đồ chơi"
+          },
+          {
+            "id": "o1",
+            "image": "img/kite.svg",
+            "alt": "Cái diều"
+          },
+          {
+            "id": "o2",
+            "image": "img/doll.svg",
+            "alt": "Búp bê"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-toys-002",
+      "type": "choice",
+      "prompt": {
+        "text": "teddy bear",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/robot.svg",
+            "alt": "Rô-bốt"
+          },
+          {
+            "id": "o1",
+            "image": "img/ball.svg",
+            "alt": "Quả bóng"
+          },
+          {
+            "id": "o2",
+            "image": "img/teddy.svg",
+            "alt": "Gấu bông"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-eng-toys-003",
+      "type": "choice",
+      "prompt": {
+        "text": "doll",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/teddy.svg",
+            "alt": "Gấu bông"
+          },
+          {
+            "id": "o1",
+            "image": "img/doll.svg",
+            "alt": "Búp bê"
+          },
+          {
+            "id": "o2",
+            "image": "img/kite.svg",
+            "alt": "Cái diều"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-toys-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với hình.",
+        "lang": "vi"
+      },
+      "hint": "Nối từ con biết chắc trước.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "car"
+          },
+          {
+            "id": "l1",
+            "text": "robot"
+          },
+          {
+            "id": "l2",
+            "text": "ball"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/robot.svg",
+            "alt": "Rô-bốt"
+          },
+          {
+            "id": "r2",
+            "image": "img/ball.svg",
+            "alt": "Quả bóng"
+          },
+          {
+            "id": "r0",
+            "image": "img/car.svg",
+            "alt": "Ô tô đồ chơi"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-toys-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Cầm một đồ chơi và nói tên nó bằng tiếng Anh.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con nói “This is my …”", "Con nói rõ tên đồ chơi"]
+      }
+    }
+  ]
+}

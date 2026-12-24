@@ -1,0 +1,182 @@
+{
+  "id": "g1-eng-numbers-to-10",
+  "title": "Đếm đến 10",
+  "objective": "Nhận biết các số từ six đến ten",
+  "example": {
+    "text": "Con đã đếm được đến năm bằng tiếng Anh. Giờ mình đếm tiếp nhé.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/balls-5.svg",
+      "alt": "Năm quả bóng"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-numbers-to-10-001",
+      "type": "choice",
+      "prompt": {
+        "text": "six",
+        "lang": "en"
+      },
+      "hint": "Đếm từ one rồi đếm tiếp.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/balls-7.svg",
+            "alt": "Bảy quả bóng"
+          },
+          {
+            "id": "o1",
+            "image": "img/balls-6.svg",
+            "alt": "Sáu quả bóng"
+          },
+          {
+            "id": "o2",
+            "image": "img/balls-9.svg",
+            "alt": "Chín quả bóng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-numbers-to-10-002",
+      "type": "choice",
+      "prompt": {
+        "text": "eight",
+        "lang": "en"
+      },
+      "hint": "Đếm từ one rồi đếm tiếp.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/balls-6.svg",
+            "alt": "Sáu quả bóng"
+          },
+          {
+            "id": "o1",
+            "image": "img/balls-9.svg",
+            "alt": "Chín quả bóng"
+          },
+          {
+            "id": "o2",
+            "image": "img/balls-8.svg",
+            "alt": "Tám quả bóng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-eng-numbers-to-10-003",
+      "type": "choice",
+      "prompt": {
+        "text": "ten",
+        "lang": "en"
+      },
+      "hint": "Đếm từ one rồi đếm tiếp.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/balls-8.svg",
+            "alt": "Tám quả bóng"
+          },
+          {
+            "id": "o1",
+            "image": "img/balls-10.svg",
+            "alt": "Mười quả bóng"
+          },
+          {
+            "id": "o2",
+            "image": "img/balls-7.svg",
+            "alt": "Bảy quả bóng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-numbers-to-10-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với số.",
+        "lang": "vi"
+      },
+      "hint": "Đếm từ one, mỗi từ giơ một ngón tay.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "seven"
+          },
+          {
+            "id": "l1",
+            "text": "nine"
+          },
+          {
+            "id": "l2",
+            "text": "six"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "9"
+          },
+          {
+            "id": "r2",
+            "text": "6"
+          },
+          {
+            "id": "r0",
+            "text": "7"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-numbers-to-10-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp theo thứ tự đếm.",
+        "lang": "vi"
+      },
+      "hint": "Đếm tiếp sau six.",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "nine"
+          },
+          {
+            "id": "i0",
+            "text": "seven"
+          },
+          {
+            "id": "i1",
+            "text": "eight"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "g1-math-front-back",
+  "title": "Trước, sau",
+  "objective": "Nhận biết vị trí trước và sau",
+  "example": {
+    "text": "Khi xếp hàng, con nhìn thấy lưng của bạn đứng trước con."
+  },
+  "exercises": [
+    {
+      "id": "g1-math-front-back-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng ở đâu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-front.svg",
+        "alt": "Cái hộp và quả bóng"
+      },
+      "hint": "Con có nhìn thấy cả quả bóng không?",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Ở sau hộp"
+          },
+          {
+            "id": "o1",
+            "text": "Ở trước hộp"
+          },
+          {
+            "id": "o2",
+            "text": "Ở trên hộp"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-math-front-back-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng ở đâu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-behind.svg",
+        "alt": "Cái hộp và quả bóng"
+      },
+      "hint": "Nhìn xem vật nào đang che vật nào.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Ở trước hộp"
+          },
+          {
+            "id": "o1",
+            "text": "Ở trên hộp"
+          },
+          {
+            "id": "o2",
+            "text": "Ở sau hộp"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-math-front-back-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Các bạn xếp hàng vào cửa. Bạn nào đứng ngay trước con chó?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/queue-door.svg",
+        "alt": "Từ trái sang phải: con chim, con chó, con mèo, cái cửa"
+      },
+      "hint": "Các bạn đang đi vào cửa. Phía trước là phía nào?",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Con chim"
+          },
+          {
+            "id": "o1",
+            "text": "Con mèo"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-math-front-back-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Các bạn xếp hàng vào cửa. Bạn nào đứng ngay sau con chó?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/queue-door.svg",
+        "alt": "Từ trái sang phải: con chim, con chó, con mèo, cái cửa"
+      },
+      "hint": "Các bạn đang đi vào cửa. Phía trước là phía nào?",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Con mèo"
+          },
+          {
+            "id": "o1",
+            "text": "Con chim"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-math-front-back-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Chọn hình quả bóng ở sau cái hộp.",
+        "lang": "vi"
+      },
+      "hint": "Con nhìn xem vật nào che vật nào.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/pos-front.svg",
+            "alt": "Hình thứ nhất"
+          },
+          {
+            "id": "o1",
+            "image": "img/pos-behind.svg",
+            "alt": "Hình thứ hai"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    }
+  ]
+}

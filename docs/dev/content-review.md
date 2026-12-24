@@ -88,6 +88,47 @@ Ví dụ: 2 chục và 3 đơn vị là số 23.
    - 20 · 50 · 90
    - Gợi ý: Đếm: mười, hai mươi, ba mươi.
 
+### [ ] Số và phép tính: Đếm đến 100
+
+Mục tiêu: Đếm các số từ 21 đến 100.
+Ví dụ: 2 bó chục và 6 que rời là 26 que tính. _(Tranh img/sticks-26.svg: Các bó que tính, mỗi bó 10 que, và vài que rời)_
+
+1. Có tất cả bao nhiêu que tính? _(Tranh img/sticks-34.svg: Các bó que tính, mỗi bó 10 que, và vài que rời)_
+   - 43 / 7 / **34**
+   - Gợi ý: Đếm các bó chục trước, rồi đếm que rời.
+2. Đếm bó và que rời, rồi điền số. _(Tranh img/sticks-52.svg: Các bó que tính, mỗi bó 10 que, và vài que rời)_
+   - **5** chục; **2** que rời; Tất cả: **52** que
+   - Gợi ý: Mỗi bó có 10 que.
+3. Đếm tiếp. Điền số còn thiếu.
+   - 57, 58, **59**, 60
+   - Gợi ý: Đếm thành tiếng bắt đầu từ 57.
+4. Đếm tiếp sau 99 là số nào?
+   - 90 / **100** / 98
+   - Gợi ý: Thêm 1 que nữa thì các que rời đủ thành một bó mới.
+5. Xếp các số theo thứ tự đếm.
+   - 39 · 40 · 41
+   - Gợi ý: Số nào con đếm đến trước thì đứng trước.
+
+### [ ] Số và phép tính: Đọc, viết số đến 100
+
+Mục tiêu: Đọc và viết các số từ 21 đến 100.
+Ví dụ: 41 đọc là bốn mươi mốt.
+
+1. Số “năm mươi tư” viết thế nào?
+   - 45 / 504 / **54**
+   - Gợi ý: Viết chữ số chỉ chục trước, rồi đến chữ số chỉ đơn vị.
+2. Số 65 đọc là gì?
+   - sáu mươi năm / **sáu mươi lăm** / năm mươi sáu
+   - Gợi ý: Đứng sau “mươi”, số 5 được đọc khác đi.
+3. Nối số với cách đọc.
+   - 21 → hai mươi mốt; 34 → ba mươi tư; 70 → bảy mươi
+   - Gợi ý: Nhìn chữ số chỉ chục trước.
+4. Viết số: tám mươi lăm.
+   - **85**
+   - Gợi ý: Số này có mấy chục và mấy đơn vị?
+5. Tìm hai số lớn hơn 20 quanh con, đọc rồi viết lại.
+   - Tự kiểm: Con đọc đúng hai số; Con viết hai số ra giấy
+
 ### [ ] Số và phép tính: So sánh số
 
 Mục tiêu: So sánh và xếp thứ tự các số đến 100.
@@ -171,6 +212,27 @@ Ví dụ: Quả bóng này ở dưới cái bàn. _(Tranh img/pos-under.svg: Qu�
 5. Chọn hình quả bóng ở bên phải bàn.
    - **[tranh img/pos-right.svg: Hình thứ nhất]** / [tranh img/pos-under.svg: Hình thứ hai] / [tranh img/pos-left.svg: Hình thứ ba]
    - Gợi ý: Bên phải là phía tay phải của con.
+
+### [ ] Hình học và đo lường: Trước, sau
+
+Mục tiêu: Nhận biết vị trí trước và sau.
+Ví dụ: Khi xếp hàng, con nhìn thấy lưng của bạn đứng trước con.
+
+1. Quả bóng ở đâu? _(Tranh img/pos-front.svg: Cái hộp và quả bóng)_
+   - Ở sau hộp / **Ở trước hộp** / Ở trên hộp
+   - Gợi ý: Con có nhìn thấy cả quả bóng không?
+2. Quả bóng ở đâu? _(Tranh img/pos-behind.svg: Cái hộp và quả bóng)_
+   - Ở trước hộp / Ở trên hộp / **Ở sau hộp**
+   - Gợi ý: Nhìn xem vật nào đang che vật nào.
+3. Các bạn xếp hàng vào cửa. Bạn nào đứng ngay trước con chó? _(Tranh img/queue-door.svg: Từ trái sang phải: con chim, con chó, con mèo, cái cửa)_
+   - Con chim / **Con mèo**
+   - Gợi ý: Các bạn đang đi vào cửa. Phía trước là phía nào?
+4. Các bạn xếp hàng vào cửa. Bạn nào đứng ngay sau con chó? _(Tranh img/queue-door.svg: Từ trái sang phải: con chim, con chó, con mèo, cái cửa)_
+   - Con mèo / **Con chim**
+   - Gợi ý: Các bạn đang đi vào cửa. Phía trước là phía nào?
+5. Chọn hình quả bóng ở sau cái hộp.
+   - [tranh img/pos-front.svg: Hình thứ nhất] / **[tranh img/pos-behind.svg: Hình thứ hai]**
+   - Gợi ý: Con nhìn xem vật nào che vật nào.
 
 ### [ ] Hình học và đo lường: Hình phẳng và khối
 
@@ -423,6 +485,26 @@ Ví dụ: This is a book: đây là quyển sách. _(Tranh img/book.svg: Quyển
    - **Mở sách ra** / Đứng lên / Gấp sách lại
    - Gợi ý: Open là mở.
 
+### [ ] Em và trường học: Tên chữ cái
+
+Mục tiêu: Nghe tên chữ cái tiếng Anh và nhận ra chữ.
+Ví dụ: Chữ M in hoa và chữ m thường là cùng một chữ. Chạm loa để nghe tên chữ.
+
+1. B
+   - d / **b** / p
+   - Gợi ý: Tìm chữ thường của chữ in hoa trên đề.
+2. D
+   - b / p / **d**
+   - Gợi ý: Chữ thường này có bụng quay về bên trái.
+3. Nối chữ in hoa với chữ thường.
+   - A → a; E → e; G → g
+   - Gợi ý: Đọc tên từng chữ in hoa.
+4. Xếp theo thứ tự bảng chữ cái tiếng Anh.
+   - a · b · c
+   - Gợi ý: Hát bài ABC từ đầu.
+5. Chỉ vào chữ trong sách và đọc tên chữ bằng tiếng Anh.
+   - Tự kiểm: Con đọc được tên ba chữ; Người thân nghe con đọc
+
 ### [ ] Em và gia đình: Người thân
 
 Mục tiêu: Nhận biết từ chỉ người thân.
@@ -485,6 +567,108 @@ Ví dụ: “cat” bắt đầu bằng chữ c. _(Tranh img/cat.svg: Con mèo)_
 5. Từ nào bắt đầu bằng chữ b?
    - cat / dog / **book**
    - Gợi ý: Nhìn chữ đầu tiên.
+
+### [ ] Em và thế giới quanh em: Đếm đến 10
+
+Mục tiêu: Nhận biết các số từ six đến ten.
+Ví dụ: Con đã đếm được đến năm bằng tiếng Anh. Giờ mình đếm tiếp nhé. _(Tranh img/balls-5.svg: Năm quả bóng)_
+
+1. six
+   - [tranh img/balls-7.svg: Bảy quả bóng] / **[tranh img/balls-6.svg: Sáu quả bóng]** / [tranh img/balls-9.svg: Chín quả bóng]
+   - Gợi ý: Đếm từ one rồi đếm tiếp.
+2. eight
+   - [tranh img/balls-6.svg: Sáu quả bóng] / [tranh img/balls-9.svg: Chín quả bóng] / **[tranh img/balls-8.svg: Tám quả bóng]**
+   - Gợi ý: Đếm từ one rồi đếm tiếp.
+3. ten
+   - [tranh img/balls-8.svg: Tám quả bóng] / **[tranh img/balls-10.svg: Mười quả bóng]** / [tranh img/balls-7.svg: Bảy quả bóng]
+   - Gợi ý: Đếm từ one rồi đếm tiếp.
+4. Nối từ với số.
+   - seven → 7; nine → 9; six → 6
+   - Gợi ý: Đếm từ one, mỗi từ giơ một ngón tay.
+5. Xếp theo thứ tự đếm.
+   - seven · eight · nine
+   - Gợi ý: Đếm tiếp sau six.
+
+### [ ] Em và thế giới quanh em: Màu sắc
+
+Mục tiêu: Nhận biết red, blue, yellow, green.
+Ví dụ: Pink là màu hồng. _(Tranh img/colour-pink.svg: Màu hồng)_
+
+1. red
+   - [tranh img/colour-blue.svg: Màu xanh dương] / **[tranh img/colour-red.svg: Màu đỏ]** / [tranh img/colour-yellow.svg: Màu vàng]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+2. blue
+   - [tranh img/colour-green.svg: Màu xanh lá] / [tranh img/colour-yellow.svg: Màu vàng] / **[tranh img/colour-blue.svg: Màu xanh dương]**
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+3. yellow
+   - [tranh img/colour-red.svg: Màu đỏ] / **[tranh img/colour-yellow.svg: Màu vàng]** / [tranh img/colour-green.svg: Màu xanh lá]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+4. Nối từ với màu.
+   - green → [tranh img/colour-green.svg: Màu xanh lá]; red → [tranh img/colour-red.svg: Màu đỏ]; blue → [tranh img/colour-blue.svg: Màu xanh dương]
+   - Gợi ý: Nối từ con biết chắc trước.
+5. Quả bóng trong hình màu gì? _(Tranh img/ball.svg: Quả bóng)_
+   - blue / green / **red**
+   - Gợi ý: Nhìn màu quả bóng, rồi nói thầm tên màu bằng tiếng Anh.
+
+### [ ] Em và thế giới quanh em: Đồ chơi
+
+Mục tiêu: Nhận biết vài từ chỉ đồ chơi.
+Ví dụ: Toy là đồ chơi.
+
+1. kite
+   - [tranh img/car.svg: Ô tô đồ chơi] / **[tranh img/kite.svg: Cái diều]** / [tranh img/doll.svg: Búp bê]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+2. teddy bear
+   - [tranh img/robot.svg: Rô-bốt] / [tranh img/ball.svg: Quả bóng] / **[tranh img/teddy.svg: Gấu bông]**
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+3. doll
+   - [tranh img/teddy.svg: Gấu bông] / **[tranh img/doll.svg: Búp bê]** / [tranh img/kite.svg: Cái diều]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+4. Nối từ với hình.
+   - car → [tranh img/car.svg: Ô tô đồ chơi]; robot → [tranh img/robot.svg: Rô-bốt]; ball → [tranh img/ball.svg: Quả bóng]
+   - Gợi ý: Nối từ con biết chắc trước.
+5. Cầm một đồ chơi và nói tên nó bằng tiếng Anh.
+   - Tự kiểm: Con nói “This is my …”; Con nói rõ tên đồ chơi
+
+### [ ] Em và thế giới quanh em: Các loại quả
+
+Mục tiêu: Nhận biết vài từ chỉ quả.
+Ví dụ: Fruit là hoa quả.
+
+1. apple
+   - [tranh img/banana.svg: Quả chuối] / **[tranh img/apple.svg: Quả táo]** / [tranh img/grapes.svg: Chùm nho]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+2. banana
+   - [tranh img/mango.svg: Quả xoài] / [tranh img/orange.svg: Quả cam] / **[tranh img/banana.svg: Quả chuối]**
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+3. mango
+   - [tranh img/apple.svg: Quả táo] / **[tranh img/mango.svg: Quả xoài]** / [tranh img/watermelon.svg: Miếng dưa hấu]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+4. Nối từ với hình.
+   - orange → [tranh img/orange.svg: Quả cam]; grapes → [tranh img/grapes.svg: Chùm nho]; watermelon → [tranh img/watermelon.svg: Miếng dưa hấu]
+   - Gợi ý: Nối từ con biết chắc trước.
+5. Nói tên một quả con thích bằng tiếng Anh.
+   - Tự kiểm: Con nói “I like …”; Con nói rõ tên quả
+
+### [ ] Em và thế giới quanh em: Cơ thể em
+
+Mục tiêu: Nhận biết vài từ chỉ bộ phận cơ thể.
+Ví dụ: Body là cơ thể.
+
+1. eye
+   - [tranh img/body-ear.svg: Cái tai] / **[tranh img/body-eye.svg: Con mắt]** / [tranh img/body-nose.svg: Cái mũi]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+2. ear
+   - [tranh img/body-mouth.svg: Cái miệng] / [tranh img/body-hand.svg: Bàn tay] / **[tranh img/body-ear.svg: Cái tai]**
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+3. hand
+   - [tranh img/body-foot.svg: Bàn chân] / **[tranh img/body-hand.svg: Bàn tay]** / [tranh img/body-eye.svg: Con mắt]
+   - Gợi ý: Chạm nút loa, nghe lại và nhắc theo.
+4. Nối từ với hình.
+   - nose → [tranh img/body-nose.svg: Cái mũi]; mouth → [tranh img/body-mouth.svg: Cái miệng]; foot → [tranh img/body-foot.svg: Bàn chân]
+   - Gợi ý: Nối từ con biết chắc trước.
+5. Người thân đọc từ, con chạm vào đúng chỗ trên người.
+   - Tự kiểm: Con chạm đúng khi nghe “nose”; Con tự nói được hai từ
 
 ## Lớp 3 · Toán
 

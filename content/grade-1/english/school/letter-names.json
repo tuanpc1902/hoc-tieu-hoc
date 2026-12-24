@@ -1,0 +1,151 @@
+{
+  "id": "g1-eng-letter-names",
+  "title": "Tên chữ cái",
+  "objective": "Nghe tên chữ cái tiếng Anh và nhận ra chữ",
+  "example": {
+    "text": "Chữ M in hoa và chữ m thường là cùng một chữ. Chạm loa để nghe tên chữ."
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-letter-names-001",
+      "type": "choice",
+      "prompt": {
+        "text": "B",
+        "lang": "en"
+      },
+      "hint": "Tìm chữ thường của chữ in hoa trên đề.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "d"
+          },
+          {
+            "id": "o1",
+            "text": "b"
+          },
+          {
+            "id": "o2",
+            "text": "p"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-letter-names-002",
+      "type": "choice",
+      "prompt": {
+        "text": "D",
+        "lang": "en"
+      },
+      "hint": "Chữ thường này có bụng quay về bên trái.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "b"
+          },
+          {
+            "id": "o1",
+            "text": "p"
+          },
+          {
+            "id": "o2",
+            "text": "d"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-eng-letter-names-003",
+      "type": "match",
+      "prompt": {
+        "text": "Nối chữ in hoa với chữ thường.",
+        "lang": "vi"
+      },
+      "hint": "Đọc tên từng chữ in hoa.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "A"
+          },
+          {
+            "id": "l1",
+            "text": "E"
+          },
+          {
+            "id": "l2",
+            "text": "G"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "e"
+          },
+          {
+            "id": "r2",
+            "text": "g"
+          },
+          {
+            "id": "r0",
+            "text": "a"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-letter-names-004",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp theo thứ tự bảng chữ cái tiếng Anh.",
+        "lang": "vi"
+      },
+      "hint": "Hát bài ABC từ đầu.",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "c"
+          },
+          {
+            "id": "i0",
+            "text": "a"
+          },
+          {
+            "id": "i1",
+            "text": "b"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g1-eng-letter-names-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Chỉ vào chữ trong sách và đọc tên chữ bằng tiếng Anh.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con đọc được tên ba chữ", "Người thân nghe con đọc"]
+      }
+    }
+  ]
+}

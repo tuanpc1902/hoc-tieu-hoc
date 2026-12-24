@@ -10,13 +10,13 @@ Lượt rà do AI thực hiện, chưa thay cho việc giáo viên đọc lại 
 
 ## Phạm vi so với bản đồ chương trình
 
-4. Lớp 1 Toán chưa có bài đếm, đọc, viết số 21–100 (bản đồ ghi ba chặng 0–10, 11–20, 21–100).
-5. Lớp 1 Toán, bài Vị trí chưa có "trước, sau".
-6. Lớp 1 Tiếng Anh mới đếm đến 5 (bản đồ: đến 10) và chưa có màu sắc, đồ chơi, quả, bộ phận cơ thể, tên chữ cái.
+4. Đã bổ sung (2026-12-24, AI viết, chờ giáo viên duyệt): `g1-math-count-to-100`, `g1-math-read-to-100`.
+5. Đã bổ sung: bài `g1-math-front-back` (trước, sau).
+6. Đã bổ sung: `g1-eng-numbers-to-10`, `-colours`, `-toys`, `-fruit`, `-body`, `-letter-names`. Còn lại: bài nghe bằng bản ghi âm và tranh cho chỉ dẫn lớp học (hiện đọc bằng giọng máy). Các bài từ vựng mới không có bước dạy nghĩa: ví dụ mở bài tránh trùng đáp án và gợi ý không dịch, nên trẻ cần học từ trước (trên lớp hoặc với người lớn). Giáo viên cần quyết có thêm thẻ làm quen từ hay không. Bài tên chữ cái mới dùng vài chữ (B, D, A, E, G, a, b, c), chưa đủ bảng chữ cái.
 7. Lớp 3 Toán: chưa hỏi về cạnh của hình khối. `g3-math-angles-shapes-006` hỏi khối trụ, khối cầu; theo tôi nhớ chương trình 2018 đã dạy ở lớp 2, cần giáo viên xác nhận để giữ như câu ôn hay thay.
 8. Bài đọc lớp 3 rất ngắn (khoảng 35–60 chữ). Giáo viên nên quyết độ dài phù hợp.
 9. `g3-math-twostep-001…005` cùng một dạng (nhân rồi trừ). Đề xuất đa dạng hóa: cộng rồi chia, hơn kém.
 
 ## Trình đọc màn hình và tranh
 
-10. `alt` của tranh là đáp án trong vài câu: `g1-viet-tones-003`, `-004` (đọc "Con cá", "Quả bóng"), `g1-math-flat-shapes-001…003`, `g3-math-angles-shapes-003`, `-004` (mô tả đúng định nghĩa). Bỏ mô tả thì trẻ dùng trình đọc màn hình không làm được. Cần quyết cách xử lý chung.
+10. `alt` của tranh là đáp án trong vài câu: `g1-viet-tones-003`, `-004` (đọc "Con cá", "Quả bóng"), `g1-math-flat-shapes-001…003`, `g3-math-angles-shapes-003`, `-004` (mô tả đúng định nghĩa). Bỏ mô tả thì trẻ dùng trình đọc màn hình không làm được. Cần quyết cách xử lý chung. Tranh bó que trong `g1-math-count-to-100-001`, `-002` thì ngược lại: mô tả không nói số lượng để khỏi lộ đáp án, nên trình đọc màn hình không đếm được.

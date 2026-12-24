@@ -1,0 +1,163 @@
+{
+  "id": "g1-eng-body",
+  "title": "Cơ thể em",
+  "objective": "Nhận biết vài từ chỉ bộ phận cơ thể",
+  "example": {
+    "text": "Body là cơ thể."
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-body-001",
+      "type": "choice",
+      "prompt": {
+        "text": "eye",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/body-ear.svg",
+            "alt": "Cái tai"
+          },
+          {
+            "id": "o1",
+            "image": "img/body-eye.svg",
+            "alt": "Con mắt"
+          },
+          {
+            "id": "o2",
+            "image": "img/body-nose.svg",
+            "alt": "Cái mũi"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-body-002",
+      "type": "choice",
+      "prompt": {
+        "text": "ear",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/body-mouth.svg",
+            "alt": "Cái miệng"
+          },
+          {
+            "id": "o1",
+            "image": "img/body-hand.svg",
+            "alt": "Bàn tay"
+          },
+          {
+            "id": "o2",
+            "image": "img/body-ear.svg",
+            "alt": "Cái tai"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-eng-body-003",
+      "type": "choice",
+      "prompt": {
+        "text": "hand",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/body-foot.svg",
+            "alt": "Bàn chân"
+          },
+          {
+            "id": "o1",
+            "image": "img/body-hand.svg",
+            "alt": "Bàn tay"
+          },
+          {
+            "id": "o2",
+            "image": "img/body-eye.svg",
+            "alt": "Con mắt"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-body-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với hình.",
+        "lang": "vi"
+      },
+      "hint": "Nối từ con biết chắc trước.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "nose"
+          },
+          {
+            "id": "l1",
+            "text": "mouth"
+          },
+          {
+            "id": "l2",
+            "text": "foot"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/body-mouth.svg",
+            "alt": "Cái miệng"
+          },
+          {
+            "id": "r2",
+            "image": "img/body-foot.svg",
+            "alt": "Bàn chân"
+          },
+          {
+            "id": "r0",
+            "image": "img/body-nose.svg",
+            "alt": "Cái mũi"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-body-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Người thân đọc từ, con chạm vào đúng chỗ trên người.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con chạm đúng khi nghe “nose”", "Con tự nói được hai từ"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "g1-math-count-to-100",
+  "title": "Đếm đến 100",
+  "objective": "Đếm các số từ 21 đến 100",
+  "example": {
+    "text": "2 bó chục và 6 que rời là 26 que tính.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/sticks-26.svg",
+      "alt": "Các bó que tính, mỗi bó 10 que, và vài que rời"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-count-to-100-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Có tất cả bao nhiêu que tính?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/sticks-34.svg",
+        "alt": "Các bó que tính, mỗi bó 10 que, và vài que rời"
+      },
+      "hint": "Đếm các bó chục trước, rồi đếm que rời.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "43"
+          },
+          {
+            "id": "o1",
+            "text": "7"
+          },
+          {
+            "id": "o2",
+            "text": "34"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-math-count-to-100-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Đếm bó và que rời, rồi điền số.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/sticks-52.svg",
+        "alt": "Các bó que tính, mỗi bó 10 que, và vài que rời"
+      },
+      "hint": "Mỗi bó có 10 que.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["5", "2", "52", "25"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} chục"
+          },
+          {
+            "id": "s1",
+            "template": "{blank} que rời"
+          },
+          {
+            "id": "s2",
+            "template": "Tất cả: {blank} que"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["5"],
+          "s1": ["2"],
+          "s2": ["52"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-count-to-100-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Đếm tiếp. Điền số còn thiếu.",
+        "lang": "vi"
+      },
+      "hint": "Đếm thành tiếng bắt đầu từ 57.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["69", "59", "50"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "57, 58, {blank}, 60"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["59"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-count-to-100-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Đếm tiếp sau 99 là số nào?",
+        "lang": "vi"
+      },
+      "hint": "Thêm 1 que nữa thì các que rời đủ thành một bó mới.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "90"
+          },
+          {
+            "id": "o1",
+            "text": "100"
+          },
+          {
+            "id": "o2",
+            "text": "98"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-math-count-to-100-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp các số theo thứ tự đếm.",
+        "lang": "vi"
+      },
+      "hint": "Số nào con đếm đến trước thì đứng trước.",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "41"
+          },
+          {
+            "id": "i0",
+            "text": "39"
+          },
+          {
+            "id": "i1",
+            "text": "40"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    }
+  ]
+}

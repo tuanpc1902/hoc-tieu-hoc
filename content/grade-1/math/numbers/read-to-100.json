@@ -1,0 +1,147 @@
+{
+  "id": "g1-math-read-to-100",
+  "title": "Đọc, viết số đến 100",
+  "objective": "Đọc và viết các số từ 21 đến 100",
+  "example": {
+    "text": "41 đọc là bốn mươi mốt."
+  },
+  "exercises": [
+    {
+      "id": "g1-math-read-to-100-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Số “năm mươi tư” viết thế nào?",
+        "lang": "vi"
+      },
+      "hint": "Viết chữ số chỉ chục trước, rồi đến chữ số chỉ đơn vị.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "45"
+          },
+          {
+            "id": "o1",
+            "text": "504"
+          },
+          {
+            "id": "o2",
+            "text": "54"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-math-read-to-100-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Số 65 đọc là gì?",
+        "lang": "vi"
+      },
+      "hint": "Đứng sau “mươi”, số 5 được đọc khác đi.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "sáu mươi năm"
+          },
+          {
+            "id": "o1",
+            "text": "sáu mươi lăm"
+          },
+          {
+            "id": "o2",
+            "text": "năm mươi sáu"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-math-read-to-100-003",
+      "type": "match",
+      "prompt": {
+        "text": "Nối số với cách đọc.",
+        "lang": "vi"
+      },
+      "hint": "Nhìn chữ số chỉ chục trước.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "21"
+          },
+          {
+            "id": "l1",
+            "text": "34"
+          },
+          {
+            "id": "l2",
+            "text": "70"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "ba mươi tư"
+          },
+          {
+            "id": "r2",
+            "text": "bảy mươi"
+          },
+          {
+            "id": "r0",
+            "text": "hai mươi mốt"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-math-read-to-100-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Viết số: tám mươi lăm.",
+        "lang": "vi"
+      },
+      "hint": "Số này có mấy chục và mấy đơn vị?",
+      "data": {
+        "input": "tiles",
+        "tiles": ["58", "805", "85"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["85"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-read-to-100-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Tìm hai số lớn hơn 20 quanh con, đọc rồi viết lại.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con đọc đúng hai số", "Con viết hai số ra giấy"]
+      }
+    }
+  ]
+}

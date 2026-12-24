@@ -1,0 +1,190 @@
+{
+  "id": "g1-eng-colours",
+  "title": "Màu sắc",
+  "objective": "Nhận biết red, blue, yellow, green",
+  "example": {
+    "text": "Pink là màu hồng.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/colour-pink.svg",
+      "alt": "Màu hồng"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-colours-001",
+      "type": "choice",
+      "prompt": {
+        "text": "red",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/colour-blue.svg",
+            "alt": "Màu xanh dương"
+          },
+          {
+            "id": "o1",
+            "image": "img/colour-red.svg",
+            "alt": "Màu đỏ"
+          },
+          {
+            "id": "o2",
+            "image": "img/colour-yellow.svg",
+            "alt": "Màu vàng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-colours-002",
+      "type": "choice",
+      "prompt": {
+        "text": "blue",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/colour-green.svg",
+            "alt": "Màu xanh lá"
+          },
+          {
+            "id": "o1",
+            "image": "img/colour-yellow.svg",
+            "alt": "Màu vàng"
+          },
+          {
+            "id": "o2",
+            "image": "img/colour-blue.svg",
+            "alt": "Màu xanh dương"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    },
+    {
+      "id": "g1-eng-colours-003",
+      "type": "choice",
+      "prompt": {
+        "text": "yellow",
+        "lang": "en"
+      },
+      "hint": "Chạm nút loa, nghe lại và nhắc theo.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/colour-red.svg",
+            "alt": "Màu đỏ"
+          },
+          {
+            "id": "o1",
+            "image": "img/colour-yellow.svg",
+            "alt": "Màu vàng"
+          },
+          {
+            "id": "o2",
+            "image": "img/colour-green.svg",
+            "alt": "Màu xanh lá"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o1"
+      }
+    },
+    {
+      "id": "g1-eng-colours-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với màu.",
+        "lang": "vi"
+      },
+      "hint": "Nối từ con biết chắc trước.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "green"
+          },
+          {
+            "id": "l1",
+            "text": "red"
+          },
+          {
+            "id": "l2",
+            "text": "blue"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/colour-red.svg",
+            "alt": "Màu đỏ"
+          },
+          {
+            "id": "r2",
+            "image": "img/colour-blue.svg",
+            "alt": "Màu xanh dương"
+          },
+          {
+            "id": "r0",
+            "image": "img/colour-green.svg",
+            "alt": "Màu xanh lá"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-colours-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng trong hình màu gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ball.svg",
+        "alt": "Quả bóng"
+      },
+      "hint": "Nhìn màu quả bóng, rồi nói thầm tên màu bằng tiếng Anh.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "blue"
+          },
+          {
+            "id": "o1",
+            "text": "green"
+          },
+          {
+            "id": "o2",
+            "text": "red"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o2"
+      }
+    }
+  ]
+}
