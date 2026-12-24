@@ -7,7 +7,7 @@ Tạo bằng `npm run content:review`. Đáp án đúng in **đậm**. Sửa ở
 ### [ ] Số và phép tính: Đếm đến 5
 
 Mục tiêu: Đếm và chọn số từ 1 đến 5.
-Ví dụ: Đếm: một, hai, ba. Có 3 quả cam.
+Ví dụ: Đếm: một, hai, ba. Có 3 quả cam. _(Hình vẽ 3 vật: Ba quả cam)_
 
 1. Có mấy quả cam? _(Hình vẽ 2 vật: Các quả cam)_
    - 1 / **2** / 3
@@ -28,7 +28,7 @@ Ví dụ: Đếm: một, hai, ba. Có 3 quả cam.
 ### [ ] Số và phép tính: Đếm đến 10
 
 Mục tiêu: Đếm và chọn số đến 10.
-Ví dụ: Đếm tiếp sau 5: sáu, bảy.
+Ví dụ: Đếm tiếp sau 5: sáu, bảy. _(Hình vẽ 7 vật: Bảy quả cam)_
 
 1. Có mấy quả cam? _(Hình vẽ 6 vật: Các quả cam)_
    - 5 / **6** / 7
@@ -112,7 +112,7 @@ Ví dụ: 12 bé hơn 21, viết là 12 < 21.
 ### [ ] Số và phép tính: Cộng, trừ trong 10
 
 Mục tiêu: Thêm, bớt bằng tranh và tính trong phạm vi 10.
-Ví dụ: Có 3 quả, thêm 2 quả là 5 quả: 3 + 2 = 5.
+Ví dụ: Có 3 quả, thêm 2 quả là 5 quả: 3 + 2 = 5. _(Hình vẽ 5 vật: Năm quả cam)_
 
 1. Có 3 con chim, thêm 2 con. Phép tính nào đúng?
    - 3 - 2 = 1 / 3 + 2 = 6 / **3 + 2 = 5**
@@ -154,7 +154,7 @@ Ví dụ: 32 + 15: cộng đơn vị rồi cộng chục, được 47.
 ### [ ] Hình học và đo lường: Vị trí
 
 Mục tiêu: Nhận biết trên, dưới, trái, phải, ở giữa.
-Ví dụ: Quả bóng này ở dưới cái bàn.
+Ví dụ: Quả bóng này ở dưới cái bàn. _(Tranh img/pos-under.svg: Quả bóng dưới bàn)_
 
 1. Quả bóng ở đâu? _(Tranh img/pos-under.svg: Cái bàn và quả bóng)_
    - Bên trái bàn / Ở trên bàn / **Ở dưới bàn**
@@ -169,34 +169,34 @@ Ví dụ: Quả bóng này ở dưới cái bàn.
    - Ở trong hộp / Ở trên hộp / **Ở giữa hai hộp**
    - Gợi ý: Mỗi bên có một cái hộp.
 5. Chọn hình quả bóng ở bên phải bàn.
-   - **[tranh: Hình thứ nhất]** / [tranh: Hình thứ ba] / [tranh: Hình thứ hai]
+   - **[tranh img/pos-right.svg: Hình thứ nhất]** / [tranh img/pos-under.svg: Hình thứ ba] / [tranh img/pos-left.svg: Hình thứ hai]
    - Gợi ý: Bên phải là phía tay phải của con.
 
 ### [ ] Hình học và đo lường: Hình phẳng và khối
 
 Mục tiêu: Nhận biết hình vuông, tròn, tam giác, chữ nhật và khối.
-Ví dụ: Mặt đồng hồ này có dạng hình tròn.
+Ví dụ: Mặt đồng hồ này có dạng hình tròn. _(Tranh img/clock-face.svg: Đồng hồ mặt tròn)_
 
 1. Hình nào là hình tròn?
-   - [tranh: Hình có ba cạnh] / [tranh: Hình có bốn cạnh bằng nhau] / **[tranh: Hình cong kín, không có góc]**
+   - [tranh img/triangle.svg: Hình có ba cạnh] / [tranh img/square.svg: Hình có bốn cạnh bằng nhau] / **[tranh img/circle.svg: Hình cong kín, không có góc]**
    - Gợi ý: Hình tròn không có góc.
 2. Hình nào là hình tam giác?
-   - [tranh: Hình cong kín, không có góc] / **[tranh: Hình có ba cạnh]** / [tranh: Hình có hai cạnh dài, hai cạnh ngắn]
+   - [tranh img/circle.svg: Hình cong kín, không có góc] / **[tranh img/triangle.svg: Hình có ba cạnh]** / [tranh img/rectangle.svg: Hình có hai cạnh dài, hai cạnh ngắn]
    - Gợi ý: Tam giác có 3 cạnh.
 3. Nối hình với tên.
-   - [tranh: Hình có bốn cạnh bằng nhau] → Hình vuông; [tranh: Hình có hai cạnh dài, hai cạnh ngắn] → Hình chữ nhật; [tranh: Hình có ba cạnh] → Hình tam giác
+   - [tranh img/square.svg: Hình có bốn cạnh bằng nhau] → Hình vuông; [tranh img/rectangle.svg: Hình có hai cạnh dài, hai cạnh ngắn] → Hình chữ nhật; [tranh img/triangle.svg: Hình có ba cạnh] → Hình tam giác
    - Gợi ý: Đếm số cạnh và xem độ dài cạnh.
 4. Nối đồ vật với hình.
-   - [tranh: Đồng hồ treo tường] → Hình tròn; [tranh: Hộp đựng giày] → Khối hộp chữ nhật
+   - [tranh img/clock-face.svg: Đồng hồ treo tường] → Hình tròn; [tranh img/shoebox.svg: Hộp đựng giày] → Khối hộp chữ nhật
    - Gợi ý: Nhìn hình dạng bên ngoài.
 5. Hình nào là khối lập phương?
-   - [tranh: Khối thứ hai] / [tranh: Hình có bốn cạnh bằng nhau] / **[tranh: Khối thứ nhất]**
+   - [tranh img/cuboid.svg: Khối thứ hai] / [tranh img/square.svg: Hình có bốn cạnh bằng nhau] / **[tranh img/cube.svg: Khối thứ nhất]**
    - Gợi ý: Khối lập phương có các mặt đều là hình vuông.
 
 ### [ ] Hình học và đo lường: Dài, ngắn và xăng-ti-mét
 
 Mục tiêu: So sánh độ dài và đọc số đo trên thước.
-Ví dụ: Đầu bút ở vạch 0, cuối bút ở vạch 6: bút dài 6 cm.
+Ví dụ: Đầu bút ở vạch 0, cuối bút ở vạch 6: bút dài 6 cm. _(Tranh img/ruler-6.svg: Bút chì dài 6 cm trên thước)_
 
 1. Bút chì dài mấy xăng-ti-mét? _(Tranh img/ruler-6.svg: Bút chì đặt trên thước)_
    - 5 cm / **6 cm** / 7 cm
@@ -217,7 +217,7 @@ Ví dụ: Đầu bút ở vạch 0, cuối bút ở vạch 6: bút dài 6 cm.
 ### [ ] Hình học và đo lường: Giờ đúng và ngày trong tuần
 
 Mục tiêu: Đọc giờ đúng và thứ tự các ngày.
-Ví dụ: Kim ngắn chỉ số 7, kim dài chỉ số 12: 7 giờ.
+Ví dụ: Kim ngắn chỉ số 7, kim dài chỉ số 12: 7 giờ. _(Đồng hồ 7:00)_
 
 1. Đồng hồ chỉ mấy giờ? _(Đồng hồ 7:00)_
    - 6 giờ / 12 giờ / **7 giờ**
@@ -238,7 +238,7 @@ Ví dụ: Kim ngắn chỉ số 7, kim dài chỉ số 12: 7 giờ.
 ### [ ] Thực hành: Đo đồ vật quanh em
 
 Mục tiêu: Dùng thước đo một vật nhỏ.
-Ví dụ: Đặt đầu vật đúng vạch 0 rồi đọc số ở đầu kia.
+Ví dụ: Đặt đầu vật đúng vạch 0 rồi đọc số ở đầu kia. _(Tranh img/ruler-6.svg: Cách đặt thước)_
 
 1. Đo đúng thì đầu vật đặt ở vạch nào?
    - Vạch 5 / **Vạch 0** / Vạch 1
@@ -313,7 +313,7 @@ Ví dụ: Câu “Bé tưới cây” nói về việc bé làm.
    - Ngoài sân / **Trên ghế** / Dưới bàn
    - Gợi ý: Tìm chữ sau “nằm”.
 4. Tranh nào đúng với câu? _(Đọc “Đọc”: Nhà bé có con chó.)_
-   - **[tranh: Con chó]** / [tranh: Con cá] / [tranh: Con mèo]
+   - **[tranh img/dog.svg: Con chó]** / [tranh img/fish.svg: Con cá] / [tranh img/cat.svg: Con mèo]
    - Gợi ý: Đọc tên con vật trong câu.
 5. Bé vẽ gì? _(Đọc “Đọc”: Bé vẽ một bông hoa.)_
    - Ông mặt trời / **Bông hoa** / Ngôi nhà
@@ -322,7 +322,7 @@ Ví dụ: Câu “Bé tưới cây” nói về việc bé làm.
 ### [ ] Viết: Thanh và dấu
 
 Mục tiêu: Đặt đúng dấu thanh.
-Ví dụ: Thêm dấu sắc vào “ca” được “cá”.
+Ví dụ: Thêm dấu sắc vào “ca” được “cá”. _(Tranh img/fish.svg: Con cá)_
 
 1. Tiếng nào có dấu sắc?
    - cả / **cá** / cà
@@ -405,19 +405,19 @@ Ví dụ: Bạn nói “Hello!”, con đáp “Hello!”.
 ### [ ] Em và trường học: Đồ dùng học tập
 
 Mục tiêu: Nhận biết book, pencil, bag.
-Ví dụ: This is a book: đây là quyển sách.
+Ví dụ: This is a book: đây là quyển sách. _(Tranh img/book.svg: Quyển sách)_
 
 1. book
-   - [tranh: Bút chì] / **[tranh: Quyển sách]** / [tranh: Cặp sách]
+   - [tranh img/pencil.svg: Bút chì] / **[tranh img/book.svg: Quyển sách]** / [tranh img/bag.svg: Cặp sách]
    - Gợi ý: Book là quyển sách.
 2. pencil
-   - **[tranh: Bút chì]** / [tranh: Quả bóng] / [tranh: Quyển sách]
+   - **[tranh img/pencil.svg: Bút chì]** / [tranh img/ball.svg: Quả bóng] / [tranh img/book.svg: Quyển sách]
    - Gợi ý: Pencil là bút chì.
 3. bag
-   - [tranh: Cái diều] / **[tranh: Cặp sách]** / [tranh: Quyển sách]
+   - [tranh img/kite.svg: Cái diều] / **[tranh img/bag.svg: Cặp sách]** / [tranh img/book.svg: Quyển sách]
    - Gợi ý: Bag là cái cặp.
 4. Nối từ với hình.
-   - book → [tranh: Quyển sách]; pencil → [tranh: Bút chì]; bag → [tranh: Cặp sách]
+   - book → [tranh img/book.svg: Quyển sách]; pencil → [tranh img/pencil.svg: Bút chì]; bag → [tranh img/bag.svg: Cặp sách]
    - Gợi ý: Đọc từng từ.
 5. “Open your book.” nghĩa là gì?
    - **Mở sách ra** / Đứng lên / Gấp sách lại
@@ -447,28 +447,28 @@ Ví dụ: Mum là mẹ, dad là bố.
 ### [ ] Em và thế giới quanh em: Con vật và số đếm
 
 Mục tiêu: Nhận biết số đến 5 và vài con vật.
-Ví dụ: one, two, three: một, hai, ba.
+Ví dụ: one, two, three: một, hai, ba. _(Tranh img/balls-3.svg: Ba quả bóng)_
 
 1. three
-   - [tranh: Hai quả bóng] / [tranh: Bốn quả bóng] / **[tranh: Ba quả bóng]**
+   - [tranh img/balls-2.svg: Hai quả bóng] / [tranh img/balls-4.svg: Bốn quả bóng] / **[tranh img/balls-3.svg: Ba quả bóng]**
    - Gợi ý: Đếm: one, two, three.
 2. five
-   - [tranh: Ba quả bóng] / [tranh: Bốn quả bóng] / **[tranh: Năm quả bóng]**
+   - [tranh img/balls-3.svg: Ba quả bóng] / [tranh img/balls-4.svg: Bốn quả bóng] / **[tranh img/balls-5.svg: Năm quả bóng]**
    - Gợi ý: Five là số năm.
 3. cat
-   - [tranh: Con chim] / [tranh: Con chó] / **[tranh: Con mèo]**
+   - [tranh img/bird.svg: Con chim] / [tranh img/dog.svg: Con chó] / **[tranh img/cat.svg: Con mèo]**
    - Gợi ý: Cat là con mèo.
 4. fish
-   - [tranh: Con chó] / **[tranh: Con cá]** / [tranh: Con mèo]
+   - [tranh img/dog.svg: Con chó] / **[tranh img/fish.svg: Con cá]** / [tranh img/cat.svg: Con mèo]
    - Gợi ý: Fish là con cá.
 5. Nối từ với hình.
-   - dog → [tranh: Con chó]; bird → [tranh: Con chim]; ball → [tranh: Quả bóng]
+   - dog → [tranh img/dog.svg: Con chó]; bird → [tranh img/bird.svg: Con chim]; ball → [tranh img/ball.svg: Quả bóng]
    - Gợi ý: Đọc từng từ.
 
 ### [ ] Em và thế giới quanh em: Chữ cái trong từ
 
 Mục tiêu: Nhận diện và chép chữ cái trong từ quen.
-Ví dụ: “cat” bắt đầu bằng chữ c.
+Ví dụ: “cat” bắt đầu bằng chữ c. _(Tranh img/cat.svg: Con mèo)_
 
 1. Chọn chữ còn thiếu. _(Tranh img/cat.svg: Con mèo)_
    - **c**at
@@ -635,7 +635,7 @@ Mục tiêu: Nhận biết một phần hai đến một phần chín.
 Ví dụ: Chia đều 3 phần, lấy 1 phần là một phần ba.
 
 1. Hình nào tô một phần ba?
-   - **[tranh: Thanh thứ nhất]** / [tranh: Thanh thứ hai] / [tranh: Thanh thứ ba]
+   - **[tranh img/part-3.svg: Thanh thứ nhất]** / [tranh img/part-2.svg: Thanh thứ hai] / [tranh img/part-4.svg: Thanh thứ ba]
    - Gợi ý: Đếm số phần bằng nhau.
 2. Đã tô một phần mấy? _(Tranh img/part-4.svg: Một thanh được tô một phần)_
    - 1/5 / **1/4** / 1/2 / 1/3
@@ -659,10 +659,10 @@ Mục tiêu: Nhận biết góc vuông, trung điểm, yếu tố hình tròn v�
 Ví dụ: Góc vuông giống góc của quyển vở.
 
 1. Hình nào là góc vuông?
-   - [tranh: Góc thứ ba] / **[tranh: Góc thứ nhất]** / [tranh: Góc thứ hai]
+   - [tranh img/angle-obtuse.svg: Góc thứ ba] / **[tranh img/angle-right.svg: Góc thứ nhất]** / [tranh img/angle-acute.svg: Góc thứ hai]
    - Gợi ý: So với góc của quyển vở.
 2. Hình nào có điểm giữa là trung điểm?
-   - [tranh: Ba điểm không thẳng hàng] / [tranh: Đoạn thẳng thứ hai] / **[tranh: Đoạn thẳng thứ nhất]**
+   - [tranh img/mid-off.svg: Ba điểm không thẳng hàng] / [tranh img/mid-no.svg: Đoạn thẳng thứ hai] / **[tranh img/mid-yes.svg: Đoạn thẳng thứ nhất]**
    - Gợi ý: Trung điểm nằm trên đoạn thẳng và chia đôi đoạn thẳng.
 3. Đoạn thẳng trong hình gọi là gì? _(Tranh img/circle-radius.svg: Hình tròn có một đoạn từ tâm ra đường tròn)_
    - Tâm / **Bán kính** / Đường kính / Cạnh
@@ -674,7 +674,7 @@ Ví dụ: Góc vuông giống góc của quyển vở.
    - **6** mặt; **8** đỉnh
    - Gợi ý: Nhìn một con xúc xắc.
 6. Nối khối với tên.
-   - [tranh: Khối thứ nhất] → Khối lập phương; [tranh: Khối thứ hai] → Khối trụ; [tranh: Khối thứ ba] → Khối cầu; [tranh: Khối thứ tư] → Khối hộp chữ nhật
+   - [tranh img/cube.svg: Khối thứ nhất] → Khối lập phương; [tranh img/cylinder.svg: Khối thứ hai] → Khối trụ; [tranh img/sphere.svg: Khối thứ ba] → Khối cầu; [tranh img/cuboid.svg: Khối thứ tư] → Khối hộp chữ nhật
    - Gợi ý: Nhìn các mặt phẳng và mặt cong.
 
 ### [ ] Hình học và đo lường: Chu vi và diện tích
@@ -827,7 +827,7 @@ Mục tiêu: Đặt êke đúng để kiểm tra góc vuông.
 Ví dụ: Đỉnh góc vuông của êke trùng đỉnh góc cần kiểm tra.
 
 1. Hình nào đặt êke đúng?
-   - [tranh: Êke thứ hai] / **[tranh: Êke thứ nhất]**
+   - [tranh img/eke-off.svg: Êke thứ hai] / **[tranh img/eke-ok.svg: Êke thứ nhất]**
    - Gợi ý: Đỉnh và một cạnh phải trùng nhau.
 2. Êke dùng để kiểm tra:
    - nhiệt độ / cân nặng / **góc vuông**
@@ -836,7 +836,7 @@ Ví dụ: Đỉnh góc vuông của êke trùng đỉnh góc cần kiểm tra.
    - Ngoài góc / **Trùng đỉnh của góc** / Ở giữa một cạnh
    - Gợi ý: Đặt đỉnh trước, rồi đến cạnh.
 4. Góc nào trùng khít với góc vuông của êke?
-   - [tranh: Góc thứ hai] / [tranh: Góc thứ ba] / **[tranh: Góc thứ nhất]**
+   - [tranh img/angle-acute.svg: Góc thứ hai] / [tranh img/angle-obtuse.svg: Góc thứ ba] / **[tranh img/angle-right.svg: Góc thứ nhất]**
    - Gợi ý: Tìm góc giống góc quyển vở.
 5. Dùng êke kiểm tra một góc bàn.
    - Tự kiểm: Con đặt đỉnh êke trùng đỉnh góc; Con đặt một cạnh êke dọc cạnh bàn; Con nói góc đó có vuông không
@@ -1016,7 +1016,7 @@ Mục tiêu: Đồ dùng, phòng học và chỉ dẫn quen thuộc.
 Ví dụ: These are my pencils: đây là những cây bút chì của tôi.
 
 1. Which one is a book?
-   - **[tranh: Quyển sách]** / [tranh: Cặp sách] / [tranh: Bút chì]
+   - **[tranh img/book.svg: Quyển sách]** / [tranh img/bag.svg: Cặp sách] / [tranh img/pencil.svg: Bút chì]
    - Gợi ý: Book là sách.
 2. “Stand up, please.” nghĩa là gì?
    - Mời ngồi xuống / Mời mở sách / **Mời đứng lên**
@@ -1073,7 +1073,7 @@ Ví dụ: There are two balls.
    - **Yellow** / Green / Blue
    - Gợi ý: Yellow là màu vàng.
 4. Match the word and the picture.
-   - dog → [tranh: Con chó]; cat → [tranh: Con mèo]; bird → [tranh: Con chim]; fish → [tranh: Con cá]
+   - dog → [tranh img/dog.svg: Con chó]; cat → [tranh img/cat.svg: Con mèo]; bird → [tranh img/bird.svg: Con chim]; fish → [tranh img/fish.svg: Con cá]
    - Gợi ý: Đọc từng từ.
 5. Put the words in order.
    - I · have · a red · car.
@@ -1099,7 +1099,7 @@ Ví dụ: Book begins with b.
    - t**r**ee
    - Gợi ý: Cái cây: tree.
 5. Which one is a flower?
-   - **[tranh: Bông hoa]** / [tranh: Ô tô] / [tranh: Ngôi nhà]
+   - **[tranh img/flower.svg: Bông hoa]** / [tranh img/car.svg: Ô tô] / [tranh img/house.svg: Ngôi nhà]
    - Gợi ý: Flower là hoa.
 6. I read a ___.
    - **book** / ball / car

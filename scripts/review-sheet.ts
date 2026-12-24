@@ -6,7 +6,7 @@ import { solve } from "../src/lib/exercise/judge";
 
 type Item = { id: string; text?: string; alt?: string; image?: string };
 
-const name = (item: Item | undefined) => item?.text ?? `[tranh: ${item?.alt}]`;
+const name = (item: Item | undefined) => item?.text ?? `[tranh ${item?.image}: ${item?.alt}]`;
 
 function answer(e: Exercise): string {
   const solved = solve(e);
@@ -42,8 +42,7 @@ function answer(e: Exercise): string {
   return "";
 }
 
-function material(e: Exercise): string {
-  const s = e.stimulus;
+function material(s: Exercise["stimulus"]): string {
   if (!s) return "";
   if (s.kind === "passage") return ` _(Đọc “${s.title}”: ${s.paragraphs.join(" ")})_`;
   if (s.kind === "table")
@@ -51,7 +50,9 @@ function material(e: Exercise): string {
   if (s.kind === "objects") return ` _(Hình vẽ ${s.count} vật: ${s.alt})_`;
   if (s.kind === "clock") return ` _(Đồng hồ ${s.hour}:${String(s.minute).padStart(2, "0")})_`;
   if (s.kind === "image") return ` _(Tranh ${s.src}: ${s.alt})_`;
-  return "";
+  if (s.kind === "money") return ` _(Tiền: ${s.notes.join(", ")} đồng)_`;
+  if (s.kind === "shape") return ` _(Hình ${s.shape}: ${s.marks.join(", ")} ${s.alt})_`;
+  return ` _(Nghe ${s.src}: ${s.transcript})_`;
 }
 
 const out = [
@@ -66,10 +67,11 @@ for (const grade of [1, 3]) {
     for (const topic of subject.topics) {
       for (const lesson of topic.lessons) {
         out.push(`### [ ] ${topic.title}: ${lesson.title}`, "", `Mục tiêu: ${lesson.objective}.`);
-        if (lesson.example) out.push(`Ví dụ: ${lesson.example.text}`);
+        if (lesson.example)
+          out.push(`Ví dụ: ${lesson.example.text}${material(lesson.example.stimulus)}`);
         out.push("");
         lesson.exercises.forEach((e, i) => {
-          out.push(`${i + 1}. ${e.prompt.text}${material(e)}`);
+          out.push(`${i + 1}. ${e.prompt.text}${material(e.stimulus)}`);
           out.push(`   - ${answer(e)}`);
           if (e.type !== "self-practice") out.push(`   - Gợi ý: ${e.hint}`);
         });

@@ -206,6 +206,11 @@ h2 {
 .object,
 .card-image {
   display: block;
+  width: 56px;
+  height: 56px;
+}
+
+.card-image {
   width: 72px;
   height: 72px;
 }
