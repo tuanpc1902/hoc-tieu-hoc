@@ -1,0 +1,35 @@
+@import "tailwindcss";
+/* Single source of design tokens, shared with the prototype. */
+@import "../../docs/design/tokens.css";
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-page: var(--color-page);
+  --color-ink: var(--color-ink);
+  --color-primary: var(--color-primary);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+body {
+  background-color: var(--color-page);
+  background-image:
+    linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px);
+  background-size: var(--grid-cell) var(--grid-cell);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--line-body);
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  line-height: var(--line-display);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
