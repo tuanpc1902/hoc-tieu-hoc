@@ -427,9 +427,9 @@ Trong `content/grade-1/vietnamese/reading/rhymes.json`, mỗi câu dưới đây
 
 | Hạn chế | Ảnh hưởng | Hướng xử lý (chưa làm) |
 |---|---|---|
-| Khi âm thanh lỗi, `transcript` hiện ra. | Ở bài nghe – viết, nghe từ và nghe âm, lời này chính là đáp án. | Sửa giao diện để chỉ hiện nút “Bỏ qua câu này” cho các câu đó. |
-| `transcript` luôn gắn `lang="en"` trong `Stimulus.tsx`. | Trình đọc màn hình đọc sai lời tiếng Việt khi âm thanh lỗi. | Lấy ngôn ngữ theo nội dung. |
 | Thẻ lựa chọn và thẻ nối chưa phát được âm thanh. | Chưa làm được “chọn thẻ audio” (Hello) và “nối audio mum với hình mẹ”; bài đề xuất dùng thẻ chữ. | Thêm `audio` cho thẻ trong schema. |
 | Chưa có tranh người thân, hành động (mở sách, đứng lên). | Các câu đó dùng thẻ chữ tiếng Việt, bé lớp 1 cần người lớn đọc giúp hoặc giọng máy. | Vẽ thêm SVG rồi đổi thẻ. |
 | Nghe – viết lớp 3 dùng ô gõ chữ. | Máy của bé phải có bàn phím tiếng Việt (Telex hoặc VNI). | Nếu không tiện, đổi sang `"input": "tiles"`. |
 | Ngữ liệu do máy soạn, chưa được duyệt. | Có thể còn chỗ chưa hợp trình độ. | Người lớn hoặc giáo viên đọc trước khi thu. |
+
+Đã sửa ở M6: câu có chấm điểm không còn nhận `transcript` (server bỏ trước khi gửi), nên khi âm thanh lỗi chỉ hiện thông báo, nút “Thử lại” và “Bỏ qua câu này”. `transcript` vẫn hiện ở ví dụ đầu bài (tiếng Anh gắn `lang="en"`) và bài tự luyện.

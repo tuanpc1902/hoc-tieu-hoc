@@ -6,9 +6,15 @@ import { say } from "@/components/exercise/speech";
 import { Stimulus } from "@/components/exercise/Stimulus";
 import type { PublicExercise } from "@/lib/exercise/public";
 
-type Props = { text: string; stimulus: PublicExercise["stimulus"]; autoSpeak: boolean };
+type Props = {
+  text: string;
+  stimulus: PublicExercise["stimulus"];
+  /** Language of what the stimulus says, when it is not the page's Vietnamese. */
+  lang?: "en";
+  autoSpeak: boolean;
+};
 
-export function ExampleCard({ text, stimulus, autoSpeak }: Props) {
+export function ExampleCard({ text, stimulus, lang, autoSpeak }: Props) {
   useEffect(() => {
     if (autoSpeak) say(text, "vi").catch(() => {});
   }, [autoSpeak, text]);
@@ -26,7 +32,7 @@ export function ExampleCard({ text, stimulus, autoSpeak }: Props) {
         </button>
         <p>{text}</p>
       </div>
-      {stimulus && <Stimulus data={stimulus} onUnavailable={() => {}} />}
+      {stimulus && <Stimulus data={stimulus} lang={lang} onUnavailable={() => {}} />}
     </section>
   );
 }

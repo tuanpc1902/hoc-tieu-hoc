@@ -50,13 +50,13 @@ describe("choice exercise", () => {
     expect(feedback()).toContain("Con trả lời");
   });
 
-  it("shows the transcript and lets the child skip when audio fails", async () => {
+  it("lets the child skip, without showing the answer, when audio fails", async () => {
     // jsdom cannot play media: stand in for a browser that fails to load the clip.
     vi.spyOn(HTMLMediaElement.prototype, "play").mockRejectedValue(new Error("no audio"));
-    const { press, onDone } = play(fixtures.listen);
-    expect(screen.queryByText("three")).toBeNull();
+    const { press, onDone, feedback } = play(fixtures.listen);
     await press("Nghe");
-    expect(await screen.findByText("three")).toBeDefined();
+    expect(feedback()).toContain("Chưa phát được âm thanh");
+    expect(screen.queryByText("three")).toBeNull();
     await press("Bỏ qua câu này");
     expect(onDone).toHaveBeenCalledWith({ tries: 0, needsReview: false, skipped: true });
   });

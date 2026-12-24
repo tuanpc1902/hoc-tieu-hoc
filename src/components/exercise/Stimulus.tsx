@@ -66,7 +66,7 @@ const shapes: Record<Extract<Data, { kind: "shape" }>["shape"], string> = {
   circle: "M50 14a36 36 0 110 72 36 36 0 110-72z",
 };
 
-function AudioClip({ src, transcript, onUnavailable }: AudioProps) {
+function AudioClip({ src, transcript, lang, onUnavailable }: AudioProps) {
   const [failed, setFailed] = useState(false);
   const play = async () => {
     try {
@@ -82,14 +82,21 @@ function AudioClip({ src, transcript, onUnavailable }: AudioProps) {
       <button type="button" className="button" onClick={play}>
         <Icon name="speaker" /> {failed ? "Thử lại" : "Nghe"}
       </button>
-      {failed && <p lang="en">{transcript}</p>}
+      {failed && transcript && <p lang={lang}>{transcript}</p>}
     </div>
   );
 }
 
-type AudioProps = { src: string; transcript: string; onUnavailable: () => void };
+type AudioProps = {
+  src: string;
+  transcript?: string;
+  lang?: string;
+  onUnavailable: () => void;
+};
 
-export function Stimulus({ data, onUnavailable }: { data: Data; onUnavailable: () => void }) {
+type Props = { data: Data; lang?: string; onUnavailable: () => void };
+
+export function Stimulus({ data, lang, onUnavailable }: Props) {
   switch (data.kind) {
     case "objects":
       return (
@@ -158,7 +165,12 @@ export function Stimulus({ data, onUnavailable }: { data: Data; onUnavailable: (
       );
     case "audio":
       return (
-        <AudioClip src={data.src} transcript={data.transcript} onUnavailable={onUnavailable} />
+        <AudioClip
+          src={data.src}
+          transcript={data.transcript}
+          lang={lang}
+          onUnavailable={onUnavailable}
+        />
       );
   }
 }

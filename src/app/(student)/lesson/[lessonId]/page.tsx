@@ -14,6 +14,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
       <ExampleCard
         text={lesson.example?.text ?? lesson.objective}
         stimulus={lesson.example?.stimulus}
+        lang={subject.slug === "english" ? "en" : undefined}
         autoSpeak={curriculum.grade.autoSpeak}
       />
       <p className="text-center">
