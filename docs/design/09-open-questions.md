@@ -17,6 +17,8 @@ Các đề xuất dưới đây là mặc định để duyệt. Các quyết đ
 
 ## Chốt trước khi làm prototype và kiến trúc
 
+**Đã duyệt ngày 2026-12-24:** Q07–Q09 theo mặc định, giọng tiếng Việt miền Bắc. Q10 còn mở: chưa chỉ định người duyệt, bắt buộc trước khi phát hành nội dung.
+
 | Mã | Câu hỏi cần quyết định | Mặc định đề xuất |
 |---|---|---|
 | Q07 | Mỗi màn bài tập minh họa một lớp hay có phiên bản cho cả hai lớp? | Ba màn theo môn, có thể chuyển hồ sơ để mỗi màn hiển thị một biến thể lớp 1 hoặc lớp 3. Như vậy có ba màn, sáu mẫu dữ liệu. |

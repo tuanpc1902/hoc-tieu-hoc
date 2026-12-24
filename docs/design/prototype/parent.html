@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phụ huynh</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="" >
+<header class="top"><b>Khu vực phụ huynh</b><a class="btn" href="profiles.html">Khóa và thoát</a></header>
+<main class="wrap" data-gate><h1>Nhập PIN</h1><form data-pin><label for="pin">Mã PIN 4 số (bản mẫu: 1234)</label>
+<input id="pin" inputmode="numeric" type="password" maxlength="4" autocomplete="off"><button class="btn primary">Mở khóa</button><p role="alert" data-pinerr></p></form></main>
+<main class="wrap dash" data-dash hidden>
+<div class="tabs" role="group" aria-label="Chọn con"><button class="btn" data-child="0" aria-pressed="true">Minh · Lớp 1</button><button class="btn" data-child="1" aria-pressed="false">An · Lớp 3</button></div>
+<h1 data-title></h1><p class="note">Dữ liệu mẫu, 7 ngày gần nhất</p>
+<section class="stats" data-stats></section>
+<section class="panel"><h2>Tiến độ theo môn</h2><div data-bars></div></section>
+<section class="panel"><h2>Nên ôn lại</h2><ul data-review></ul></section>
+<section class="panel"><h2>Giờ học mỗi ngày</h2><label for="min">Số phút tối đa</label>
+<select id="min"><option>15</option><option selected>20</option><option>30</option><option>45</option></select>
+<button class="btn" data-save>Lưu</button> <button class="btn" data-extra>Cho thêm 10 phút hôm nay</button><p role="status" data-saved></p></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

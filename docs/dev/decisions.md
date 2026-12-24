@@ -20,3 +20,9 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 - Q04: giới hạn số phút theo ngày cho từng hồ sơ (thay cho "mỗi buổi").
 - Mở khóa bài tuần tự trong từng chủ đề; bài đã mở luôn ôn lại được.
 - Còn mở: Q07–Q10, repo Git.
+
+## 2026-12-24 · Người dùng duyệt đợt 2
+
+- Duyệt tài liệu 03–05, gồm các quy tắc ghi "Đề xuất" trong 03.
+- Q07–Q09 theo mặc định; giọng tiếng Việt miền Bắc.
+- Q10 còn mở. Repo Git còn mở.

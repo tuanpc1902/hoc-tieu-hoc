@@ -1,6 +1,6 @@
 # Kiến trúc thông tin
 
-**Đợt 2 · Chờ duyệt**
+**Đợt 2 · Đã duyệt ngày 2026-12-24**
 
 ## Sơ đồ trang
 

@@ -1,6 +1,6 @@
 # Luồng người dùng
 
-**Đợt 2 · Chờ duyệt**
+**Đợt 2 · Đã duyệt ngày 2026-12-24**
 
 Mã màn hình (S01, P01…) tra trong [kiến trúc thông tin](04-information-architecture.md). Hình thoi là chỗ hệ thống hoặc người dùng phải chọn.
 
@@ -22,7 +22,7 @@ Mã màn hình (S01, P01…) tra trong [kiến trúc thông tin](04-information-
 flowchart TD
   A[S00 Trang chào] --> B{Thiết bị đã có hồ sơ?}
   B -- Có --> C[S01 Chọn hồ sơ]
-  B -- Chưa --> D[P00 Phụ huynh bắt đầu]
+  B -- Chưa --> D[P00 Phụ huynh đăng ký hoặc đăng nhập]
   D --> E[Tạo PIN]
   E --> F[P03 Tạo hồ sơ: biệt danh, lớp, hình đại diện]
   F --> G[P03 Đặt số phút mỗi ngày]
@@ -31,7 +31,7 @@ flowchart TD
   H -- Không --> C
 ```
 
-Tài khoản phụ huynh và đồng bộ phụ thuộc Q09, sẽ chốt cùng kiến trúc. Luồng trên chỉ giả định một thiết bị.
+Bản đầu dùng trên một thiết bị tại một thời điểm, chưa đồng bộ (Q09). Tài khoản xem [kiến trúc](07-architecture.md).
 
 ## F2 · Chọn hồ sơ học sinh
 
@@ -119,4 +119,4 @@ flowchart TD
 
 - Sai PIN 5 lần: chờ 1 phút rồi thử lại.
 - Khu vực phụ huynh tự khóa khi rời đi hoặc sau 5 phút không thao tác.
-- Quên PIN: cách khôi phục phụ thuộc quyết định tài khoản (Q09).
+- Quên PIN: nhập lại mật khẩu tài khoản phụ huynh để đặt PIN mới.
