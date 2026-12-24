@@ -29,7 +29,12 @@ const stimulus = z.discriminatedUnion("kind", [
     minute: z.int().min(0).max(59),
   }),
   z.strictObject({ kind: z.literal("money"), notes: z.array(z.int().positive()).min(1) }),
-  z.strictObject({ kind: z.literal("shape"), shape: text, marks: z.array(text), alt: text }),
+  z.strictObject({
+    kind: z.literal("shape"),
+    shape: z.enum(["square", "rectangle", "triangle", "circle"]),
+    marks: z.array(text),
+    alt: text,
+  }),
   z.strictObject({ kind: z.literal("image"), src: text, alt: text }),
   z.strictObject({ kind: z.literal("passage"), title: text, paragraphs: z.array(text).min(1) }),
   z.strictObject({

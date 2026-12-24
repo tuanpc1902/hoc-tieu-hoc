@@ -33,3 +33,234 @@ h2 {
   outline: 3px solid var(--color-focus);
   outline-offset: 2px;
 }
+
+/* Exercise screens sit on plain paper: no grid behind a question. */
+.exercise {
+  background: var(--color-paper);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.ask,
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin: var(--space-4) 0;
+}
+
+.ask {
+  flex-wrap: nowrap;
+  text-align: left;
+}
+
+.ask h1 {
+  max-width: 30ch;
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+}
+
+.g1 .ask h1 {
+  font-size: var(--text-lg);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.columns {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-8);
+}
+
+.button,
+.tile,
+.slot,
+.blank,
+.select {
+  min-height: var(--target-child);
+  min-width: var(--target-child);
+  padding: var(--space-2) var(--space-4);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.button,
+.tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border-bottom-width: var(--press-depth);
+  cursor: pointer;
+}
+
+.button {
+  font-family: var(--font-display);
+}
+
+.button.primary {
+  background: var(--color-primary);
+  border-color: var(--color-ink);
+  color: var(--color-on-primary);
+}
+
+.button.round {
+  flex: none;
+  border-radius: var(--radius-pill);
+}
+
+.tile[aria-pressed="true"],
+.blank[aria-pressed="true"] {
+  border-color: var(--color-primary);
+  border-width: 5px;
+}
+
+[data-state="wrong"] {
+  background: var(--color-retry-bg);
+  border-color: var(--color-retry);
+  border-style: dashed;
+}
+
+[data-state="model"] {
+  outline: 5px dashed var(--color-hint);
+  outline-offset: 4px;
+}
+
+.slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 6rem;
+  border-style: dashed;
+}
+
+.blank {
+  width: 6ch;
+  text-align: center;
+  margin: 0 var(--space-2);
+}
+
+.answer-row .empty {
+  display: grid;
+  place-items: center;
+  width: var(--target-child);
+  height: var(--target-child);
+  border: var(--border-width) dashed var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.badge,
+.tile[data-pair]::before {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.tile[data-pair]::before {
+  content: attr(data-pair);
+}
+
+.model-answer {
+  color: var(--color-hint);
+  font-weight: 700;
+}
+
+.feedback:not(:empty) {
+  max-width: 40ch;
+  margin: var(--space-4) auto;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-hint-bg);
+}
+
+.feedback[data-kind="correct"] {
+  background: var(--color-correct-bg);
+}
+
+.feedback[data-kind="retry"] {
+  background: var(--color-retry-bg);
+}
+
+.icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.object,
+.card-image {
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+
+.figure {
+  display: block;
+  width: 10rem;
+  height: 10rem;
+  margin: var(--space-4) auto;
+}
+
+.picture {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.note {
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+}
+
+.passage {
+  max-width: 60ch;
+  margin: var(--space-4) auto;
+  padding: var(--space-4);
+  background: var(--color-page);
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+
+.table {
+  margin: var(--space-4) auto;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--color-border);
+  padding: var(--space-2) var(--space-4);
+}
+
+.checklist {
+  margin: var(--space-4) auto;
+  text-align: left;
+}
+
+.checklist label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--target-child);
+}
+
+.checklist input {
+  width: 1.5rem;
+  height: 1.5rem;
+}

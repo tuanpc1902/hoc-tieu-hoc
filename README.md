@@ -1,6 +1,6 @@
 # Học Tiểu học
 
-Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đang ở milestone M1 (nền móng).
+Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng) và M2 (khuôn bài tập).
 
 ## Chạy
 
@@ -17,6 +17,8 @@ cp .env.example .env && npm run db:deploy
 ```bash
 npm run dev
 ```
+
+Xem thử từng dạng bài tại `/sandbox` (chỉ có khi chạy `npm run dev`).
 
 ## Kiểm tra
 

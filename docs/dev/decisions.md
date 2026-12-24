@@ -36,3 +36,13 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 | `answer.placements` là danh sách thẻ chấp nhận cho mỗi ô; mỗi ô một thẻ. | Theo mục 2 của 06. |
 | SQLite có migration; PostgreSQL mới chỉ kiểm tra schema trong CI (`db push`). | Migration của Prisma gắn với một loại database. Migration PostgreSQL tạo khi chuẩn bị deploy. |
 | Ghim TypeScript 5.9, ESLint 9, Prisma 7.10.1. | Tránh bản major mới mà công cụ đi kèm có thể chưa hỗ trợ (chưa thử bản mới hơn). |
+
+## 2026-12-24 · M2: khuôn bài tập
+
+| Quyết định | Lý do |
+|---|---|
+| Trình làm bài chỉ nhận `PublicExercise` (không đáp án, không gợi ý) và gọi `submit` để chấm. | Theo 07: chấm ở server từ M3 mà không phải sửa giao diện. |
+| Lớp 1 chỉ chấm ngay khi chạm với trắc nghiệm. | Đó là khuôn một thao tác. |
+| Tranh tiền, đồ vật đếm và hình học là hình giữ chỗ. | Chưa có hình minh họa được duyệt. |
+| Ô trả tiền (chấm theo tổng) nhận nhiều thẻ; ô khác nhận một thẻ. | Theo mục 2 của 06. |
+| Hình học hiện chỉ có vuông, chữ nhật, tam giác, tròn. Góc và hình khối cần bổ sung trước M4. | Tên hình chưa vẽ được sẽ bị báo lỗi thay vì hiện ô trống. |
