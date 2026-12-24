@@ -124,7 +124,7 @@
         "text": "Sân hình chữ nhật dài 9 m, rộng 5 m.",
         "lang": "vi"
       },
-      "hint": "(9 + 5) × 2.",
+      "hint": "Chu vi hình chữ nhật bằng (dài + rộng) × 2.",
       "data": {
         "input": "keypad",
         "steps": [

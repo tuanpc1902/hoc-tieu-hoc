@@ -23,7 +23,7 @@
         "src": "img/cat.svg",
         "alt": "Con mèo"
       },
-      "hint": "Con mèo: cat.",
+      "hint": "Con mèo tiếng Anh đọc là gì? Nghe âm đầu tiên.",
       "data": {
         "input": "tiles",
         "tiles": ["d", "b", "c"],
@@ -52,7 +52,7 @@
         "src": "img/dog.svg",
         "alt": "Con chó"
       },
-      "hint": "Con chó: dog.",
+      "hint": "Con chó tiếng Anh đọc là gì? Nghe âm đầu tiên.",
       "data": {
         "input": "tiles",
         "tiles": ["d", "b", "c"],
@@ -81,7 +81,7 @@
         "src": "img/ball.svg",
         "alt": "Quả bóng"
       },
-      "hint": "Quả bóng: ball.",
+      "hint": "Quả bóng tiếng Anh đọc là gì? Nghe âm đầu tiên.",
       "data": {
         "input": "tiles",
         "tiles": ["p", "b", "d"],
@@ -110,7 +110,7 @@
         "src": "img/sun.svg",
         "alt": "Mặt trời"
       },
-      "hint": "Mặt trời: sun.",
+      "hint": "Mặt trời tiếng Anh đọc là gì? Nghe âm cuối cùng.",
       "data": {
         "input": "tiles",
         "tiles": ["t", "n", "m"],

@@ -105,7 +105,7 @@
         "text": "17 chia 5.",
         "lang": "vi"
       },
-      "hint": "5 × 3 = 15.",
+      "hint": "Tìm số lớn nhất trong bảng nhân 5 mà không quá 17.",
       "data": {
         "input": "keypad",
         "steps": [

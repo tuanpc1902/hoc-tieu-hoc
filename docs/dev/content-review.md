@@ -114,7 +114,7 @@ Ví dụ: 12 bé hơn 21, viết là 12 < 21.
 Mục tiêu: Thêm, bớt bằng tranh và tính trong phạm vi 10.
 Ví dụ: Có 3 quả, thêm 2 quả là 5 quả: 3 + 2 = 5. _(Hình vẽ 5 vật: Năm quả cam)_
 
-1. Có 3 con chim, thêm 2 con. Phép tính nào đúng?
+1. Có 3 con chim, thêm 2 con. Phép tính nào hợp với câu chuyện này?
    - 3 - 2 = 1 / 3 + 2 = 6 / **3 + 2 = 5**
    - Gợi ý: Thêm vào thì làm phép cộng.
 2. Tính.
@@ -157,19 +157,19 @@ Mục tiêu: Nhận biết trên, dưới, trái, phải, ở giữa.
 Ví dụ: Quả bóng này ở dưới cái bàn. _(Tranh img/pos-under.svg: Quả bóng dưới bàn)_
 
 1. Quả bóng ở đâu? _(Tranh img/pos-under.svg: Cái bàn và quả bóng)_
-   - Bên trái bàn / Ở trên bàn / **Ở dưới bàn**
+   - Ở bên trái bàn / Ở trên bàn / **Ở dưới bàn**
    - Gợi ý: Nhìn xem bóng cao hay thấp hơn mặt bàn.
 2. Quả bóng ở đâu? _(Tranh img/pos-above.svg: Cái bàn và quả bóng)_
-   - Ở dưới bàn / Bên phải bàn / **Ở trên bàn**
+   - Ở dưới bàn / Ở bên phải bàn / **Ở trên bàn**
    - Gợi ý: Nhìn mặt bàn.
-3. Quả bóng ở bên nào cái bàn? _(Tranh img/pos-left.svg: Cái bàn và quả bóng)_
+3. Quả bóng ở bên nào của cái bàn? _(Tranh img/pos-left.svg: Cái bàn và quả bóng)_
    - Bên phải / **Bên trái**
    - Gợi ý: Tay con viết bài thường là tay phải.
 4. Quả bóng ở đâu? _(Tranh img/pos-between.svg: Hai cái hộp và quả bóng)_
    - Ở trong hộp / Ở trên hộp / **Ở giữa hai hộp**
    - Gợi ý: Mỗi bên có một cái hộp.
 5. Chọn hình quả bóng ở bên phải bàn.
-   - **[tranh img/pos-right.svg: Hình thứ nhất]** / [tranh img/pos-under.svg: Hình thứ ba] / [tranh img/pos-left.svg: Hình thứ hai]
+   - **[tranh img/pos-right.svg: Hình thứ nhất]** / [tranh img/pos-under.svg: Hình thứ hai] / [tranh img/pos-left.svg: Hình thứ ba]
    - Gợi ý: Bên phải là phía tay phải của con.
 
 ### [ ] Hình học và đo lường: Hình phẳng và khối
@@ -186,11 +186,11 @@ Ví dụ: Mặt đồng hồ này có dạng hình tròn. _(Tranh img/clock-face
 3. Nối hình với tên.
    - [tranh img/square.svg: Hình có bốn cạnh bằng nhau] → Hình vuông; [tranh img/rectangle.svg: Hình có hai cạnh dài, hai cạnh ngắn] → Hình chữ nhật; [tranh img/triangle.svg: Hình có ba cạnh] → Hình tam giác
    - Gợi ý: Đếm số cạnh và xem độ dài cạnh.
-4. Nối đồ vật với hình.
+4. Nối đồ vật với hình hoặc khối.
    - [tranh img/clock-face.svg: Đồng hồ treo tường] → Hình tròn; [tranh img/shoebox.svg: Hộp đựng giày] → Khối hộp chữ nhật
    - Gợi ý: Nhìn hình dạng bên ngoài.
 5. Hình nào là khối lập phương?
-   - [tranh img/cuboid.svg: Khối thứ hai] / [tranh img/square.svg: Hình có bốn cạnh bằng nhau] / **[tranh img/cube.svg: Khối thứ nhất]**
+   - [tranh img/cuboid.svg: Khối thứ nhất] / [tranh img/square.svg: Hình có bốn cạnh bằng nhau] / **[tranh img/cube.svg: Khối thứ ba]**
    - Gợi ý: Khối lập phương có các mặt đều là hình vuông.
 
 ### [ ] Hình học và đo lường: Dài, ngắn và xăng-ti-mét
@@ -207,7 +207,7 @@ Ví dụ: Đầu bút ở vạch 0, cuối bút ở vạch 6: bút dài 6 cm. _(
 3. Bút chì dài mấy xăng-ti-mét? _(Tranh img/ruler-8.svg: Bút chì đặt trên thước)_
    - 9 cm / 7 cm / **8 cm**
    - Gợi ý: Nhìn vạch ở đầu nhọn.
-4. Số đo nào dài nhất?
+4. Số đo nào lớn nhất?
    - 7 cm / 5 cm / **9 cm**
    - Gợi ý: Số lớn hơn thì dài hơn.
 5. Tính.
@@ -230,10 +230,10 @@ Ví dụ: Kim ngắn chỉ số 7, kim dài chỉ số 12: 7 giờ. _(Đồng h�
    - Gợi ý: Xem kim ngắn.
 4. Xếp các ngày theo thứ tự.
    - Thứ Hai · Thứ Ba · Thứ Tư
-   - Gợi ý: Sau thứ Hai là thứ Ba.
+   - Gợi ý: Đọc lần lượt các ngày trong tuần, bắt đầu từ ngày đầu tuần học.
 5. Ngày sau thứ Bảy là ngày nào?
    - **Chủ nhật** / Thứ Hai / Thứ Sáu
-   - Gợi ý: Cuối tuần có thứ Bảy và Chủ nhật.
+   - Gợi ý: Đọc lần lượt các ngày trong tuần đến thứ Bảy, rồi đọc tiếp.
 
 ### [ ] Thực hành: Đo đồ vật quanh em
 
@@ -242,7 +242,7 @@ Ví dụ: Đặt đầu vật đúng vạch 0 rồi đọc số ở đầu kia. 
 
 1. Đo đúng thì đầu vật đặt ở vạch nào?
    - Vạch 5 / **Vạch 0** / Vạch 1
-   - Gợi ý: Bắt đầu đo từ số 0.
+   - Gợi ý: Nhìn trên thước, con bắt đầu đếm từ vạch nào?
 2. Bút đặt từ vạch 0 đến vạch 4. Bút dài bao nhiêu? _(Tranh img/ruler-4.svg: Bút chì trên thước)_
    - **4 cm** / 3 cm / 5 cm
    - Gợi ý: Đọc số ở đầu bên phải.
@@ -250,7 +250,7 @@ Ví dụ: Đặt đầu vật đúng vạch 0 rồi đọc số ở đầu kia. 
    - Tự kiểm: Con đặt đầu bút ở vạch 0; Con đọc số ở đầu kia; Con nói số đo có chữ xăng-ti-mét
 4. Đo chiều dài một quyển vở nhỏ.
    - Tự kiểm: Con đặt thước thẳng theo mép vở; Con đọc số đo
-5. Đơn vị nào dùng để ghi số đo trên thước này?
+5. Thước kẻ dùng đơn vị nào để đo độ dài?
    - **cm** / giờ / đồng
    - Gợi ý: Thước đo độ dài.
 
@@ -296,7 +296,7 @@ Ví dụ: b đứng trước an thành ban.
    - Gợi ý: Đọc to từng âm rồi chọn lại nhé.
 5. Tiếng nào có vần “an”?
    - lam / la / **lan**
-   - Gợi ý: Vần an kết thúc bằng n.
+   - Gợi ý: Đọc to từng tiếng và nghe phần đứng sau âm đầu.
 
 ### [ ] Đọc: Đọc câu ngắn
 
@@ -347,10 +347,10 @@ Ví dụ: Nhìn kĩ từng chữ rồi chép lại.
 
 1. Chọn chữ còn thiếu.
    - **l**á cây
-   - Gợi ý: Lá cây bắt đầu bằng l.
+   - Gợi ý: Đây là thứ mọc trên cành cây, thường có màu xanh.
 2. Chọn vần còn thiếu.
    - cái b**àn**
-   - Gợi ý: Ta ngồi học ở cái bàn.
+   - Gợi ý: Đây là đồ vật có mặt phẳng và chân, con kê vở lên để viết.
 3. Chọn chữ còn thiếu.
    - **B**é đi học
    - Gợi ý: Chữ đầu câu viết hoa.
@@ -358,7 +358,7 @@ Ví dụ: Nhìn kĩ từng chữ rồi chép lại.
    - Mẹ · mua · cá.
    - Gợi ý: Câu bắt đầu bằng chữ viết hoa.
 5. Chép câu “Bé yêu mẹ.” vào vở.
-   - Tự kiểm: Con viết hoa chữ đầu câu; Con đặt đúng dấu nặng; Con có dấu chấm cuối câu
+   - Tự kiểm: Con viết hoa chữ đầu câu; Con đặt đúng dấu sắc và dấu nặng; Con có dấu chấm cuối câu
 
 ### [ ] Nói và nghe: Kể lại theo thứ tự
 
@@ -392,10 +392,10 @@ Ví dụ: Bạn nói “Hello!”, con đáp “Hello!”.
    - Gợi ý: Đáp lại cùng lời chào.
 2. Khi ra về, con nói gì?
    - Sorry! / Hello! / **Goodbye!**
-   - Gợi ý: Lời tạm biệt bắt đầu bằng Good.
+   - Gợi ý: Con đang chào tạm biệt.
 3. Bạn cho con bút. Con nói gì?
    - **Thank you!** / Goodbye! / Hello!
-   - Gợi ý: Lời cảm ơn.
+   - Gợi ý: Khi được bạn giúp, con nói lời gì?
 4. Nối lời nói với nghĩa.
    - Hello → Xin chào; Goodbye → Tạm biệt; Thank you → Cảm ơn
    - Gợi ý: Con đọc to từng câu.
@@ -440,7 +440,7 @@ Ví dụ: Mum là mẹ, dad là bố.
 4. Nối từ với nghĩa.
    - grandma → bà; grandpa → ông; sister → chị, em gái
    - Gợi ý: Grandma là bà.
-5. Con nói về mẹ thế nào?
+5. Con giới thiệu mẹ thế nào?
    - This is my dad. / This is a book. / **This is my mum.**
    - Gợi ý: Mẹ là mum.
 
@@ -472,16 +472,16 @@ Ví dụ: “cat” bắt đầu bằng chữ c. _(Tranh img/cat.svg: Con mèo)_
 
 1. Chọn chữ còn thiếu. _(Tranh img/cat.svg: Con mèo)_
    - **c**at
-   - Gợi ý: Con mèo: cat.
+   - Gợi ý: Con mèo tiếng Anh đọc là gì? Nghe âm đầu tiên.
 2. Chọn chữ còn thiếu. _(Tranh img/dog.svg: Con chó)_
    - **d**og
-   - Gợi ý: Con chó: dog.
+   - Gợi ý: Con chó tiếng Anh đọc là gì? Nghe âm đầu tiên.
 3. Chọn chữ còn thiếu. _(Tranh img/ball.svg: Quả bóng)_
    - **b**all
-   - Gợi ý: Quả bóng: ball.
+   - Gợi ý: Quả bóng tiếng Anh đọc là gì? Nghe âm đầu tiên.
 4. Chọn chữ còn thiếu. _(Tranh img/sun.svg: Mặt trời)_
    - su**n**
-   - Gợi ý: Mặt trời: sun.
+   - Gợi ý: Mặt trời tiếng Anh đọc là gì? Nghe âm cuối cùng.
 5. Từ nào bắt đầu bằng chữ b?
    - cat / dog / **book**
    - Gợi ý: Nhìn chữ đầu tiên.
@@ -507,7 +507,7 @@ Ví dụ: 23 405 gồm 2 chục nghìn, 3 nghìn, 4 trăm và 5 đơn vị.
    - Gợi ý: Số có ít chữ số hơn thì bé hơn.
 5. Trong số 94 120, chữ số 9 có giá trị là bao nhiêu?
    - **90000**
-   - Gợi ý: Chữ số 9 ở hàng chục nghìn.
+   - Gợi ý: Xem chữ số 9 đứng ở hàng nào.
 6. Số liền sau của 39 999 là:
    - **40000**
    - Gợi ý: Cộng thêm 1.
@@ -522,7 +522,7 @@ Ví dụ: X là 10, V là 5, I là 1. XIV là 14.
    - Gợi ý: I đứng trước X hoặc V thì bớt 1.
 2. XII là số nào?
    - **12** / 11 / 21 / 8
-   - Gợi ý: 10 cộng 2.
+   - Gợi ý: X là 10, mỗi chữ I đứng sau thì thêm 1.
 3. Số 19 viết là:
    - IXX / XVIIII / XXI / **XIX**
    - Gợi ý: 10 cộng 9.
@@ -534,7 +534,7 @@ Ví dụ: X là 10, V là 5, I là 1. XIV là 14.
    - Gợi ý: Đổi từng số ra chữ số thường.
 6. XVIII là số nào?
    - **18**
-   - Gợi ý: 10 + 5 + 3.
+   - Gợi ý: Tách số thành X, V và III rồi cộng lại.
 
 ### [ ] Số và phép tính: Cộng, trừ số lớn
 
@@ -579,7 +579,7 @@ Ví dụ: 17 chia 5 được 3, dư 2.
    - Gợi ý: Chia từ hàng trăm.
 5. 17 chia 5.
    - Thương là **3**; Số dư là **2**
-   - Gợi ý: 5 × 3 = 15.
+   - Gợi ý: Tìm số lớn nhất trong bảng nhân 5 mà không quá 17.
 6. Trong phép chia cho 6, số dư lớn nhất là:
    - 6 / 1 / **5** / 7
    - Gợi ý: Số dư phải bé hơn số chia.
@@ -613,19 +613,19 @@ Ví dụ: Trong (2 + 3) × 4, tính trong ngoặc trước.
 Mục tiêu: Giải bài toán có hai bước tính.
 Ví dụ: 2 hộp, mỗi hộp 5 bút là 10 bút. Tặng 3 bút thì còn 7 bút.
 
-1. Có 4 hộp, mỗi hộp 6 bút. Lan tặng bạn 5 bút. Lan còn lại bao nhiêu bút?
+1. Lan có 4 hộp, mỗi hộp 6 bút. Lan tặng bạn 5 bút. Lan còn lại bao nhiêu bút?
    - Có tất cả **24** bút.; Còn lại **19** bút.
    - Gợi ý: Tìm tổng số bút trước, rồi mới trừ.
-2. Có 3 hộp, mỗi hộp 8 bút. Lan tặng bạn 7 bút. Lan còn lại bao nhiêu bút?
+2. Lan có 3 hộp, mỗi hộp 8 bút. Lan tặng bạn 7 bút. Lan còn lại bao nhiêu bút?
    - Có tất cả **24** bút.; Còn lại **17** bút.
    - Gợi ý: Tìm tổng số bút trước, rồi mới trừ.
-3. Có 5 hộp, mỗi hộp 5 bút. Lan tặng bạn 9 bút. Lan còn lại bao nhiêu bút?
+3. Lan có 5 hộp, mỗi hộp 5 bút. Lan tặng bạn 9 bút. Lan còn lại bao nhiêu bút?
    - Có tất cả **25** bút.; Còn lại **16** bút.
    - Gợi ý: Tìm tổng số bút trước, rồi mới trừ.
-4. Có 6 hộp, mỗi hộp 4 bút. Lan tặng bạn 6 bút. Lan còn lại bao nhiêu bút?
+4. Lan có 6 hộp, mỗi hộp 4 bút. Lan tặng bạn 6 bút. Lan còn lại bao nhiêu bút?
    - Có tất cả **24** bút.; Còn lại **18** bút.
    - Gợi ý: Tìm tổng số bút trước, rồi mới trừ.
-5. Có 2 hộp, mỗi hộp 9 bút. Lan tặng bạn 4 bút. Lan còn lại bao nhiêu bút?
+5. Lan có 2 hộp, mỗi hộp 9 bút. Lan tặng bạn 4 bút. Lan còn lại bao nhiêu bút?
    - Có tất cả **18** bút.; Còn lại **14** bút.
    - Gợi ý: Tìm tổng số bút trước, rồi mới trừ.
 
@@ -659,10 +659,10 @@ Mục tiêu: Nhận biết góc vuông, trung điểm, yếu tố hình tròn v�
 Ví dụ: Góc vuông giống góc của quyển vở.
 
 1. Hình nào là góc vuông?
-   - [tranh img/angle-obtuse.svg: Góc thứ ba] / **[tranh img/angle-right.svg: Góc thứ nhất]** / [tranh img/angle-acute.svg: Góc thứ hai]
+   - [tranh img/angle-obtuse.svg: Góc thứ nhất] / **[tranh img/angle-right.svg: Góc thứ hai]** / [tranh img/angle-acute.svg: Góc thứ ba]
    - Gợi ý: So với góc của quyển vở.
-2. Hình nào có điểm giữa là trung điểm?
-   - [tranh img/mid-off.svg: Ba điểm không thẳng hàng] / [tranh img/mid-no.svg: Đoạn thẳng thứ hai] / **[tranh img/mid-yes.svg: Đoạn thẳng thứ nhất]**
+2. Ở hình nào, điểm nằm giữa là trung điểm của đoạn thẳng?
+   - [tranh img/mid-off.svg: Ba điểm không thẳng hàng] / [tranh img/mid-no.svg: Đoạn thẳng thứ hai] / **[tranh img/mid-yes.svg: Đoạn thẳng thứ ba]**
    - Gợi ý: Trung điểm nằm trên đoạn thẳng và chia đôi đoạn thẳng.
 3. Đoạn thẳng trong hình gọi là gì? _(Tranh img/circle-radius.svg: Hình tròn có một đoạn từ tâm ra đường tròn)_
    - Tâm / **Bán kính** / Đường kính / Cạnh
@@ -696,7 +696,7 @@ Ví dụ: Hình chữ nhật 6 cm và 4 cm: chu vi (6 + 4) × 2 = 20 cm.
    - Gợi ý: Cùng đơn vị đo.
 5. Sân hình chữ nhật dài 9 m, rộng 5 m.
    - Chu vi: **28** m
-   - Gợi ý: (9 + 5) × 2.
+   - Gợi ý: Chu vi hình chữ nhật bằng (dài + rộng) × 2.
 6. Hình vuông có chu vi 36 cm.
    - Cạnh dài **9** cm
    - Gợi ý: Chia chu vi cho 4.
@@ -723,7 +723,7 @@ Ví dụ: 1 l = 1 000 ml, 1 kg = 1 000 g.
    - Gợi ý: Đây là đơn vị đo dung tích.
 6. Tính.
    - 500 g + 500 g = **1** kg
-   - Gợi ý: 1 000 g là 1 kg.
+   - Gợi ý: Cộng số gam trước, rồi đổi sang ki-lô-gam.
 
 ### [ ] Hình học và đo lường: Đồng hồ và lịch
 
@@ -735,7 +735,7 @@ Ví dụ: Kim dài chỉ từng phút, kim ngắn chỉ giờ.
    - Gợi ý: Xem kim ngắn trước.
 2. Đồng hồ chỉ mấy giờ? _(Đồng hồ 2:45)_
    - **2 giờ 45 phút** / 3 giờ 45 phút / 2 giờ 9 phút / 9 giờ 10 phút
-   - Gợi ý: Kim dài chỉ số 9 là 45 phút.
+   - Gợi ý: Kim dài chỉ số mấy? Từ số này sang số kế tiếp là 5 phút.
 3. 1 giờ có bao nhiêu phút?
    - **60** phút
    - Gợi ý: Kim dài đi một vòng.
@@ -744,7 +744,7 @@ Ví dụ: Kim dài chỉ từng phút, kim ngắn chỉ giờ.
    - Gợi ý: Đếm trên mu bàn tay.
 5. Một năm có bao nhiêu tháng?
    - **12** tháng
-   - Gợi ý: Từ tháng Một đến tháng Mười hai.
+   - Gợi ý: Đếm lần lượt các tháng, bắt đầu từ tháng Một.
 6. Theo lịch, ngày 10 là thứ mấy? _(Bảng Hai, Ba, Tư, Năm, Sáu, Bảy, CN / 1, 2, 3, 4, 5, 6, 7 / 8, 9, 10, 11, 12, 13, 14)_
    - Thứ Ba / **Thứ Tư** / Thứ Năm / Thứ Hai
    - Gợi ý: Tìm số 10 rồi nhìn lên đầu cột.
@@ -766,10 +766,10 @@ Ví dụ: 10 000 đồng và 5 000 đồng là 15 000 đồng.
 4. Con có 50 000 đồng, mua vở hết 30 000 đồng. Còn lại bao nhiêu?
    - **20000** đồng
    - Gợi ý: Lấy số tiền có trừ số tiền mua.
-5. Tờ tiền nào lớn hơn cả?
+5. Tờ tiền nào có giá trị lớn nhất?
    - 100 000 đồng / 50 000 đồng / 200 000 đồng / **500 000 đồng**
    - Gợi ý: So các số.
-6. Mua 3 cái bút, mỗi cái 4 000 đồng.
+6. Mua 3 cái bút, mỗi cái 4 000 đồng. Hết bao nhiêu tiền?
    - Hết **12000** đồng
    - Gợi ý: 4 000 × 3.
 
@@ -790,12 +790,12 @@ Ví dụ: Mỗi cột cho biết số sách của một ngày.
 4. Cả ba ngày mượn mấy cuốn? _(Bảng Ngày, Thứ Hai, Thứ Ba, Thứ Tư / Số sách mượn, 4, 7, 5)_
    - **16** cuốn
    - Gợi ý: Cộng ba số.
-5. Thứ Ba mượn nhiều hơn Thứ Tư mấy cuốn? _(Bảng Ngày, Thứ Hai, Thứ Ba, Thứ Tư / Số sách mượn, 4, 7, 5)_
+5. Thứ Ba mượn nhiều hơn thứ Tư mấy cuốn? _(Bảng Ngày, Thứ Hai, Thứ Ba, Thứ Tư / Số sách mượn, 4, 7, 5)_
    - **2** cuốn
-   - Gợi ý: Lấy 7 trừ 5.
-6. Thứ Hai và Thứ Tư mượn mấy cuốn? _(Bảng Ngày, Thứ Hai, Thứ Ba, Thứ Tư / Số sách mượn, 4, 7, 5)_
+   - Gợi ý: Tìm số của thứ Ba và thứ Tư, rồi làm phép trừ.
+6. Thứ Hai và thứ Tư mượn tất cả mấy cuốn? _(Bảng Ngày, Thứ Hai, Thứ Ba, Thứ Tư / Số sách mượn, 4, 7, 5)_
    - **9** cuốn
-   - Gợi ý: Cộng 4 với 5.
+   - Gợi ý: Tìm số của thứ Hai và thứ Tư, rồi làm phép cộng.
 
 ### [ ] Thống kê và xác suất: Khả năng xảy ra
 
@@ -827,7 +827,7 @@ Mục tiêu: Đặt êke đúng để kiểm tra góc vuông.
 Ví dụ: Đỉnh góc vuông của êke trùng đỉnh góc cần kiểm tra.
 
 1. Hình nào đặt êke đúng?
-   - [tranh img/eke-off.svg: Êke thứ hai] / **[tranh img/eke-ok.svg: Êke thứ nhất]**
+   - [tranh img/eke-off.svg: Êke thứ nhất] / **[tranh img/eke-ok.svg: Êke thứ hai]**
    - Gợi ý: Đỉnh và một cạnh phải trùng nhau.
 2. Êke dùng để kiểm tra:
    - nhiệt độ / cân nặng / **góc vuông**
@@ -836,7 +836,7 @@ Ví dụ: Đỉnh góc vuông của êke trùng đỉnh góc cần kiểm tra.
    - Ngoài góc / **Trùng đỉnh của góc** / Ở giữa một cạnh
    - Gợi ý: Đặt đỉnh trước, rồi đến cạnh.
 4. Góc nào trùng khít với góc vuông của êke?
-   - [tranh img/angle-acute.svg: Góc thứ hai] / [tranh img/angle-obtuse.svg: Góc thứ ba] / **[tranh img/angle-right.svg: Góc thứ nhất]**
+   - [tranh img/angle-acute.svg: Góc thứ nhất] / [tranh img/angle-obtuse.svg: Góc thứ hai] / **[tranh img/angle-right.svg: Góc thứ ba]**
    - Gợi ý: Tìm góc giống góc quyển vở.
 5. Dùng êke kiểm tra một góc bàn.
    - Tự kiểm: Con đặt đỉnh êke trùng đỉnh góc; Con đặt một cạnh êke dọc cạnh bàn; Con nói góc đó có vuông không
@@ -874,7 +874,7 @@ Ví dụ: Đọc cả đoạn, rồi tìm câu có thông tin cần trả lời.
 Mục tiêu: Tìm ý chính và đọc thông tin trong bài và bảng.
 Ví dụ: Với bảng, tìm đúng hàng rồi đúng cột.
 
-1. Thư viện mở cửa ngày thứ Ba lúc mấy giờ? _(Bảng Ngày, Mở cửa, Đóng cửa / Thứ Hai, 7 giờ, 16 giờ / Thứ Ba, 8 giờ, 17 giờ)_
+1. Ngày thứ Ba, thư viện mở cửa lúc mấy giờ? _(Bảng Ngày, Mở cửa, Đóng cửa / Thứ Hai, 7 giờ, 16 giờ / Thứ Ba, 8 giờ, 17 giờ)_
    - **8** giờ
    - Gợi ý: Tìm hàng Thứ Ba, cột Mở cửa.
 2. Thứ Hai thư viện đóng cửa lúc mấy giờ? _(Bảng Ngày, Mở cửa, Đóng cửa / Thứ Hai, 7 giờ, 16 giờ / Thứ Ba, 8 giờ, 17 giờ)_
@@ -883,7 +883,7 @@ Ví dụ: Với bảng, tìm đúng hàng rồi đúng cột.
 3. Mỗi lần được mượn mấy cuốn? _(Đọc “Thư viện trường em”: Thư viện mở cửa từ thứ Hai đến thứ Sáu. Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự.)_
    - **2** cuốn
    - Gợi ý: Đọc đoạn thứ hai.
-4. Được mượn trong bao nhiêu ngày? _(Đọc “Thư viện trường em”: Thư viện mở cửa từ thứ Hai đến thứ Sáu. Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự.)_
+4. Sách được mượn trong bao nhiêu ngày? _(Đọc “Thư viện trường em”: Thư viện mở cửa từ thứ Hai đến thứ Sáu. Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự.)_
    - **7** ngày
    - Gợi ý: Đọc đoạn thứ hai.
 5. Khi đọc ở thư viện, em cần: _(Đọc “Thư viện trường em”: Thư viện mở cửa từ thứ Hai đến thứ Sáu. Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự.)_
@@ -976,7 +976,7 @@ Ví dụ: Nhớ ai làm gì, việc nào trước, việc nào sau.
    - Gợi ý: Đọc đoạn thứ hai.
 3. Sau mấy hôm thì mầm nhú lên? _(Đọc “Cây đậu”: Chủ nhật, Nam gieo một hạt đậu vào chậu đất. Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên.)_
    - **5** hôm
-   - Gợi ý: Tìm chữ “Năm”.
+   - Gợi ý: Tìm câu nói về mầm xanh.
 4. Xếp ba sự việc. _(Đọc “Cây đậu”: Chủ nhật, Nam gieo một hạt đậu vào chậu đất. Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên.)_
    - Nam gieo hạt · Nam tưới nước · Mầm xanh nhú lên
    - Gợi ý: Đọc từ đầu truyện.
@@ -1045,7 +1045,7 @@ Ví dụ: The cat is in the kitchen.
 2. Read and answer. _(Đọc “My family”: This is my family. My dad is a doctor. My mum is a teacher. I have one brother. His name is Ben. He is five.)_
    - His name is **Ben**.
    - Gợi ý: Tìm câu “His name is”.
-3. What is mum’s job? _(Đọc “My family”: This is my family. My dad is a doctor. My mum is a teacher. I have one brother. His name is Ben. He is five.)_
+3. What is Mum’s job? _(Đọc “My family”: This is my family. My dad is a doctor. My mum is a teacher. I have one brother. His name is Ben. He is five.)_
    - A doctor / A farmer / **A teacher**
    - Gợi ý: Đọc câu về “My mum”.
 4. How old is Ben? _(Đọc “My family”: This is my family. My dad is a doctor. My mum is a teacher. I have one brother. His name is Ben. He is five.)_
@@ -1068,8 +1068,8 @@ Ví dụ: There are two balls.
    - Gợi ý: Two là số nhiều.
 2. Complete the sentence. _(Tranh img/kite.svg: Cái diều)_
    - There **is** a kite.
-   - Gợi ý: Một đồ vật dùng “is”.
-3. What colour is the sun in the picture? _(Tranh img/sun.svg: Mặt trời màu vàng)_
+   - Gợi ý: Ở đây chỉ có một cái diều: số ít.
+3. What colour is the sun in the picture? _(Tranh img/sun.svg: Mặt trời)_
    - **Yellow** / Green / Blue
    - Gợi ý: Yellow là màu vàng.
 4. Match the word and the picture.
@@ -1094,10 +1094,10 @@ Ví dụ: Book begins with b.
    - Gợi ý: Nhìn chữ cái đầu.
 3. Complete the word. _(Tranh img/house.svg: Ngôi nhà)_
    - **h**ouse
-   - Gợi ý: Ngôi nhà: house.
+   - Gợi ý: Ngôi nhà tiếng Anh đọc là gì? Nghe âm đầu tiên.
 4. Complete the word. _(Tranh img/tree.svg: Cái cây)_
    - t**r**ee
-   - Gợi ý: Cái cây: tree.
+   - Gợi ý: Cái cây tiếng Anh đọc là gì? Nghe âm đứng sau t.
 5. Which one is a flower?
    - **[tranh img/flower.svg: Bông hoa]** / [tranh img/car.svg: Ô tô] / [tranh img/house.svg: Ngôi nhà]
    - Gợi ý: Flower là hoa.

@@ -13,7 +13,7 @@
         "text": "Chọn chữ còn thiếu.",
         "lang": "vi"
       },
-      "hint": "Lá cây bắt đầu bằng l.",
+      "hint": "Đây là thứ mọc trên cành cây, thường có màu xanh.",
       "data": {
         "input": "tiles",
         "tiles": ["l", "m", "n"],
@@ -37,7 +37,7 @@
         "text": "Chọn vần còn thiếu.",
         "lang": "vi"
       },
-      "hint": "Ta ngồi học ở cái bàn.",
+      "hint": "Đây là đồ vật có mặt phẳng và chân, con kê vở lên để viết.",
       "data": {
         "input": "tiles",
         "tiles": ["ài", "àn", "àng"],
@@ -116,7 +116,7 @@
       "data": {
         "checklist": [
           "Con viết hoa chữ đầu câu",
-          "Con đặt đúng dấu nặng",
+          "Con đặt đúng dấu sắc và dấu nặng",
           "Con có dấu chấm cuối câu"
         ]
       }

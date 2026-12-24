@@ -140,7 +140,7 @@
       "id": "g3-math-money-005",
       "type": "choice",
       "prompt": {
-        "text": "Tờ tiền nào lớn hơn cả?",
+        "text": "Tờ tiền nào có giá trị lớn nhất?",
         "lang": "vi"
       },
       "hint": "So các số.",
@@ -172,7 +172,7 @@
       "id": "g3-math-money-006",
       "type": "fill-blank",
       "prompt": {
-        "text": "Mua 3 cái bút, mỗi cái 4 000 đồng.",
+        "text": "Mua 3 cái bút, mỗi cái 4 000 đồng. Hết bao nhiêu tiền?",
         "lang": "vi"
       },
       "hint": "4 000 × 3.",

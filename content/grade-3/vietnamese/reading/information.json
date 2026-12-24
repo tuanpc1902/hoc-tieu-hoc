@@ -10,7 +10,7 @@
       "id": "g3-viet-information-001",
       "type": "fill-blank",
       "prompt": {
-        "text": "Thư viện mở cửa ngày thứ Ba lúc mấy giờ?",
+        "text": "Ngày thứ Ba, thư viện mở cửa lúc mấy giờ?",
         "lang": "vi"
       },
       "stimulus": {
@@ -103,7 +103,7 @@
       "id": "g3-viet-information-004",
       "type": "fill-blank",
       "prompt": {
-        "text": "Được mượn trong bao nhiêu ngày?",
+        "text": "Sách được mượn trong bao nhiêu ngày?",
         "lang": "vi"
       },
       "stimulus": {

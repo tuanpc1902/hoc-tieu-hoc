@@ -47,7 +47,7 @@
         "src": "img/kite.svg",
         "alt": "Cái diều"
       },
-      "hint": "Một đồ vật dùng “is”.",
+      "hint": "Ở đây chỉ có một cái diều: số ít.",
       "data": {
         "input": "tiles",
         "tiles": ["am", "is", "are"],
@@ -74,7 +74,7 @@
       "stimulus": {
         "kind": "image",
         "src": "img/sun.svg",
-        "alt": "Mặt trời màu vàng"
+        "alt": "Mặt trời"
       },
       "hint": "Yellow là màu vàng.",
       "data": {
