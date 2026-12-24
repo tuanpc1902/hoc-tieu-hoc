@@ -1,37 +1,20 @@
-import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
-import Database from "better-sqlite3";
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
-import { PrismaClient } from "../../generated/prisma/client";
 import { loadCurriculum, type Curriculum } from "../content/load";
 import { solve } from "../exercise/judge";
+import { testDb } from "../test-db";
 import { answerExercise, skipExercise, type Deps } from "./service";
 
-const dir = mkdtempSync(join(tmpdir(), "learn-"));
-let db: PrismaClient;
+const store = testDb();
+const db = store.db;
 let curriculum: Curriculum;
 let childId: string;
 let now = new Date("2026-12-24T03:00:00Z");
 
 beforeAll(async () => {
-  const file = join(dir, "test.db");
-  const sqlite = new Database(file);
-  for (const name of readdirSync("prisma/migrations", { withFileTypes: true })) {
-    if (name.isDirectory()) {
-      sqlite.exec(readFileSync(`prisma/migrations/${name.name}/migration.sql`, "utf8"));
-    }
-  }
-  sqlite.close();
-  db = new PrismaClient({ adapter: new PrismaBetterSqlite3({ url: `file:${file}` }) });
   curriculum = await loadCurriculum(1);
 });
 
-afterAll(async () => {
-  await db.$disconnect();
-  rmSync(dir, { recursive: true, force: true });
-});
+afterAll(store.close);
 
 beforeEach(async () => {
   await db.parent.deleteMany();
@@ -129,5 +112,12 @@ describe("answering a lesson", () => {
     const both = await Promise.all([answer(first!, 4), answer(first!, 4)]);
     expect(both.every((r) => r.verdict.correct)).toBe(true);
     expect(await stars()).toBe(1);
+  });
+
+  it("says when time is up, then refuses to start another question", async () => {
+    await db.child.update({ where: { id: childId }, data: { dailyMinutes: 0 } });
+    await expect(answer(first!, 0)).resolves.toMatchObject({ timeUp: true });
+    await expect(answer(first!, 1)).rejects.toThrow("Time is up");
+    expect(await progress()).toMatchObject([{ nextExerciseIndex: 1 }]);
   });
 });

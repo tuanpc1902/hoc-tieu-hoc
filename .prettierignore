@@ -5,3 +5,4 @@ package-lock.json
 prisma/migrations
 AGENTS.md
 tsconfig.json
+.claude

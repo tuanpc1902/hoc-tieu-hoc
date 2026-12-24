@@ -3,12 +3,13 @@ import { Mascot } from "@/components/student/Mascot";
 import { TopBar } from "@/components/student/TopBar";
 import { findLesson, SUBJECTS } from "@/lib/content/load";
 import { resumeLesson } from "@/lib/learn/queries";
-import { student } from "@/lib/session";
+import { requireTime, student } from "@/lib/session";
 
 export const metadata = { title: "Trang chủ" };
 
 export default async function LearnPage() {
   const { child, curriculum } = await student();
+  await requireTime(child);
   const resumeId = await resumeLesson(child.id, curriculum);
   const resume = resumeId ? findLesson(curriculum, resumeId) : undefined;
 
@@ -53,6 +54,9 @@ export default async function LearnPage() {
       <p className="text-center">
         <Link className="button" href="/rewards">
           ★ Phiếu bé ngoan
+        </Link>{" "}
+        <Link className="button" href="/parent/unlock">
+          Phụ huynh
         </Link>
       </p>
     </main>

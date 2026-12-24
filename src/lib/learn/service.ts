@@ -4,6 +4,7 @@ import { findLesson, type Curriculum } from "../content/load";
 import type { Response } from "../exercise/grade";
 import { judge, type Verdict } from "../exercise/judge";
 import { badgeFor, lessonStates, localDate } from "./rules";
+import { mayAnswer, secondsLeft } from "./time";
 
 export type Deps = { db: PrismaClient; curriculum: Curriculum; now: () => Date };
 export type Completion = { newStar: boolean; badge: string | null };
@@ -21,7 +22,9 @@ async function open(deps: Deps, childId: string, { lessonId, exerciseId }: Targe
     throw new Error("Lesson is locked");
   }
   const row = progress.find((p) => p.lessonId === lessonId);
-  return { ...found, index, row, exercise: found.lesson.exercises[index]! };
+  const child = await deps.db.child.findUniqueOrThrow({ where: { id: childId } });
+  if (!(await mayAnswer(deps.db, child, exerciseId, deps.now()))) throw new Error("Time is up");
+  return { ...found, child, index, row, exercise: found.lesson.exercises[index]! };
 }
 
 /** Moves past the current question, and finishes the lesson after the last one. */
@@ -84,7 +87,7 @@ export async function answerExercise(
   deps: Deps,
   childId: string,
   input: Target & { response: Response },
-): Promise<{ verdict: Verdict; completed?: Completion }> {
+): Promise<{ verdict: Verdict; completed?: Completion; timeUp: boolean }> {
   const state = await open(deps, childId, input);
   const where = { childId, exerciseId: input.exerciseId };
   const earlier = await deps.db.attempt.findMany({ where, orderBy: { tryNumber: "asc" } });
@@ -102,7 +105,8 @@ export async function answerExercise(
   });
   await markStudied(deps, childId);
   const completed = verdict.correct ? await advance(deps, childId, state) : undefined;
-  return { verdict, completed };
+  const timeUp = (await secondsLeft(deps.db, state.child, deps.now())) === 0;
+  return { verdict, completed, timeUp };
 }
 
 /** Only questions that depend on audio may be passed over. */

@@ -11,7 +11,7 @@ type Props = {
 export default async function DonePage({ params, searchParams }: Props) {
   const { lessonId } = await params;
   const { star, badge } = await searchParams;
-  const { subject, next, completed } = await openLesson(lessonId);
+  const { subject, next, completed } = await openLesson(lessonId, { untimed: true });
   if (!completed) redirect(`/lesson/${lessonId}`);
 
   return (

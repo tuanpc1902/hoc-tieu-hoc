@@ -5,6 +5,7 @@ import { z } from "zod";
 import { db } from "@/lib/db";
 import type { Response } from "@/lib/exercise/grade";
 import { answerExercise, skipExercise } from "@/lib/learn/service";
+import { secondsLeft, tick } from "@/lib/learn/time";
 import { chooseProfile, student } from "@/lib/session";
 
 const id = z.string().min(1).max(100);
@@ -27,7 +28,7 @@ async function deps(expected: string) {
   const { child, curriculum } = await student();
   // Another tab may have switched profiles since this screen was opened.
   if (child.id !== expected) throw new Error("Profile changed");
-  return { childId: child.id, deps: { db, curriculum, now: () => new Date() } };
+  return { child, childId: child.id, deps: { db, curriculum, now: () => new Date() } };
 }
 
 export async function submitAnswer(input: unknown) {
@@ -40,4 +41,11 @@ export async function skipQuestion(input: unknown) {
   const parsed = target.parse(input);
   const { childId, deps: d } = await deps(parsed.childId);
   return skipExercise(d, childId, parsed);
+}
+
+/** Sent while a lesson screen is visible and in use. */
+export async function heartbeat(childId: unknown) {
+  const { child } = await deps(id.parse(childId));
+  await tick(db, child.id, new Date());
+  return { timeUp: (await secondsLeft(db, child, new Date())) === 0 };
 }

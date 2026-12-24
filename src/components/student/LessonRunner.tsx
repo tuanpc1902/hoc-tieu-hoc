@@ -2,7 +2,8 @@
 
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
-import { skipQuestion, submitAnswer } from "@/app/actions";
+import { useStudyClock } from "./useStudyClock";
+import { heartbeat, skipQuestion, submitAnswer } from "@/app/actions";
 import { ExercisePlayer, type Outcome } from "@/components/exercise/ExercisePlayer";
 import type { Response } from "@/lib/exercise/grade";
 import type { PublicExercise } from "@/lib/exercise/public";
@@ -31,12 +32,19 @@ export function LessonRunner({
   const [index, setIndex] = useState(start);
   const completion = useRef<Completion>(undefined);
   const [failed, setFailed] = useState(false);
+  const timeUp = useRef(false);
+  useStudyClock(childId, timeUp);
   const exercise = exercises[index]!;
   const target = { childId, lessonId, exerciseId: exercise.id };
 
   async function submit(response: Response) {
-    const result = await submitAnswer({ ...target, response });
+    const result = await submitAnswer({ ...target, response }).catch(async (error) => {
+      // The server refuses new questions once the time is used up.
+      if ((await heartbeat(childId)).timeUp) router.push("/rest");
+      throw error;
+    });
     completion.current = result.completed;
+    if (result.timeUp) timeUp.current = true;
     return result.verdict;
   }
 
@@ -49,7 +57,10 @@ export function LessonRunner({
         return setFailed(true);
       }
     }
-    if (index + 1 < exercises.length) return setIndex(index + 1);
+    if (index + 1 < exercises.length) {
+      // The question in hand was finished; the next one waits for tomorrow.
+      return timeUp.current ? router.push("/rest") : setIndex(index + 1);
+    }
     const done = completion.current;
     const query = new URLSearchParams();
     if (done?.newStar) query.set("star", "1");

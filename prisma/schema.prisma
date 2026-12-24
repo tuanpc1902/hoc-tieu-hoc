@@ -11,14 +11,16 @@ datasource db {
 // See docs/design/07-architecture.md
 
 model Parent {
-  id             String    @id @default(cuid())
-  email          String    @unique
-  passwordHash   String
-  pinHash        String
-  pinFailures    Int       @default(0)
-  pinLockedUntil DateTime?
-  createdAt      DateTime  @default(now())
-  children       Child[]
+  id               String    @id @default(cuid())
+  email            String    @unique
+  passwordHash     String
+  pinHash          String
+  pinFailures      Int       @default(0)
+  pinLockedUntil   DateTime?
+  loginFailures    Int       @default(0)
+  loginLockedUntil DateTime?
+  createdAt        DateTime  @default(now())
+  children         Child[]
 }
 
 model Child {
@@ -63,12 +65,15 @@ model Attempt {
 }
 
 model DailyUsage {
-  childId       String
-  child         Child  @relation(fields: [childId], references: [id], onDelete: Cascade)
+  childId         String
+  child           Child     @relation(fields: [childId], references: [id], onDelete: Cascade)
   // Calendar day in Asia/Ho_Chi_Minh, "YYYY-MM-DD".
-  localDate     String
-  activeSeconds Int    @default(0)
-  extraMinutes  Int    @default(0)
+  localDate       String
+  activeSeconds   Int       @default(0)
+  extraMinutes    Int       @default(0)
+  lastTickAt      DateTime?
+  // The one question that may still be answered after the time is used up.
+  graceExerciseId String?
 
   @@id([childId, localDate])
 }
