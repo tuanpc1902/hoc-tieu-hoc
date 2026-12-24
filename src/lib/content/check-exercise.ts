@@ -1,4 +1,5 @@
 /** Rules a schema cannot express: references between fields and per-grade limits. */
+import { findFill, findSum } from "../exercise/solve";
 import type { Exercise, Grade } from "./schema";
 
 export function checkExercise(exercise: Exercise, grade: Grade): string[] {
@@ -28,7 +29,7 @@ export function checkExercise(exercise: Exercise, grade: Grade): string[] {
       unique("item", items);
       unique("target", targets);
       if ("sum" in exercise.answer) {
-        if (!canSum(items, exercise.answer.sum)) {
+        if (!findSum(items, exercise.answer.sum)) {
           errors.push(`sum ${exercise.answer.sum} cannot be made from the item values`);
         }
         break;
@@ -37,7 +38,7 @@ export function checkExercise(exercise: Exercise, grade: Grade): string[] {
       known("target", ids(targets), Object.keys(placements));
       known("item", ids(items), Object.values(placements).flat());
       const accepted = ids(targets).map((t) => placements[t] ?? []);
-      if (!canFill(accepted)) errors.push("cannot fill every target with a different item");
+      if (!findFill(accepted)) errors.push("cannot fill every target with a different item");
       break;
     }
     case "match": {
@@ -95,23 +96,6 @@ export function checkExercise(exercise: Exercise, grade: Grade): string[] {
 
 const sameCards = (a: string[], b: string[]) =>
   JSON.stringify([...a].sort()) === JSON.stringify([...b].sort());
-
-/** Whether some selection of cards adds up to the target. */
-function canSum(items: { value?: number }[], target: number): boolean {
-  let totals = new Set([0]);
-  for (const { value } of items) {
-    if (value === undefined) return false;
-    totals = new Set([...totals, ...[...totals].map((t) => t + value)]);
-  }
-  return totals.has(target);
-}
-
-/** Whether each target can take its own accepted item. */
-function canFill(accepted: string[][], used: ReadonlySet<string> = new Set()): boolean {
-  const [first, ...rest] = accepted;
-  if (!first) return true;
-  return first.some((item) => !used.has(item) && canFill(rest, new Set([...used, item])));
-}
 
 /** Every media path an exercise refers to, relative to the media directory. */
 export function mediaPaths(exercise: Exercise): string[] {
