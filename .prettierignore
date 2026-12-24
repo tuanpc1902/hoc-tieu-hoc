@@ -1,0 +1,7 @@
+docs
+.next
+src/generated
+package-lock.json
+prisma/migrations
+AGENTS.md
+tsconfig.json

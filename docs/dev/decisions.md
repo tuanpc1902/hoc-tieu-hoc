@@ -20,3 +20,19 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 - Q04: giới hạn số phút theo ngày cho từng hồ sơ (thay cho "mỗi buổi").
 - Mở khóa bài tuần tự trong từng chủ đề; bài đã mở luôn ôn lại được.
 - Còn mở: Q07–Q10, repo Git.
+
+## 2026-12-24 · Người dùng duyệt đợt 2
+
+- Duyệt tài liệu 03–05, gồm các quy tắc ghi "Đề xuất" trong 03.
+- Q07–Q09 theo mặc định; giọng tiếng Việt miền Bắc.
+- Q10 còn mở. Repo Git còn mở.
+
+## 2026-12-24 · M1: bổ sung so với 06 và 07
+
+| Quyết định | Lý do |
+|---|---|
+| Thẻ kéo thả có thêm `value` (số). | Bài chấm theo `sum` cần giá trị từng thẻ, đặc tả 06 chưa có trường này. |
+| Bài tập có thêm `skill`: `spelling`, `phonics`, `listening`. | Để kiểm tra được quy tắc bắt buộc có audio thu sẵn. |
+| `answer.placements` là danh sách thẻ chấp nhận cho mỗi ô; mỗi ô một thẻ. | Theo mục 2 của 06. |
+| SQLite có migration; PostgreSQL mới chỉ kiểm tra schema trong CI (`db push`). | Migration của Prisma gắn với một loại database. Migration PostgreSQL tạo khi chuẩn bị deploy. |
+| Ghim TypeScript 5.9, ESLint 9, Prisma 7.10.1. | Tránh bản major mới mà công cụ đi kèm có thể chưa hỗ trợ (chưa thử bản mới hơn). |

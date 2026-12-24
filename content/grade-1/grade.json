@@ -1,0 +1,7 @@
+{
+  "grade": 1,
+  "autoSpeak": true,
+  "promptPx": 28,
+  "maxOptions": 3,
+  "exercisesPerLesson": 5
+}

@@ -52,3 +52,10 @@ Nguồn kiểm kê gồm workspace `/home/nex/Projects`, `~/.agents/skills`, `~/
 | 05 · Design system và token | `frontend-design` | Chọn hướng thiết kế theo chất liệu lớp học, tránh giao diện mẫu. |
 | 03 · Luồng, 04 · Kiến trúc thông tin | Không có skill phù hợp | Làm theo best practice. |
 | Tương phản màu | Không có skill phù hợp | Tính tỉ lệ WCAG bằng script trên `tokens.css`. |
+
+## Nhật ký đợt 3 (Claude Code)
+
+| Phần việc | Skill đã dùng | Ghi chú |
+|---|---|---|
+| 06 · Khuôn bài, 07 · Kiến trúc, 08 · Roadmap | Không có skill phù hợp | Làm theo best practice. |
+| Prototype | `frontend-design` | Kiểm tra bằng Chrome headless ở 360, 820 và 1280px: luồng chính, tràn ngang, vùng chạm. Chưa chạy axe hay trình đọc màn hình. |

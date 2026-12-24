@@ -1,6 +1,6 @@
 # Design system
 
-**Đợt 2 · Chờ duyệt** · Token: [tokens.css](tokens.css)
+**Đợt 2 · Đã duyệt ngày 2026-12-24** · Token: [tokens.css](tokens.css)
 
 ## Ý tưởng chủ đạo: quyển vở ô ly
 

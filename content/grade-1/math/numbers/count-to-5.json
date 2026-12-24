@@ -1,0 +1,177 @@
+{
+  "id": "g1-math-count-to-5",
+  "title": "Đếm đến 5",
+  "objective": "Đếm và chọn số từ 1 đến 5",
+  "exercises": [
+    {
+      "id": "g1-math-count-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả cam?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 2,
+        "alt": "Các quả cam"
+      },
+      "hint": "Chạm vào từng quả và đếm nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "n1",
+            "text": "1"
+          },
+          {
+            "id": "n2",
+            "text": "2"
+          },
+          {
+            "id": "n3",
+            "text": "3"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "n2"
+      }
+    },
+    {
+      "id": "g1-math-count-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả cam?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 4,
+        "alt": "Các quả cam"
+      },
+      "hint": "Chạm vào từng quả và đếm nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "n3",
+            "text": "3"
+          },
+          {
+            "id": "n4",
+            "text": "4"
+          },
+          {
+            "id": "n5",
+            "text": "5"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "n4"
+      }
+    },
+    {
+      "id": "g1-math-count-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả cam?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 1,
+        "alt": "Các quả cam"
+      },
+      "hint": "Chạm vào từng quả và đếm nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "n1",
+            "text": "1"
+          },
+          {
+            "id": "n2",
+            "text": "2"
+          },
+          {
+            "id": "n3",
+            "text": "3"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "n1"
+      }
+    },
+    {
+      "id": "g1-math-count-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả cam?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 5,
+        "alt": "Các quả cam"
+      },
+      "hint": "Chạm vào từng quả và đếm nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "n4",
+            "text": "4"
+          },
+          {
+            "id": "n5",
+            "text": "5"
+          },
+          {
+            "id": "n3",
+            "text": "3"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "n5"
+      }
+    },
+    {
+      "id": "g1-math-count-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả cam?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 3,
+        "alt": "Các quả cam"
+      },
+      "hint": "Chạm vào từng quả và đếm nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "n2",
+            "text": "2"
+          },
+          {
+            "id": "n4",
+            "text": "4"
+          },
+          {
+            "id": "n3",
+            "text": "3"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "n3"
+      }
+    }
+  ]
+}
