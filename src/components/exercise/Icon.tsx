@@ -4,6 +4,7 @@ const paths = {
   retry: "M20 11a8 8 0 10-2 6M20 4v7h-7",
   hint: "M9 18h6M10 21h4M8 14a6 6 0 118 0l-1 1H9z",
   point: "M4 12h15M13 6l6 6-6 6",
+  lock: "M6 11h12v9H6zM8 11V8a4 4 0 018 0v3",
 };
 
 export type IconName = keyof typeof paths;

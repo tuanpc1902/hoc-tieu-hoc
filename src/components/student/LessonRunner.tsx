@@ -1,0 +1,72 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useRef, useState } from "react";
+import { skipQuestion, submitAnswer } from "@/app/actions";
+import { ExercisePlayer, type Outcome } from "@/components/exercise/ExercisePlayer";
+import type { Response } from "@/lib/exercise/grade";
+import type { PublicExercise } from "@/lib/exercise/public";
+import type { Completion } from "@/lib/learn/service";
+
+type Props = {
+  lessonId: string;
+  exercises: PublicExercise[];
+  start: number;
+  grade: number;
+  autoSpeak: boolean;
+  exitHref: string;
+};
+
+export function LessonRunner({ lessonId, exercises, start, grade, autoSpeak, exitHref }: Props) {
+  const router = useRouter();
+  const [index, setIndex] = useState(start);
+  const completion = useRef<Completion>(undefined);
+  const exercise = exercises[index]!;
+  const target = { lessonId, exerciseId: exercise.id };
+
+  async function submit(response: Response) {
+    const result = await submitAnswer({ ...target, response });
+    completion.current = result.completed;
+    return result.verdict;
+  }
+
+  async function next(outcome: Outcome) {
+    if (outcome.skipped) completion.current = (await skipQuestion(target)).completed;
+    if (index + 1 < exercises.length) return setIndex(index + 1);
+    const done = completion.current;
+    const query = new URLSearchParams();
+    if (done?.newStar) query.set("star", "1");
+    if (done?.badge) query.set("badge", done.badge);
+    router.push(`/lesson/${lessonId}/done?${query}`);
+  }
+
+  function leave() {
+    if (window.confirm("Nghỉ ở đây nhé? Bài của con đã được lưu.")) router.push(exitHref);
+  }
+
+  return (
+    <main className="mx-auto max-w-3xl p-4">
+      <header className="topbar">
+        <button type="button" className="button round" onClick={leave} aria-label="Nghỉ ở đây">
+          ✕
+        </button>
+        <p className="progress">
+          <span aria-hidden="true" className="dots">
+            {exercises.map((e, i) => (
+              <i key={e.id} data-on={i <= index} />
+            ))}
+          </span>
+          Câu {index + 1} / {exercises.length}
+        </p>
+      </header>
+      <ExercisePlayer
+        key={exercise.id}
+        exercise={exercise}
+        grade={grade}
+        autoSpeak={autoSpeak}
+        submit={submit}
+        onDone={next}
+      />
+    </main>
+  );
+}
