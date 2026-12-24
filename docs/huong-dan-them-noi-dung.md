@@ -173,7 +173,7 @@ Tên thư mục môn **chỉ được** là `math`, `vietnamese` hoặc `english
 
 | Chỗ | Hiện trạng | Hậu quả với lớp mới |
 |---|---|---|
-| `prisma/seed.ts` | Chỉ tạo hai hồ sơ mẫu lớp 1 và lớp 3, chưa có màn hình tạo hồ sơ. | **Chặn chính:** không có hồ sơ lớp mới nên không ai vào được. |
+| `src/lib/parent/children.ts` (`profileSchema`), `src/app/parent/(area)/children/[id]/page.tsx` | Phụ huynh chỉ chọn được lớp 1 hoặc lớp 3 khi tạo hồ sơ. | **Chặn chính:** không tạo được hồ sơ lớp mới nên không ai vào học được. |
 | `src/lib/content/content.test.ts` | Chỉ kiểm tra lớp `[1, 3]`. | Lớp mới không được `npm test` kiểm tra. |
 | `scripts/review-sheet.ts` | Chỉ xuất lớp `[1, 3]`. | Lớp mới không có trong phiếu rà soát. |
 | `src/lib/content/load.ts` (`SUBJECTS`) | Ba môn cố định. | Không thêm được môn thứ tư. |
