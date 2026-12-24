@@ -49,7 +49,14 @@ const base = {
 const graded = { ...base, hint: text };
 
 const item = z
-  .strictObject({ id, text: text.optional(), image: text.optional(), alt: text.optional() })
+  .strictObject({
+    id,
+    text: text.optional(),
+    image: text.optional(),
+    alt: text.optional(),
+    /** What the card is worth, for exercises graded by total. */
+    value: z.int().positive().optional(),
+  })
   .refine((i) => i.text || i.image, "needs text or image")
   .refine((i) => !i.image || i.alt, "an image needs alt text");
 const items = z.array(item).min(1);

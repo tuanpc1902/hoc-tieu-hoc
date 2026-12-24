@@ -1,4 +1,4 @@
-import { access, readdir, readFile } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import { join, relative, resolve, sep } from "node:path";
 import { z } from "zod";
 import { checkExercise, mediaPaths } from "./check-exercise";
@@ -53,7 +53,11 @@ export async function validateContent(contentDir: string, mediaDir: string): Pro
       report(file, `media path leaves the media folder: ${path}`);
       return;
     }
-    await access(target).catch(() => report(file, `media file not found: ${path}`));
+    const found = await stat(target).then(
+      (s) => s.isFile(),
+      () => false,
+    );
+    if (!found) report(file, `media file not found: ${path}`);
   }
 
   async function checkLesson(file: string, grade: Grade) {

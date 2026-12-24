@@ -154,4 +154,96 @@ describe("validateContent", () => {
     const out = await run(await content(exercises));
     for (const id of ["nope-d", "nope-m", "nope-o", "nope-f"]) expect(out).toContain(id);
   });
+
+  const base = { id: "x1", prompt: { text: "Thử", lang: "vi" }, hint: "Gợi ý" };
+  const cards = [
+    { id: "a", text: "a" },
+    { id: "b", text: "b" },
+  ];
+  const check = async (exercise: object) =>
+    run(await content([{ ...base, ...exercise }, ...five().slice(1)]));
+
+  it.each([
+    [
+      "a sum no cards can make",
+      {
+        type: "drag-drop",
+        data: {
+          items: [{ id: "n", text: "10 000", value: 10000 }],
+          targets: [{ id: "t", label: "Ví" }],
+        },
+        answer: { sum: 15000 },
+      },
+      "cannot be made",
+    ],
+    [
+      "two targets that need the same single card",
+      {
+        type: "drag-drop",
+        data: {
+          items: cards,
+          targets: [
+            { id: "t", label: "1" },
+            { id: "u", label: "2" },
+          ],
+        },
+        answer: { placements: { t: ["a"], u: ["a"] } },
+      },
+      "cannot fill every target",
+    ],
+    [
+      "an order that leaves a card out",
+      { type: "order", data: { items: cards }, answer: { orders: [["a"]] } },
+      "every item exactly once",
+    ],
+    [
+      "a card paired twice",
+      {
+        type: "match",
+        data: { left: cards, right: cards },
+        answer: {
+          pairs: [
+            ["a", "a"],
+            ["a", "b"],
+          ],
+        },
+      },
+      "pair every card exactly once",
+    ],
+    [
+      "two options with one id",
+      {
+        type: "choice",
+        data: { options: [cards[0], cards[0]] },
+        answer: { optionId: "a" },
+      },
+      'repeated option id "a"',
+    ],
+    [
+      "typing in grade 1",
+      {
+        type: "fill-blank",
+        data: { input: "text", steps: [{ id: "s", template: "{blank}" }] },
+        answer: { blanks: { s: ["a"] } },
+      },
+      "grade 1 fills blanks with tiles",
+    ],
+    [
+      "tiles that lack the answer",
+      {
+        type: "fill-blank",
+        data: { input: "tiles", tiles: ["b"], steps: [{ id: "s", template: "{blank}" }] },
+        answer: { blanks: { s: ["a"] } },
+      },
+      'no tile for step "s"',
+    ],
+  ])("reports %s", async (_name, exercise, message) => {
+    expect(await check(exercise)).toContain(message);
+  });
+
+  it("reports a folder used as a media file", async () => {
+    const root = await content(withFirst({ prompt: { text: "Nghe", lang: "vi", audio: "audio" } }));
+    await mkdir(join(root, "media/audio"), { recursive: true });
+    expect(await run(root)).toContain("media file not found: audio");
+  });
 });
