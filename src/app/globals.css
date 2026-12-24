@@ -463,9 +463,18 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: var(--space-3);
-  padding: var(--space-3);
+  padding-block: var(--space-3);
   border-bottom: var(--border-width) solid var(--color-border);
+}
+
+/* Tight enough to stay on one line in the fallback font too, so nothing jumps when fonts load. */
+.parent-nav {
+  gap: var(--space-2);
+  padding-inline: var(--space-2);
+}
+
+.parent-nav .button {
+  padding-inline: var(--space-3);
 }
 
 .form {
