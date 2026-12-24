@@ -7,5 +7,5 @@ export default defineConfig([
   ...next,
   ...typescript,
   prettier,
-  globalIgnores([".next/**", "next-env.d.ts", "src/generated/**", "docs/**"]),
+  globalIgnores([".next/**", "next-env.d.ts", "src/generated/**", "docs/**", ".claude/**"]),
 ]);
