@@ -32,3 +32,11 @@ Bảng trên lập theo bộ skill của Codex, không có trong Claude Code. Đ
 | Chạy và kiểm tra app | `run` | Mở app thật để kiểm tra. |
 | Debug | `mattpocock-skills:diagnosing-bugs` | Dùng khi gặp lỗi khó. |
 | Lập kế hoạch milestone, CI, database | Không có skill phù hợp | Theo roadmap và best practice. |
+
+## M6
+
+| Phần việc | Cách đã làm |
+|---|---|
+| E2E, accessibility | Playwright và axe-core (không có skill chuyên). |
+| Hiệu năng | Lighthouse chạy bằng `npx`, không thêm vào dependencies. |
+| Tự review | `code-review`. |

@@ -80,3 +80,33 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 | Hết giờ vẫn làm nốt đúng một câu (`graceExerciseId`). | Để server thực thi được "lưu sau câu đang làm". |
 | "Nên ôn" hết khi sau đó làm đúng ngay lần đầu. | Thiết kế chưa nói khi nào gỡ. |
 | Đăng ký không xác minh email, không có đổi mật khẩu hay xóa tài khoản. | Chưa có dịch vụ gửi mail. Cần bổ sung trước khi phát hành công khai. |
+
+## 2026-12-24 · M6: lệch và bổ sung so với thiết kế
+
+| Quyết định | Lý do |
+|---|---|
+| Câu có chấm điểm không hiện `transcript` khi âm thanh lỗi (03 và 06 ghi "hiện bản chữ"). Server bỏ `transcript` trước khi gửi. Ví dụ đầu bài và bài tự luyện vẫn hiện. | Với nghe – viết, nghe từ, nghe âm, bản chữ chính là đáp án. |
+| Mất mạng khi nộp hoặc bỏ qua: giữ câu trả lời trong trang đang mở, báo "Đang chờ mạng", gửi lại khi có sự kiện `online` hoặc sau 5 giây. Không lưu vào bộ nhớ máy. | Chưa có PWA (Q09) nên tải lại trang khi mất mạng cũng không mở được. Đóng hoặc tải lại trang thì câu đang chờ bị bỏ; các câu trước đã lưu ở server. |
+| Thêm cột `Attempt.requestId` (duy nhất theo `childId`), ngoài data model trong 07. | Server có thể đã nhận bài mà phản hồi bị mất. Gửi lại không được tính thành lần trả lời thứ hai. |
+| E2E chạy trên SQLite tạm, không phải PostgreSQL như 07 đề xuất cho CI. | Bản PostgreSQL chưa có adapter và migration (việc khi deploy). Job `postgres-schema` vẫn kiểm tra data model. |
+| Kiểm tra accessibility bằng axe trong Playwright, tắt nền ô vở khi chạy. | axe không chấm được tương phản trên nền gradient. Ký hiệu đơn (✕, ★) axe không chấm, đã xem tay. |
+
+### Số đo Lighthouse (mobile, bản build, 2026-12-24)
+
+Lighthouse 13.9.1, Chrome trên WSL2 8 nhân, mô phỏng mobile mặc định, dữ liệu demo. Máy đang chạy việc khác nên điểm dao động theo TBT. Trung vị:
+
+| Màn hình | Performance | Các lượt | Accessibility |
+|---|---|---|---|
+| `/` | 97 | 88, 97, 99 | 100 |
+| `/profiles` | 96 | 90, 96, 97 | 100 |
+| `/parent/setup` | 99 | 86, 90, 99, 100, 100 | 100 |
+| `/learn` | 99 | 90, 99, 100 | 100 |
+| `/learn/math` | 97 | 81, 97, 99 | 100 |
+| `/lesson/g1-math-count-to-5` | 100 | 100 ×5 | 100 |
+| `/lesson/g1-math-count-to-5/play` | 96 | 93, 96, 97 | 100 |
+| `/rewards` | 100 | 93, 99, 100, 100, 100 | 100 |
+| `/parent` | 100 | 96, 100, 100, 100, 100 | 100 |
+
+LCP mọi màn từ 0,6 đến 0,9 giây. `/parent` từng có CLS 0,134 (thanh điều hướng xuống dòng với font dự phòng), sau khi sửa còn 0,029. Đo bằng lần chạy tay, chưa đưa vào CI.
+
+Chưa kiểm: trình đọc màn hình thật (NVDA, TalkBack), thiết bị cảm ứng thật, Safari và Firefox.
