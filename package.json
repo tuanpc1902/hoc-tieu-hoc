@@ -15,6 +15,7 @@
     "format:check": "prettier --check .",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
+    "content:review": "tsx scripts/review-sheet.ts",
     "content:validate": "tsx scripts/validate-content.ts",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",

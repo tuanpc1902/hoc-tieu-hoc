@@ -56,3 +56,14 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 | Giới hạn giờ và việc chuyển sang S07 làm ở M5; M3 chỉ có màn S07 và ghi ngày có học. | Theo roadmap. |
 | Bài học có thêm trường `example` (tùy chọn). | S04 cần dữ liệu ví dụ. |
 | `better-sqlite3` dùng để tạo database tạm khi test. | Test chạy với database thật, không giả lập. |
+
+## 2026-12-24 · M4: nội dung
+
+| Quyết định | Lý do |
+|---|---|
+| Mỗi dòng trong bản đồ chương trình thành một bài (dòng đếm số lớp 1 thành ba bài). Lớp 1 mỗi bài 5 câu, lớp 3 đa số 6 câu (tối đa cho phép là 8). | Q02 để số bài chốt theo sức biên soạn và kiểm duyệt. |
+| Chưa có bài nghe, đánh vần theo âm và nghe–viết. Bài tiếng Anh dùng chữ hiện trên màn hình, giọng máy đọc đề. | 07 yêu cầu file thu sẵn cho các dạng này; chưa có file. |
+| Phần kể chuyện, hiểu lời nói dùng đoạn đọc thay cho đoạn nghe. | Cùng lý do trên. |
+| Tranh là SVG đơn giản tự vẽ trong `public/media/img/`; tiền vẫn là thẻ chữ. | Chưa có tranh được duyệt. |
+| Góc, hình khối, thước, nhiệt kế dùng `image` thay vì thêm loại hình vào schema. | Không phải đổi code khi thêm hình mới. |
+| Nội dung **chưa được duyệt** (Q10). | Cần người rà kiến thức, đáp án, chính tả trước khi phát hành. |
