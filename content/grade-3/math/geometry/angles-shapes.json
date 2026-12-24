@@ -19,17 +19,17 @@
           {
             "id": "o2",
             "image": "img/angle-obtuse.svg",
-            "alt": "Góc thứ ba"
+            "alt": "Góc thứ nhất"
           },
           {
             "id": "o0",
             "image": "img/angle-right.svg",
-            "alt": "Góc thứ nhất"
+            "alt": "Góc thứ hai"
           },
           {
             "id": "o1",
             "image": "img/angle-acute.svg",
-            "alt": "Góc thứ hai"
+            "alt": "Góc thứ ba"
           }
         ]
       },
@@ -41,7 +41,7 @@
       "id": "g3-math-angles-shapes-002",
       "type": "choice",
       "prompt": {
-        "text": "Hình nào có điểm giữa là trung điểm?",
+        "text": "Ở hình nào, điểm nằm giữa là trung điểm của đoạn thẳng?",
         "lang": "vi"
       },
       "hint": "Trung điểm nằm trên đoạn thẳng và chia đôi đoạn thẳng.",
@@ -60,7 +60,7 @@
           {
             "id": "o0",
             "image": "img/mid-yes.svg",
-            "alt": "Đoạn thẳng thứ nhất"
+            "alt": "Đoạn thẳng thứ ba"
           }
         ]
       },

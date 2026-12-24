@@ -114,7 +114,7 @@
       "id": "g1-math-length-004",
       "type": "choice",
       "prompt": {
-        "text": "Số đo nào dài nhất?",
+        "text": "Số đo nào lớn nhất?",
         "lang": "vi"
       },
       "hint": "Số lớn hơn thì dài hơn.",

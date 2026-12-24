@@ -55,7 +55,7 @@
         "hour": 2,
         "minute": 45
       },
-      "hint": "Kim dài chỉ số 9 là 45 phút.",
+      "hint": "Kim dài chỉ số mấy? Từ số này sang số kế tiếp là 5 phút.",
       "data": {
         "options": [
           {
@@ -142,7 +142,7 @@
         "text": "Một năm có bao nhiêu tháng?",
         "lang": "vi"
       },
-      "hint": "Từ tháng Một đến tháng Mười hai.",
+      "hint": "Đếm lần lượt các tháng, bắt đầu từ tháng Một.",
       "data": {
         "input": "keypad",
         "steps": [

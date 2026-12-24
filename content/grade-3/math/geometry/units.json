@@ -183,7 +183,7 @@
         "text": "Tính.",
         "lang": "vi"
       },
-      "hint": "1 000 g là 1 kg.",
+      "hint": "Cộng số gam trước, rồi đổi sang ki-lô-gam.",
       "data": {
         "input": "keypad",
         "steps": [

@@ -74,7 +74,7 @@
         "src": "img/house.svg",
         "alt": "Ngôi nhà"
       },
-      "hint": "Ngôi nhà: house.",
+      "hint": "Ngôi nhà tiếng Anh đọc là gì? Nghe âm đầu tiên.",
       "data": {
         "input": "tiles",
         "tiles": ["l", "h", "m"],
@@ -103,7 +103,7 @@
         "src": "img/tree.svg",
         "alt": "Cái cây"
       },
-      "hint": "Cái cây: tree.",
+      "hint": "Cái cây tiếng Anh đọc là gì? Nghe âm đứng sau t.",
       "data": {
         "input": "tiles",
         "tiles": ["l", "r", "h"],

@@ -42,7 +42,7 @@
       "type": "choice",
       "prompt": {
         "text": "“Stand up, please.” nghĩa là gì?",
-        "lang": "en"
+        "lang": "vi"
       },
       "hint": "Stand là đứng.",
       "data": {
@@ -70,7 +70,7 @@
       "type": "choice",
       "prompt": {
         "text": "“Sit down, please.” nghĩa là gì?",
-        "lang": "en"
+        "lang": "vi"
       },
       "hint": "Sit là ngồi.",
       "data": {

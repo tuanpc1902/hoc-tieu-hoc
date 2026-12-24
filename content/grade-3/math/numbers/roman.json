@@ -68,7 +68,7 @@
         "text": "XII là số nào?",
         "lang": "vi"
       },
-      "hint": "10 cộng 2.",
+      "hint": "X là 10, mỗi chữ I đứng sau thì thêm 1.",
       "data": {
         "options": [
           {
@@ -196,7 +196,7 @@
         "text": "XVIII là số nào?",
         "lang": "vi"
       },
-      "hint": "10 + 5 + 3.",
+      "hint": "Tách số thành X, V và III rồi cộng lại.",
       "data": {
         "input": "keypad",
         "steps": [

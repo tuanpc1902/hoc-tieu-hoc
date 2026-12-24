@@ -19,12 +19,12 @@
           {
             "id": "o1",
             "image": "img/eke-off.svg",
-            "alt": "Êke thứ hai"
+            "alt": "Êke thứ nhất"
           },
           {
             "id": "o0",
             "image": "img/eke-ok.svg",
-            "alt": "Êke thứ nhất"
+            "alt": "Êke thứ hai"
           }
         ]
       },
@@ -101,17 +101,17 @@
           {
             "id": "o1",
             "image": "img/angle-acute.svg",
-            "alt": "Góc thứ hai"
+            "alt": "Góc thứ nhất"
           },
           {
             "id": "o2",
             "image": "img/angle-obtuse.svg",
-            "alt": "Góc thứ ba"
+            "alt": "Góc thứ hai"
           },
           {
             "id": "o0",
             "image": "img/angle-right.svg",
-            "alt": "Góc thứ nhất"
+            "alt": "Góc thứ ba"
           }
         ]
       },

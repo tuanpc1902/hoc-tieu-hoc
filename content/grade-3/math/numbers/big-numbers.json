@@ -128,7 +128,7 @@
         "text": "Trong số 94 120, chữ số 9 có giá trị là bao nhiêu?",
         "lang": "vi"
       },
-      "hint": "Chữ số 9 ở hàng chục nghìn.",
+      "hint": "Xem chữ số 9 đứng ở hàng nào.",
       "data": {
         "input": "keypad",
         "steps": [

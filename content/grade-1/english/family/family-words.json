@@ -158,7 +158,7 @@
       "id": "g1-eng-family-words-005",
       "type": "choice",
       "prompt": {
-        "text": "Con nói về mẹ thế nào?",
+        "text": "Con giới thiệu mẹ thế nào?",
         "lang": "vi"
       },
       "hint": "Mẹ là mum.",

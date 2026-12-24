@@ -18,7 +18,7 @@
         "text": "Đo đúng thì đầu vật đặt ở vạch nào?",
         "lang": "vi"
       },
-      "hint": "Bắt đầu đo từ số 0.",
+      "hint": "Nhìn trên thước, con bắt đầu đếm từ vạch nào?",
       "data": {
         "options": [
           {
@@ -102,7 +102,7 @@
       "id": "g1-math-measure-005",
       "type": "choice",
       "prompt": {
-        "text": "Đơn vị nào dùng để ghi số đo trên thước này?",
+        "text": "Thước kẻ dùng đơn vị nào để đo độ dài?",
         "lang": "vi"
       },
       "hint": "Thước đo độ dài.",

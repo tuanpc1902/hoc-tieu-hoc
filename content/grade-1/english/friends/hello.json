@@ -41,7 +41,7 @@
         "text": "Khi ra về, con nói gì?",
         "lang": "vi"
       },
-      "hint": "Lời tạm biệt bắt đầu bằng Good.",
+      "hint": "Con đang chào tạm biệt.",
       "data": {
         "options": [
           {
@@ -69,7 +69,7 @@
         "text": "Bạn cho con bút. Con nói gì?",
         "lang": "vi"
       },
-      "hint": "Lời cảm ơn.",
+      "hint": "Khi được bạn giúp, con nói lời gì?",
       "data": {
         "options": [
           {
