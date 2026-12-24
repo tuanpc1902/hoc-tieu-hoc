@@ -56,7 +56,7 @@ export function DragDrop({ exercise, value, onChange, locked, wrongParts, model 
               data-state={wrongParts.includes(target.id) ? "wrong" : undefined}
               aria-label={`Ô ${target.label}: ${names(inside) || "trống"}`}
               onClick={() => put(target.id, held)}
-              {...dropTarget((id) => put(target.id, id))}
+              {...dropTarget((id) => find(id) && put(target.id, id))}
             >
               <small>{target.label}</small>
               {inside.length === 0

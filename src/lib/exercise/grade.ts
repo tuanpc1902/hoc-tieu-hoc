@@ -26,9 +26,10 @@ function wrongPartsOf(exercise: Exercise, response: Response): string[] {
     const targets = data.targets.map((t) => t.id);
     const placed = (target: string) => response.placements[target] ?? [];
     if ("sum" in answer) {
-      const total = targets
-        .flatMap(placed)
-        .reduce((sum, id) => sum + (data.items.find((i) => i.id === id)?.value ?? 0), 0);
+      const total = [...new Set(targets.flatMap(placed))].reduce(
+        (sum, id) => sum + (data.items.find((i) => i.id === id)?.value ?? 0),
+        0,
+      );
       return total === answer.sum ? [] : targets;
     }
     return targets.filter((target) => {

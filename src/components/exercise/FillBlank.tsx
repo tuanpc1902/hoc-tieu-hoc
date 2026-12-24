@@ -13,7 +13,9 @@ export function FillBlank({ exercise, value, onChange, locked, wrongParts, model
   const blanks = value?.blanks ?? {};
   const [chosen, setChosen] = useState<string>();
   // Without a choice by the child, tiles and keys go to the first empty blank.
-  const active = chosen ?? (steps.find((s) => !blanks[s.id]) ?? steps[0])?.id ?? "";
+  // After a mistake, a chosen blank that kept its answer was right: leave it alone.
+  const keep = chosen && !(wrongParts.length > 0 && blanks[chosen]);
+  const active = keep ? chosen : ((steps.find((s) => !blanks[s.id]) ?? steps[0])?.id ?? "");
   const set = (step: string, text: string) => onChange({ blanks: { ...blanks, [step]: text } });
 
   return (

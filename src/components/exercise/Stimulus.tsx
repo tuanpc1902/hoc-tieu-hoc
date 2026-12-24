@@ -59,7 +59,7 @@ function Clock({ hour, minute }: { hour: number; minute: number }) {
   );
 }
 
-const shapes: Record<string, string> = {
+const shapes: Record<Extract<Data, { kind: "shape" }>["shape"], string> = {
   square: "M20 20h60v60H20z",
   rectangle: "M10 28h80v44H10z",
   triangle: "M50 16l36 66H14z",

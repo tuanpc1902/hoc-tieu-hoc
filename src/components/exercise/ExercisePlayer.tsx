@@ -27,7 +27,7 @@ type Props = {
 
 type Message = { kind: "correct" | "retry" | "hint" | "model"; icon: IconName; text: string };
 
-function messageFor(verdict: Verdict): Message {
+function messageFor(verdict: Verdict, type: PublicExercise["type"]): Message {
   switch (verdict.stage) {
     case "correct":
       return { kind: "correct", icon: "check", text: "Đúng rồi!" };
@@ -35,8 +35,11 @@ function messageFor(verdict: Verdict): Message {
       return { kind: "retry", icon: "retry", text: "Con thử lại nhé." };
     case "hint":
       return { kind: "hint", icon: "hint", text: verdict.hint };
-    case "model":
-      return { kind: "model", icon: "point", text: "Mình cùng làm: làm theo mẫu được viền nhé." };
+    case "model": {
+      // Only choice cards can be outlined; the other templates print the answer.
+      const where = type === "choice" ? "được viền" : "ở phía trên";
+      return { kind: "model", icon: "point", text: `Mình cùng làm: làm theo mẫu ${where} nhé.` };
+    }
   }
 }
 
@@ -67,7 +70,11 @@ function keepRightParts(response: Response, wrong: string[]): Response {
     return { placements: Object.fromEntries(Object.entries(response.placements).filter(right)) };
   }
   if ("pairs" in response) return { pairs: response.pairs.filter(([l]) => !wrong.includes(l)) };
-  if ("order" in response) return { order: response.order.filter((id) => !wrong.includes(id)) };
+  if ("order" in response) {
+    // Positions matter: keep the leading run so no card moves when the others go back.
+    const first = response.order.findIndex((id) => wrong.includes(id));
+    return { order: first < 0 ? response.order : response.order.slice(0, first) };
+  }
   return response;
 }
 
@@ -85,7 +92,14 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
   // Grade 1 choices are a single action, so touching a card is the answer.
   const instant = grade === 1 && exercise.type === "choice";
 
-  const speak = () => say(prompt.text, prompt.lang, prompt.audio).catch(() => {});
+  // Only a tap counts as a failure: browsers may block the automatic reading.
+  const speak = () =>
+    say(prompt.text, prompt.lang, prompt.audio).catch(() => {
+      // Without its recording a spelling or listening question cannot be answered.
+      if (!exercise.skill) return;
+      setAudioFailed(true);
+      setMessage({ kind: "ask", icon: "hint", text: "Chưa phát được âm thanh." });
+    });
 
   useEffect(() => {
     if (autoSpeak) say(prompt.text, prompt.lang, prompt.audio).catch(() => {});
@@ -104,13 +118,15 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
       setMessage(
         practice
           ? { kind: "correct", icon: "check", text: "Con đã tự luyện xong." }
-          : messageFor(verdict),
+          : messageFor(verdict, exercise.type),
       );
       if (!verdict.correct) setValue(keepRightParts(response!, verdict.wrongParts));
       if (verdict.stage === "model") {
         setModel(verdict.solution);
         setNeedsReview(true);
       }
+    } catch {
+      setMessage({ kind: "ask", icon: "retry", text: "Chưa gửi được. Con thử lại nhé." });
     } finally {
       setBusy(false);
     }
