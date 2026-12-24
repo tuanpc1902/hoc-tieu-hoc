@@ -46,3 +46,13 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 | Tranh tiền, đồ vật đếm và hình học là hình giữ chỗ. | Chưa có hình minh họa được duyệt. |
 | Ô trả tiền (chấm theo tổng) nhận nhiều thẻ; ô khác nhận một thẻ. | Theo mục 2 của 06. |
 | Hình học hiện chỉ có vuông, chữ nhật, tam giác, tròn. Góc và hình khối cần bổ sung trước M4. | Tên hình chưa vẽ được sẽ bị báo lỗi thay vì hiện ô trống. |
+
+## 2026-12-24 · M3: luồng học sinh
+
+| Quyết định | Lý do |
+|---|---|
+| Trước M5 mọi hồ sơ thuộc một phụ huynh demo, không cần đăng nhập. | Đăng ký và PIN thuộc M5. Không deploy trước đó. |
+| Huy hiệu mỗi 5 sao. | 03 nói "theo mốc" mà chưa chốt con số. |
+| Giới hạn giờ và việc chuyển sang S07 làm ở M5; M3 chỉ có màn S07 và ghi ngày có học. | Theo roadmap. |
+| Bài học có thêm trường `example` (tùy chọn). | S04 cần dữ liệu ví dụ. |
+| `better-sqlite3` dùng để tạo database tạm khi test. | Test chạy với database thật, không giả lập. |

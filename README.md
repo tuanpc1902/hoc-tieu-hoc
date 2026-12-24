@@ -1,6 +1,6 @@
 # Học Tiểu học
 
-Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng) và M2 (khuôn bài tập).
+Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng), M2 (khuôn bài tập) và M3 (luồng học sinh).
 
 ## Chạy
 
@@ -15,8 +15,14 @@ cp .env.example .env && npm run db:deploy
 ```
 
 ```bash
+npm run db:seed
+```
+
+```bash
 npm run dev
 ```
+
+Bản hiện tại **chưa có đăng nhập** (làm ở M5): chỉ chạy trên máy cá nhân, không đưa lên mạng.
 
 Xem thử từng dạng bài tại `/sandbox` (chỉ có khi chạy `npm run dev`).
 
