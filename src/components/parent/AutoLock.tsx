@@ -9,6 +9,8 @@ const REFRESH_MS = 60_000;
 /** Locks after five quiet minutes; activity keeps the area open. */
 export function AutoLock() {
   useEffect(() => {
+    // Back can bring this area out of the browser's cache, so ask the server again.
+    void keepUnlocked();
     let active = Date.now();
     let refreshed = Date.now();
     const touch = () => {

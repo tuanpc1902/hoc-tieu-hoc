@@ -5,7 +5,10 @@ import { localDate } from "../src/lib/learn/rules";
 import { hashSecret } from "../src/lib/parent/secret";
 
 // The password below is public, so this account must never exist on a real server.
-if (process.env.NODE_ENV === "production") throw new Error("Do not seed demo data in production");
+const url = process.env.DATABASE_URL ?? "file:./dev.db";
+if (process.env.NODE_ENV === "production" || !url.startsWith("file:")) {
+  throw new Error("Demo data is only for a local database file");
+}
 
 const account = {
   passwordHash: await hashSecret("demo-password"),

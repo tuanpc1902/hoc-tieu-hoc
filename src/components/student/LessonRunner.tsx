@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
 import { useStudyClock } from "./useStudyClock";
-import { skipQuestion, submitAnswer } from "@/app/actions";
+import { heartbeat, skipQuestion, submitAnswer } from "@/app/actions";
 import { ExercisePlayer, type Outcome } from "@/components/exercise/ExercisePlayer";
 import type { Response } from "@/lib/exercise/grade";
 import type { PublicExercise } from "@/lib/exercise/public";
@@ -38,7 +38,11 @@ export function LessonRunner({
   const target = { childId, lessonId, exerciseId: exercise.id };
 
   async function submit(response: Response) {
-    const result = await submitAnswer({ ...target, response });
+    const result = await submitAnswer({ ...target, response }).catch(async (error) => {
+      // The server refuses new questions once the time is used up.
+      if ((await heartbeat(childId)).timeUp) router.push("/rest");
+      throw error;
+    });
     completion.current = result.completed;
     if (result.timeUp) timeUp.current = true;
     return result.verdict;
