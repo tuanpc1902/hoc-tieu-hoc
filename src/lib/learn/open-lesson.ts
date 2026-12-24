@@ -2,12 +2,14 @@
 import "server-only";
 import { notFound, redirect } from "next/navigation";
 import { findLesson } from "../content/load";
-import { student } from "../session";
+import { requireTime, student } from "../session";
 import { progressOf } from "./queries";
 import { lessonStates } from "./rules";
 
-export async function openLesson(lessonId: string) {
+/** `untimed` is for the finished screen, which is shown even when time has just run out. */
+export async function openLesson(lessonId: string, { untimed = false } = {}) {
   const { child, curriculum } = await student();
+  if (!untimed) await requireTime(child);
   const found = findLesson(curriculum, lessonId);
   if (!found) notFound();
   const progress = await progressOf(child.id);
