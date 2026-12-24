@@ -1,0 +1,170 @@
+{
+  "id": "g1-math-time",
+  "title": "Giờ đúng và ngày trong tuần",
+  "objective": "Đọc giờ đúng và thứ tự các ngày",
+  "example": {
+    "text": "Kim ngắn chỉ số 7, kim dài chỉ số 12: 7 giờ.",
+    "stimulus": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-time-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Đồng hồ chỉ mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "clock",
+        "hour": 7,
+        "minute": 0
+      },
+      "hint": "Xem kim ngắn.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "6 giờ"
+          },
+          {
+            "id": "o2",
+            "text": "12 giờ"
+          },
+          {
+            "id": "o0",
+            "text": "7 giờ"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-time-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Đồng hồ chỉ mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "clock",
+        "hour": 3,
+        "minute": 0
+      },
+      "hint": "Xem kim ngắn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "12 giờ"
+          },
+          {
+            "id": "o0",
+            "text": "3 giờ"
+          },
+          {
+            "id": "o1",
+            "text": "9 giờ"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-time-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Đồng hồ chỉ mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "clock",
+        "hour": 10,
+        "minute": 0
+      },
+      "hint": "Xem kim ngắn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "11 giờ"
+          },
+          {
+            "id": "o0",
+            "text": "10 giờ"
+          },
+          {
+            "id": "o1",
+            "text": "2 giờ"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-time-004",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp các ngày theo thứ tự.",
+        "lang": "vi"
+      },
+      "hint": "Sau thứ Hai là thứ Ba.",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "Thứ Ba"
+          },
+          {
+            "id": "i0",
+            "text": "Thứ Hai"
+          },
+          {
+            "id": "i2",
+            "text": "Thứ Tư"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g1-math-time-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Ngày sau thứ Bảy là ngày nào?",
+        "lang": "vi"
+      },
+      "hint": "Cuối tuần có thứ Bảy và Chủ nhật.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Chủ nhật"
+          },
+          {
+            "id": "o2",
+            "text": "Thứ Hai"
+          },
+          {
+            "id": "o1",
+            "text": "Thứ Sáu"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

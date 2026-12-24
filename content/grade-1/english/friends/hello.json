@@ -1,0 +1,151 @@
+{
+  "id": "g1-eng-hello",
+  "title": "Chào hỏi",
+  "objective": "Chào và đáp lời chào bằng tiếng Anh",
+  "example": {
+    "text": "Bạn nói “Hello!”, con đáp “Hello!”."
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-hello-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Bạn nói “Hello!”. Con đáp thế nào?",
+        "lang": "vi"
+      },
+      "hint": "Đáp lại cùng lời chào.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Goodbye!"
+          },
+          {
+            "id": "o2",
+            "text": "Thank you!"
+          },
+          {
+            "id": "o0",
+            "text": "Hello!"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-hello-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Khi ra về, con nói gì?",
+        "lang": "vi"
+      },
+      "hint": "Lời tạm biệt bắt đầu bằng Good.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Sorry!"
+          },
+          {
+            "id": "o1",
+            "text": "Hello!"
+          },
+          {
+            "id": "o0",
+            "text": "Goodbye!"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-hello-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Bạn cho con bút. Con nói gì?",
+        "lang": "vi"
+      },
+      "hint": "Lời cảm ơn.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Thank you!"
+          },
+          {
+            "id": "o1",
+            "text": "Goodbye!"
+          },
+          {
+            "id": "o2",
+            "text": "Hello!"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-hello-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối lời nói với nghĩa.",
+        "lang": "vi"
+      },
+      "hint": "Con đọc to từng câu.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "Hello"
+          },
+          {
+            "id": "l1",
+            "text": "Goodbye"
+          },
+          {
+            "id": "l2",
+            "text": "Thank you"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "text": "Xin chào"
+          },
+          {
+            "id": "r2",
+            "text": "Cảm ơn"
+          },
+          {
+            "id": "r1",
+            "text": "Tạm biệt"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-hello-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Nói “Hello! I am …” với người thân.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con nói lời chào", "Con nói tên mình"]
+      }
+    }
+  ]
+}

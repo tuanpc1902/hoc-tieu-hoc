@@ -1,0 +1,171 @@
+{
+  "id": "g3-math-big-numbers",
+  "title": "Số đến 100 000",
+  "objective": "Đọc, viết, phân tích và so sánh số đến 100 000",
+  "example": {
+    "text": "23 405 gồm 2 chục nghìn, 3 nghìn, 4 trăm và 5 đơn vị."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-big-numbers-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Số “bốn mươi hai nghìn ba trăm” viết là:",
+        "lang": "vi"
+      },
+      "hint": "42 nghìn viết trước, rồi đến 300.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "40 230"
+          },
+          {
+            "id": "o2",
+            "text": "4 230"
+          },
+          {
+            "id": "o1",
+            "text": "42 030"
+          },
+          {
+            "id": "o0",
+            "text": "42 300"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-big-numbers-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Viết số gồm 5 chục nghìn, 2 nghìn, 6 trăm, 1 đơn vị.",
+        "lang": "vi"
+      },
+      "hint": "Hàng chục không có thì viết 0.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["52601"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-big-numbers-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Số nào lớn nhất?",
+        "lang": "vi"
+      },
+      "hint": "So số chữ số, rồi so từ trái sang.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "99 999"
+          },
+          {
+            "id": "o1",
+            "text": "10 001"
+          },
+          {
+            "id": "o3",
+            "text": "90 999"
+          },
+          {
+            "id": "o2",
+            "text": "9 999"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-big-numbers-004",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp từ bé đến lớn.",
+        "lang": "vi"
+      },
+      "hint": "Số có ít chữ số hơn thì bé hơn.",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "99 999"
+          },
+          {
+            "id": "i1",
+            "text": "10 001"
+          },
+          {
+            "id": "i0",
+            "text": "9 999"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g3-math-big-numbers-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Trong số 94 120, chữ số 9 có giá trị là bao nhiêu?",
+        "lang": "vi"
+      },
+      "hint": "Chữ số 9 ở hàng chục nghìn.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["90000"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-big-numbers-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Số liền sau của 39 999 là:",
+        "lang": "vi"
+      },
+      "hint": "Cộng thêm 1.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["40000"]
+        }
+      }
+    }
+  ]
+}

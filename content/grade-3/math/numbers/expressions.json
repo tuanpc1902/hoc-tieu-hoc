@@ -1,0 +1,158 @@
+{
+  "id": "g3-math-expressions",
+  "title": "Biểu thức và số chưa biết",
+  "objective": "Tính giá trị biểu thức và tìm thành phần chưa biết",
+  "example": {
+    "text": "Trong (2 + 3) × 4, tính trong ngoặc trước."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-expressions-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Tính trong ngoặc trước.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "(2 + 3) × 4 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["20"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-expressions-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Nhân trước, cộng sau.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "2 + 3 × 4 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["14"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-expressions-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tìm số còn thiếu.",
+        "lang": "vi"
+      },
+      "hint": "Lấy tích chia cho thừa số đã biết.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} × 4 = 20"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["5"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-expressions-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tìm số còn thiếu.",
+        "lang": "vi"
+      },
+      "hint": "Lấy số bị chia chia cho thương.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "36 : {blank} = 4"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["9"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-expressions-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Biểu thức nào bằng 30?",
+        "lang": "vi"
+      },
+      "hint": "Tính từng biểu thức.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "6 × 6 - 5"
+          },
+          {
+            "id": "o0",
+            "text": "(4 + 2) × 5"
+          },
+          {
+            "id": "o1",
+            "text": "4 + 2 × 5"
+          },
+          {
+            "id": "o2",
+            "text": "40 - 5 × 4"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-expressions-006",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp các bước tính 20 - 12 : 4.",
+        "lang": "vi"
+      },
+      "hint": "Chia trước, trừ sau.",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "20 - 3 = 17"
+          },
+          {
+            "id": "i0",
+            "text": "12 : 4 = 3"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1"]]
+      }
+    }
+  ]
+}

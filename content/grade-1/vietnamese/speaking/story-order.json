@@ -1,0 +1,138 @@
+{
+  "id": "g1-viet-story-order",
+  "title": "Kể lại theo thứ tự",
+  "objective": "Xếp sự việc và kể lại",
+  "example": {
+    "text": "Gieo hạt trước, rồi mới tưới nước."
+  },
+  "exercises": [
+    {
+      "id": "g1-viet-story-order-001",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp việc theo thứ tự.",
+        "lang": "vi"
+      },
+      "hint": "Phải có hạt trong đất trước.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "Gieo hạt"
+          },
+          {
+            "id": "i2",
+            "text": "Cây nảy mầm"
+          },
+          {
+            "id": "i1",
+            "text": "Tưới nước"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g1-viet-story-order-002",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp việc buổi sáng.",
+        "lang": "vi"
+      },
+      "hint": "Con làm gì đầu tiên khi trời sáng?",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "Đi học"
+          },
+          {
+            "id": "i1",
+            "text": "Đánh răng"
+          },
+          {
+            "id": "i0",
+            "text": "Thức dậy"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g1-viet-story-order-003",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp việc khi ăn cơm.",
+        "lang": "vi"
+      },
+      "hint": "Tay sạch rồi mới ăn.",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "Ăn cơm"
+          },
+          {
+            "id": "i2",
+            "text": "Dọn bát"
+          },
+          {
+            "id": "i0",
+            "text": "Rửa tay"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g1-viet-story-order-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Đọc truyện: Việc nào xảy ra trước?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Đi học về",
+        "paragraphs": ["Trời mưa. Bé che ô. Rồi bé về nhà."]
+      },
+      "hint": "Đọc câu đầu tiên.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Bé che ô"
+          },
+          {
+            "id": "o2",
+            "text": "Bé về nhà"
+          },
+          {
+            "id": "o0",
+            "text": "Trời mưa"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-story-order-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Kể cho người thân nghe việc con làm sáng nay.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con kể theo thứ tự", "Con nói rõ, đủ nghe"]
+      }
+    }
+  ]
+}

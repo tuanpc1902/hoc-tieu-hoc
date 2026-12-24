@@ -1,0 +1,216 @@
+{
+  "id": "g3-math-roman",
+  "title": "Chữ số La Mã",
+  "objective": "Đọc và viết chữ số La Mã trong phạm vi 20",
+  "example": {
+    "text": "X là 10, V là 5, I là 1. XIV là 14."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-roman-001",
+      "type": "match",
+      "prompt": {
+        "text": "Nối số La Mã với số.",
+        "lang": "vi"
+      },
+      "hint": "I đứng trước X hoặc V thì bớt 1.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "XIV"
+          },
+          {
+            "id": "l1",
+            "text": "XX"
+          },
+          {
+            "id": "l2",
+            "text": "VI"
+          },
+          {
+            "id": "l3",
+            "text": "IX"
+          }
+        ],
+        "right": [
+          {
+            "id": "r3",
+            "text": "9"
+          },
+          {
+            "id": "r0",
+            "text": "14"
+          },
+          {
+            "id": "r2",
+            "text": "6"
+          },
+          {
+            "id": "r1",
+            "text": "20"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      }
+    },
+    {
+      "id": "g3-math-roman-002",
+      "type": "choice",
+      "prompt": {
+        "text": "XII là số nào?",
+        "lang": "vi"
+      },
+      "hint": "10 cộng 2.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "12"
+          },
+          {
+            "id": "o2",
+            "text": "11"
+          },
+          {
+            "id": "o3",
+            "text": "21"
+          },
+          {
+            "id": "o1",
+            "text": "8"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-roman-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Số 19 viết là:",
+        "lang": "vi"
+      },
+      "hint": "10 cộng 9.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "IXX"
+          },
+          {
+            "id": "o2",
+            "text": "XVIIII"
+          },
+          {
+            "id": "o1",
+            "text": "XXI"
+          },
+          {
+            "id": "o0",
+            "text": "XIX"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-roman-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Số 4 viết là:",
+        "lang": "vi"
+      },
+      "hint": "5 bớt 1.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "IX"
+          },
+          {
+            "id": "o1",
+            "text": "VI"
+          },
+          {
+            "id": "o2",
+            "text": "IIII"
+          },
+          {
+            "id": "o0",
+            "text": "IV"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-roman-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp từ bé đến lớn.",
+        "lang": "vi"
+      },
+      "hint": "Đổi từng số ra chữ số thường.",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "VII"
+          },
+          {
+            "id": "i0",
+            "text": "III"
+          },
+          {
+            "id": "i3",
+            "text": "XVI"
+          },
+          {
+            "id": "i2",
+            "text": "XI"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2", "i3"]]
+      }
+    },
+    {
+      "id": "g3-math-roman-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "XVIII là số nào?",
+        "lang": "vi"
+      },
+      "hint": "10 + 5 + 3.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["18"]
+        }
+      }
+    }
+  ]
+}

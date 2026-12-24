@@ -1,0 +1,195 @@
+{
+  "id": "g3-math-money",
+  "title": "Tiền Việt Nam",
+  "objective": "Nhận biết và dùng tiền trong tình huống đơn giản",
+  "example": {
+    "text": "10 000 đồng và 5 000 đồng là 15 000 đồng."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-money-001",
+      "type": "drag-drop",
+      "prompt": {
+        "text": "Trả đúng 15 000 đồng.",
+        "lang": "vi"
+      },
+      "hint": "Lấy tờ 10 000 trước.",
+      "data": {
+        "items": [
+          {
+            "id": "n0",
+            "text": "10 000 đồng",
+            "value": 10000
+          },
+          {
+            "id": "n1",
+            "text": "5 000 đồng",
+            "value": 5000
+          },
+          {
+            "id": "n2",
+            "text": "2 000 đồng",
+            "value": 2000
+          },
+          {
+            "id": "n3",
+            "text": "20 000 đồng",
+            "value": 20000
+          }
+        ],
+        "targets": [
+          {
+            "id": "pay",
+            "label": "Trả tiền"
+          }
+        ]
+      },
+      "answer": {
+        "sum": 15000
+      }
+    },
+    {
+      "id": "g3-math-money-002",
+      "type": "drag-drop",
+      "prompt": {
+        "text": "Trả đúng 7 000 đồng.",
+        "lang": "vi"
+      },
+      "hint": "5 000 cộng thêm mấy?",
+      "data": {
+        "items": [
+          {
+            "id": "n0",
+            "text": "5 000 đồng",
+            "value": 5000
+          },
+          {
+            "id": "n1",
+            "text": "2 000 đồng",
+            "value": 2000
+          },
+          {
+            "id": "n2",
+            "text": "1 000 đồng",
+            "value": 1000
+          },
+          {
+            "id": "n3",
+            "text": "10 000 đồng",
+            "value": 10000
+          }
+        ],
+        "targets": [
+          {
+            "id": "pay",
+            "label": "Trả tiền"
+          }
+        ]
+      },
+      "answer": {
+        "sum": 7000
+      }
+    },
+    {
+      "id": "g3-math-money-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Hai tờ 20 000 đồng là bao nhiêu?",
+        "lang": "vi"
+      },
+      "hint": "20 000 + 20 000.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} đồng"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["40000"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-money-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Con có 50 000 đồng, mua vở hết 30 000 đồng. Còn lại bao nhiêu?",
+        "lang": "vi"
+      },
+      "hint": "Lấy số tiền có trừ số tiền mua.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} đồng"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["20000"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-money-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Tờ tiền nào lớn hơn cả?",
+        "lang": "vi"
+      },
+      "hint": "So các số.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "100 000 đồng"
+          },
+          {
+            "id": "o2",
+            "text": "50 000 đồng"
+          },
+          {
+            "id": "o1",
+            "text": "200 000 đồng"
+          },
+          {
+            "id": "o0",
+            "text": "500 000 đồng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-money-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Mua 3 cái bút, mỗi cái 4 000 đồng.",
+        "lang": "vi"
+      },
+      "hint": "4 000 × 3.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Hết {blank} đồng"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["12000"]
+        }
+      }
+    }
+  ]
+}

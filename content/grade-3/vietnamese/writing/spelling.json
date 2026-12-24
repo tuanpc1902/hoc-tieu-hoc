@@ -1,0 +1,158 @@
+{
+  "id": "g3-viet-spelling",
+  "title": "Chính tả",
+  "objective": "Viết đúng âm, vần dễ lẫn và viết hoa",
+  "example": {
+    "text": "Tên riêng và chữ đầu câu viết hoa."
+  },
+  "exercises": [
+    {
+      "id": "g3-viet-spelling-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền ch hoặc tr.",
+        "lang": "vi"
+      },
+      "hint": "Con vật kéo cày.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["tr", "ch"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "con {blank}âu"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["tr"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-spelling-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền ch hoặc tr.",
+        "lang": "vi"
+      },
+      "hint": "Từ chỉ người siêng năng.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["ch", "tr"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}ăm chỉ"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["ch"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-spelling-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền s hoặc x.",
+        "lang": "vi"
+      },
+      "hint": "Nơi thuyền đi lại.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["x", "s"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "dòng {blank}ông"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["s"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-spelling-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền d, gi hoặc r.",
+        "lang": "vi"
+      },
+      "hint": "Vật đan để đựng rau.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["gi", "d", "r"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "cái {blank}ổ"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["r"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-spelling-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Câu nào viết hoa đúng?",
+        "lang": "vi"
+      },
+      "hint": "Chữ đầu câu và tên riêng.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Hôm nay, hà đọc sách."
+          },
+          {
+            "id": "o0",
+            "text": "Hôm nay, Hà đọc sách."
+          },
+          {
+            "id": "o1",
+            "text": "hôm nay, Hà đọc sách."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-spelling-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Gõ lại tên riêng cho đúng.",
+        "lang": "vi"
+      },
+      "hint": "Viết hoa chữ cái đầu.",
+      "data": {
+        "input": "text",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "bạn {blank} (minh)"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["Minh"]
+        },
+        "caseSensitive": true
+      }
+    }
+  ]
+}

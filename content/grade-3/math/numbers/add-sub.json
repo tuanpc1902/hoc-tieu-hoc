@@ -1,0 +1,157 @@
+{
+  "id": "g3-math-add-sub",
+  "title": "Cộng, trừ số lớn",
+  "objective": "Cộng, trừ số đến năm chữ số",
+  "example": {
+    "text": "Đặt các hàng thẳng cột, tính từ hàng đơn vị."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-add-sub-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Cộng từ hàng đơn vị.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "24 315 + 13 240 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["37555"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-add-sub-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Trừ từ hàng đơn vị.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "48 762 - 15 431 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["33331"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-add-sub-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Nhớ sang hàng bên trái.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "36 528 + 27 194 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["63722"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-add-sub-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Tính nhẩm: 70 nghìn bớt 24 nghìn.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "70 000 - 24 000 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["46000"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-add-sub-005",
+      "type": "choice",
+      "prompt": {
+        "text": "5 000 + 3 000 bằng:",
+        "lang": "vi"
+      },
+      "hint": "5 nghìn thêm 3 nghìn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "80 000"
+          },
+          {
+            "id": "o0",
+            "text": "8 000"
+          },
+          {
+            "id": "o1",
+            "text": "800"
+          },
+          {
+            "id": "o3",
+            "text": "2 000"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-add-sub-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tìm số còn thiếu.",
+        "lang": "vi"
+      },
+      "hint": "Lấy tổng trừ số đã biết.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} + 1 250 = 4 750"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["3500"]
+        }
+      }
+    }
+  ]
+}

@@ -210,6 +210,11 @@ h2 {
   height: 56px;
 }
 
+.card-image {
+  width: 72px;
+  height: 72px;
+}
+
 .figure {
   display: block;
   width: 10rem;
@@ -218,7 +223,9 @@ h2 {
 }
 
 .picture {
+  height: 8rem;
   max-width: 100%;
+  object-fit: contain;
   margin: 0 auto;
 }
 
@@ -238,6 +245,7 @@ h2 {
 }
 
 .table {
+  max-width: 100%;
   margin: var(--space-4) auto;
   border-collapse: collapse;
 }
@@ -245,7 +253,7 @@ h2 {
 .table th,
 .table td {
   border: 1px solid var(--color-border);
-  padding: var(--space-2) var(--space-4);
+  padding: var(--space-2) min(var(--space-4), 1.5vw);
 }
 
 .checklist {

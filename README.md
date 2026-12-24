@@ -1,6 +1,6 @@
 # Học Tiểu học
 
-Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng), M2 (khuôn bài tập) và M3 (luồng học sinh).
+Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng), M2 (khuôn bài tập), M3 (luồng học sinh) và M4 (nội dung, chờ người duyệt: `docs/dev/content-review.md`).
 
 ## Chạy
 

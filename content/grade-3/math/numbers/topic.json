@@ -1,5 +1,13 @@
 {
   "id": "g3-math-numbers",
   "title": "Số và phép tính",
-  "lessons": ["two-step-problems"]
+  "lessons": [
+    "big-numbers",
+    "roman",
+    "add-sub",
+    "mul-div",
+    "expressions",
+    "two-step-problems",
+    "fractions"
+  ]
 }

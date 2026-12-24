@@ -1,0 +1,196 @@
+{
+  "id": "g1-math-flat-shapes",
+  "title": "Hình phẳng và khối",
+  "objective": "Nhận biết hình vuông, tròn, tam giác, chữ nhật và khối",
+  "example": {
+    "text": "Mặt đồng hồ này có dạng hình tròn.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/clock-face.svg",
+      "alt": "Đồng hồ mặt tròn"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-flat-shapes-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Hình nào là hình tròn?",
+        "lang": "vi"
+      },
+      "hint": "Hình tròn không có góc.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "image": "img/triangle.svg",
+            "alt": "Hình có ba cạnh"
+          },
+          {
+            "id": "o1",
+            "image": "img/square.svg",
+            "alt": "Hình có bốn cạnh bằng nhau"
+          },
+          {
+            "id": "o0",
+            "image": "img/circle.svg",
+            "alt": "Hình cong kín, không có góc"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-flat-shapes-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Hình nào là hình tam giác?",
+        "lang": "vi"
+      },
+      "hint": "Tam giác có 3 cạnh.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "image": "img/circle.svg",
+            "alt": "Hình cong kín, không có góc"
+          },
+          {
+            "id": "o0",
+            "image": "img/triangle.svg",
+            "alt": "Hình có ba cạnh"
+          },
+          {
+            "id": "o1",
+            "image": "img/rectangle.svg",
+            "alt": "Hình có hai cạnh dài, hai cạnh ngắn"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-flat-shapes-003",
+      "type": "match",
+      "prompt": {
+        "text": "Nối hình với tên.",
+        "lang": "vi"
+      },
+      "hint": "Đếm số cạnh và xem độ dài cạnh.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "image": "img/square.svg",
+            "alt": "Hình có bốn cạnh bằng nhau"
+          },
+          {
+            "id": "l1",
+            "image": "img/rectangle.svg",
+            "alt": "Hình có hai cạnh dài, hai cạnh ngắn"
+          },
+          {
+            "id": "l2",
+            "image": "img/triangle.svg",
+            "alt": "Hình có ba cạnh"
+          }
+        ],
+        "right": [
+          {
+            "id": "r2",
+            "text": "Hình tam giác"
+          },
+          {
+            "id": "r0",
+            "text": "Hình vuông"
+          },
+          {
+            "id": "r1",
+            "text": "Hình chữ nhật"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-math-flat-shapes-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối đồ vật với hình.",
+        "lang": "vi"
+      },
+      "hint": "Nhìn hình dạng bên ngoài.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "image": "img/clock-face.svg",
+            "alt": "Đồng hồ treo tường"
+          },
+          {
+            "id": "l1",
+            "image": "img/shoebox.svg",
+            "alt": "Hộp đựng giày"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "Khối hộp chữ nhật"
+          },
+          {
+            "id": "r0",
+            "text": "Hình tròn"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"]
+        ]
+      }
+    },
+    {
+      "id": "g1-math-flat-shapes-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Hình nào là khối lập phương?",
+        "lang": "vi"
+      },
+      "hint": "Khối lập phương có các mặt đều là hình vuông.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/cuboid.svg",
+            "alt": "Khối thứ hai"
+          },
+          {
+            "id": "o2",
+            "image": "img/square.svg",
+            "alt": "Hình có bốn cạnh bằng nhau"
+          },
+          {
+            "id": "o0",
+            "image": "img/cube.svg",
+            "alt": "Khối thứ nhất"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

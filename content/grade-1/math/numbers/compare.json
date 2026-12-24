@@ -1,0 +1,146 @@
+{
+  "id": "g1-math-compare",
+  "title": "So sánh số",
+  "objective": "So sánh và xếp thứ tự các số đến 100",
+  "example": {
+    "text": "12 bé hơn 21, viết là 12 < 21."
+  },
+  "exercises": [
+    {
+      "id": "g1-math-compare-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn dấu thích hợp.",
+        "lang": "vi"
+      },
+      "hint": "So số chục trước.",
+      "data": {
+        "input": "tiles",
+        "tiles": [">", "=", "<"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "12 {blank} 21"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["<"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-compare-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn dấu thích hợp.",
+        "lang": "vi"
+      },
+      "hint": "So số chục trước.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["<", ">", "="],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "45 {blank} 39"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": [">"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-compare-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Số nào lớn nhất?",
+        "lang": "vi"
+      },
+      "hint": "So số chục trước.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "8"
+          },
+          {
+            "id": "o0",
+            "text": "68"
+          },
+          {
+            "id": "o1",
+            "text": "59"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-compare-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Số nào bé nhất?",
+        "lang": "vi"
+      },
+      "hint": "Số có một chữ số bé hơn số có hai chữ số.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "17"
+          },
+          {
+            "id": "o0",
+            "text": "7"
+          },
+          {
+            "id": "o2",
+            "text": "70"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-compare-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp từ bé đến lớn.",
+        "lang": "vi"
+      },
+      "hint": "Tìm số bé nhất trước.",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "20"
+          },
+          {
+            "id": "i0",
+            "text": "7"
+          },
+          {
+            "id": "i1",
+            "text": "13"
+          },
+          {
+            "id": "i3",
+            "text": "52"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2", "i3"]]
+      }
+    }
+  ]
+}

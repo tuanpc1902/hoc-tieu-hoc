@@ -1,0 +1,167 @@
+{
+  "id": "g3-math-perimeter-area",
+  "title": "Chu vi và diện tích",
+  "objective": "Tính chu vi, diện tích hình chữ nhật và hình vuông",
+  "example": {
+    "text": "Hình chữ nhật 6 cm và 4 cm: chu vi (6 + 4) × 2 = 20 cm."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-perimeter-area-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Hình chữ nhật dài 6 cm, rộng 4 cm.",
+        "lang": "vi"
+      },
+      "hint": "Chu vi cộng các cạnh, diện tích lấy dài nhân rộng.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Chu vi: {blank} cm"
+          },
+          {
+            "id": "s1",
+            "template": "Diện tích: {blank} cm²"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["20"],
+          "s1": ["24"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-perimeter-area-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Hình vuông cạnh 5 cm.",
+        "lang": "vi"
+      },
+      "hint": "Hình vuông có 4 cạnh bằng nhau.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Chu vi: {blank} cm"
+          },
+          {
+            "id": "s1",
+            "template": "Diện tích: {blank} cm²"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["20"],
+          "s1": ["25"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-perimeter-area-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tam giác có các cạnh 3 cm, 4 cm, 5 cm.",
+        "lang": "vi"
+      },
+      "hint": "Cộng ba cạnh.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Chu vi: {blank} cm"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["12"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-perimeter-area-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Muốn tính diện tích hình chữ nhật, ta lấy:",
+        "lang": "vi"
+      },
+      "hint": "Cùng đơn vị đo.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "cạnh nhân 4"
+          },
+          {
+            "id": "o0",
+            "text": "dài nhân rộng"
+          },
+          {
+            "id": "o1",
+            "text": "dài cộng rộng"
+          },
+          {
+            "id": "o2",
+            "text": "dài trừ rộng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-perimeter-area-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Sân hình chữ nhật dài 9 m, rộng 5 m.",
+        "lang": "vi"
+      },
+      "hint": "(9 + 5) × 2.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Chu vi: {blank} m"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["28"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-perimeter-area-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Hình vuông có chu vi 36 cm.",
+        "lang": "vi"
+      },
+      "hint": "Chia chu vi cho 4.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Cạnh dài {blank} cm"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["9"]
+        }
+      }
+    }
+  ]
+}

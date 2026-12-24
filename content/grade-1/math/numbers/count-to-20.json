@@ -1,0 +1,158 @@
+{
+  "id": "g1-math-count-to-20",
+  "title": "Các số đến 20",
+  "objective": "Đọc và viết số từ 11 đến 20",
+  "example": {
+    "text": "Mười và ba là mười ba, viết là 13."
+  },
+  "exercises": [
+    {
+      "id": "g1-math-count-to-20-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả cam?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 12,
+        "alt": "Các quả cam"
+      },
+      "hint": "Đếm từng hình một nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "13"
+          },
+          {
+            "id": "o1",
+            "text": "11"
+          },
+          {
+            "id": "o0",
+            "text": "12"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-count-to-20-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Có mấy quả bóng?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "ball",
+        "count": 15,
+        "alt": "Các quả bóng"
+      },
+      "hint": "Đếm từng hình một nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "14"
+          },
+          {
+            "id": "o0",
+            "text": "15"
+          },
+          {
+            "id": "o2",
+            "text": "16"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-count-to-20-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Số nào là “mười bảy”?",
+        "lang": "vi"
+      },
+      "hint": "Mười bảy gồm mười và bảy.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "17"
+          },
+          {
+            "id": "o2",
+            "text": "7"
+          },
+          {
+            "id": "o1",
+            "text": "71"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-count-to-20-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền số còn thiếu.",
+        "lang": "vi"
+      },
+      "hint": "Đếm tiếp sau 14.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["15", "17", "12"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "13, 14, {blank}, 16"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["15"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-count-to-20-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp các số từ bé đến lớn.",
+        "lang": "vi"
+      },
+      "hint": "Số nào đếm đến trước thì bé hơn.",
+      "data": {
+        "items": [
+          {
+            "id": "i2",
+            "text": "19"
+          },
+          {
+            "id": "i1",
+            "text": "14"
+          },
+          {
+            "id": "i0",
+            "text": "11"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    }
+  ]
+}

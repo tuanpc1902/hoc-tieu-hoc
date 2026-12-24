@@ -1,0 +1,175 @@
+{
+  "id": "g1-viet-tones",
+  "title": "Thanh và dấu",
+  "objective": "Đặt đúng dấu thanh",
+  "example": {
+    "text": "Thêm dấu sắc vào “ca” được “cá”.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/fish.svg",
+      "alt": "Con cá"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-viet-tones-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Tiếng nào có dấu sắc?",
+        "lang": "vi"
+      },
+      "hint": "Dấu sắc đi lên từ trái sang phải.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "cả"
+          },
+          {
+            "id": "o0",
+            "text": "cá"
+          },
+          {
+            "id": "o1",
+            "text": "cà"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-tones-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Tiếng nào có dấu huyền?",
+        "lang": "vi"
+      },
+      "hint": "Dấu huyền đi xuống từ trái sang phải.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "bà"
+          },
+          {
+            "id": "o2",
+            "text": "bạ"
+          },
+          {
+            "id": "o1",
+            "text": "bá"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-tones-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn tiếng đúng với tranh.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/fish.svg",
+        "alt": "Con cá"
+      },
+      "hint": "Con vật này bơi dưới nước.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["cá", "ca", "cà"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "con {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["cá"]
+        }
+      }
+    },
+    {
+      "id": "g1-viet-tones-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn tiếng đúng với tranh.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ball.svg",
+        "alt": "Quả bóng"
+      },
+      "hint": "Đồ chơi hình tròn.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["bọng", "bong", "bóng"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "quả {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["bóng"]
+        }
+      }
+    },
+    {
+      "id": "g1-viet-tones-005",
+      "type": "match",
+      "prompt": {
+        "text": "Nối tiếng với tên dấu.",
+        "lang": "vi"
+      },
+      "hint": "Nhìn dấu ở trên hoặc dưới chữ a.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "má"
+          },
+          {
+            "id": "l1",
+            "text": "mả"
+          },
+          {
+            "id": "l2",
+            "text": "mạ"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "dấu hỏi"
+          },
+          {
+            "id": "r0",
+            "text": "dấu sắc"
+          },
+          {
+            "id": "r2",
+            "text": "dấu nặng"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    }
+  ]
+}

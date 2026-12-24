@@ -1,0 +1,148 @@
+{
+  "id": "g3-viet-paragraph",
+  "title": "Viết đoạn văn",
+  "objective": "Sắp ý và viết đoạn ngắn theo gợi ý",
+  "example": {
+    "text": "Nghĩ các ý, xếp thứ tự, rồi viết thành câu."
+  },
+  "exercises": [
+    {
+      "id": "g3-viet-paragraph-001",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp các ý khi trồng cây.",
+        "lang": "vi"
+      },
+      "hint": "Việc nào phải làm trước?",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "Gieo hạt"
+          },
+          {
+            "id": "i2",
+            "text": "Tưới nước"
+          },
+          {
+            "id": "i3",
+            "text": "Cây nảy mầm"
+          },
+          {
+            "id": "i0",
+            "text": "Chuẩn bị chậu đất"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2", "i3"]]
+      }
+    },
+    {
+      "id": "g3-viet-paragraph-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Câu nào mở đầu đoạn kể việc trồng cây hợp nhất?",
+        "lang": "vi"
+      },
+      "hint": "Câu mở đầu giới thiệu việc định kể.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Cuối cùng, cây đã ra lá."
+          },
+          {
+            "id": "o2",
+            "text": "Vì vậy, em rất vui."
+          },
+          {
+            "id": "o0",
+            "text": "Chủ nhật vừa rồi, em trồng một cây đậu."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-paragraph-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Từ nối nào dùng cho việc làm sau cùng?",
+        "lang": "vi"
+      },
+      "hint": "Nghĩ đến việc kết thúc.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Cuối cùng"
+          },
+          {
+            "id": "o2",
+            "text": "Trước hết"
+          },
+          {
+            "id": "o1",
+            "text": "Đầu tiên"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-paragraph-004",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp thành câu.",
+        "lang": "vi"
+      },
+      "hint": "Ai làm gì?",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "Em"
+          },
+          {
+            "id": "i2",
+            "text": "cho cây."
+          },
+          {
+            "id": "i1",
+            "text": "tưới nước"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g3-viet-paragraph-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Viết 3 câu kể việc em giúp người thân.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Các việc đúng thứ tự", "Viết hoa đầu câu", "Có dấu chấm cuối câu"]
+      }
+    },
+    {
+      "id": "g3-viet-paragraph-006",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Đọc lại đoạn em viết.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con đã sửa lỗi chính tả", "Câu nào cũng rõ ai làm gì"]
+      }
+    }
+  ]
+}

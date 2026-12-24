@@ -1,0 +1,238 @@
+{
+  "id": "g3-math-angles-shapes",
+  "title": "Góc, trung điểm, hình tròn và hình khối",
+  "objective": "Nhận biết góc vuông, trung điểm, yếu tố hình tròn và hình khối",
+  "example": {
+    "text": "Góc vuông giống góc của quyển vở."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-angles-shapes-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Hình nào là góc vuông?",
+        "lang": "vi"
+      },
+      "hint": "So với góc của quyển vở.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "image": "img/angle-obtuse.svg",
+            "alt": "Góc thứ ba"
+          },
+          {
+            "id": "o0",
+            "image": "img/angle-right.svg",
+            "alt": "Góc thứ nhất"
+          },
+          {
+            "id": "o1",
+            "image": "img/angle-acute.svg",
+            "alt": "Góc thứ hai"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-angles-shapes-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Hình nào có điểm giữa là trung điểm?",
+        "lang": "vi"
+      },
+      "hint": "Trung điểm nằm trên đoạn thẳng và chia đôi đoạn thẳng.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "image": "img/mid-off.svg",
+            "alt": "Ba điểm không thẳng hàng"
+          },
+          {
+            "id": "o1",
+            "image": "img/mid-no.svg",
+            "alt": "Đoạn thẳng thứ hai"
+          },
+          {
+            "id": "o0",
+            "image": "img/mid-yes.svg",
+            "alt": "Đoạn thẳng thứ nhất"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-angles-shapes-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Đoạn thẳng trong hình gọi là gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/circle-radius.svg",
+        "alt": "Hình tròn có một đoạn từ tâm ra đường tròn"
+      },
+      "hint": "Nó nối tâm với đường tròn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Tâm"
+          },
+          {
+            "id": "o0",
+            "text": "Bán kính"
+          },
+          {
+            "id": "o1",
+            "text": "Đường kính"
+          },
+          {
+            "id": "o3",
+            "text": "Cạnh"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-angles-shapes-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Đoạn thẳng trong hình gọi là gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/circle-diameter.svg",
+        "alt": "Hình tròn có một đoạn đi qua tâm"
+      },
+      "hint": "Nó đi qua tâm và nối hai điểm trên đường tròn.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Bán kính"
+          },
+          {
+            "id": "o0",
+            "text": "Đường kính"
+          },
+          {
+            "id": "o3",
+            "text": "Đỉnh"
+          },
+          {
+            "id": "o2",
+            "text": "Tâm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-angles-shapes-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Khối lập phương có mấy mặt, mấy đỉnh?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/cube.svg",
+        "alt": "Khối lập phương"
+      },
+      "hint": "Nhìn một con xúc xắc.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} mặt"
+          },
+          {
+            "id": "s1",
+            "template": "{blank} đỉnh"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["6"],
+          "s1": ["8"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-angles-shapes-006",
+      "type": "match",
+      "prompt": {
+        "text": "Nối khối với tên.",
+        "lang": "vi"
+      },
+      "hint": "Nhìn các mặt phẳng và mặt cong.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "image": "img/cube.svg",
+            "alt": "Khối thứ nhất"
+          },
+          {
+            "id": "l1",
+            "image": "img/cylinder.svg",
+            "alt": "Khối thứ hai"
+          },
+          {
+            "id": "l2",
+            "image": "img/sphere.svg",
+            "alt": "Khối thứ ba"
+          },
+          {
+            "id": "l3",
+            "image": "img/cuboid.svg",
+            "alt": "Khối thứ tư"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "text": "Khối lập phương"
+          },
+          {
+            "id": "r2",
+            "text": "Khối cầu"
+          },
+          {
+            "id": "r1",
+            "text": "Khối trụ"
+          },
+          {
+            "id": "r3",
+            "text": "Khối hộp chữ nhật"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      }
+    }
+  ]
+}

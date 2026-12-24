@@ -1,0 +1,203 @@
+{
+  "id": "g3-math-units",
+  "title": "Đơn vị đo",
+  "objective": "Đọc và đổi mm, g, ml, °C",
+  "example": {
+    "text": "1 l = 1 000 ml, 1 kg = 1 000 g."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-units-001",
+      "type": "match",
+      "prompt": {
+        "text": "Nối các số đo bằng nhau.",
+        "lang": "vi"
+      },
+      "hint": "Nhớ từng cặp đơn vị.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "1 l"
+          },
+          {
+            "id": "l1",
+            "text": "1 kg"
+          },
+          {
+            "id": "l2",
+            "text": "1 m"
+          },
+          {
+            "id": "l3",
+            "text": "1 cm"
+          }
+        ],
+        "right": [
+          {
+            "id": "r3",
+            "text": "10 mm"
+          },
+          {
+            "id": "r0",
+            "text": "1 000 ml"
+          },
+          {
+            "id": "r2",
+            "text": "100 cm"
+          },
+          {
+            "id": "r1",
+            "text": "1 000 g"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      }
+    },
+    {
+      "id": "g3-math-units-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Đổi đơn vị.",
+        "lang": "vi"
+      },
+      "hint": "1 kg là 1 000 g.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "3 kg = {blank} g"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["3000"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-units-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Đổi đơn vị.",
+        "lang": "vi"
+      },
+      "hint": "1 cm là 10 mm.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "5 cm = {blank} mm"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["50"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-units-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Nhiệt kế chỉ bao nhiêu độ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/thermo-30.svg",
+        "alt": "Nhiệt kế có cột đỏ"
+      },
+      "hint": "Xem cột đỏ lên đến số nào.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "40 °C"
+          },
+          {
+            "id": "o1",
+            "text": "20 °C"
+          },
+          {
+            "id": "o0",
+            "text": "30 °C"
+          },
+          {
+            "id": "o3",
+            "text": "3 °C"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-units-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Đơn vị nào đo lượng nước trong cốc?",
+        "lang": "vi"
+      },
+      "hint": "Đây là đơn vị đo dung tích.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "g"
+          },
+          {
+            "id": "o3",
+            "text": "°C"
+          },
+          {
+            "id": "o0",
+            "text": "ml"
+          },
+          {
+            "id": "o2",
+            "text": "mm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-units-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "1 000 g là 1 kg.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "500 g + 500 g = {blank} kg"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["1"]
+        }
+      }
+    }
+  ]
+}

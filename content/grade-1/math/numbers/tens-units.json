@@ -1,0 +1,169 @@
+{
+  "id": "g1-math-tens-units",
+  "title": "Chục và đơn vị",
+  "objective": "Nhận biết chục, đơn vị và số tròn chục",
+  "example": {
+    "text": "2 chục và 3 đơn vị là số 23."
+  },
+  "exercises": [
+    {
+      "id": "g1-math-tens-units-001",
+      "type": "choice",
+      "prompt": {
+        "text": "1 chục và 4 đơn vị là số nào?",
+        "lang": "vi"
+      },
+      "hint": "Viết số chục trước, số đơn vị sau.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "14"
+          },
+          {
+            "id": "o2",
+            "text": "5"
+          },
+          {
+            "id": "o1",
+            "text": "41"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-tens-units-002",
+      "type": "match",
+      "prompt": {
+        "text": "Nối cho đúng.",
+        "lang": "vi"
+      },
+      "hint": "Đọc số chục trước.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "2 chục 3 đơn vị"
+          },
+          {
+            "id": "l1",
+            "text": "3 chục 2 đơn vị"
+          },
+          {
+            "id": "l2",
+            "text": "5 chục"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "text": "23"
+          },
+          {
+            "id": "r2",
+            "text": "50"
+          },
+          {
+            "id": "r1",
+            "text": "32"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-math-tens-units-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Số 46 gồm mấy chục, mấy đơn vị?",
+        "lang": "vi"
+      },
+      "hint": "Chữ số bên trái chỉ số chục.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["10", "4", "6"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} chục"
+          },
+          {
+            "id": "s1",
+            "template": "{blank} đơn vị"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["4"],
+          "s1": ["6"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-tens-units-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Số nào là số tròn chục?",
+        "lang": "vi"
+      },
+      "hint": "Số tròn chục có chữ số 0 ở cuối.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "13"
+          },
+          {
+            "id": "o0",
+            "text": "30"
+          },
+          {
+            "id": "o2",
+            "text": "3"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-tens-units-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp các số tròn chục từ bé đến lớn.",
+        "lang": "vi"
+      },
+      "hint": "Đếm: mười, hai mươi, ba mươi.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "20"
+          },
+          {
+            "id": "i2",
+            "text": "90"
+          },
+          {
+            "id": "i1",
+            "text": "50"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    }
+  ]
+}
