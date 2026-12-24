@@ -59,8 +59,11 @@ model Attempt {
   tryNumber   Int
   correct     Boolean
   needsReview Boolean  @default(false)
+  // Set by the screen, so an answer sent again after a dropped network counts once.
+  requestId   String?
   createdAt   DateTime @default(now())
 
+  @@unique([childId, requestId])
   @@index([childId, createdAt])
 }
 

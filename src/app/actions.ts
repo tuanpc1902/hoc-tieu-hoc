@@ -32,7 +32,7 @@ async function deps(expected: string) {
 }
 
 export async function submitAnswer(input: unknown) {
-  const parsed = target.extend({ response }).parse(input);
+  const parsed = target.extend({ response, requestId: id.optional() }).parse(input);
   const { childId, deps: d } = await deps(parsed.childId);
   return answerExercise(d, childId, parsed);
 }

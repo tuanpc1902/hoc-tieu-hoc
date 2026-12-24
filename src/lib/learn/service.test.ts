@@ -114,6 +114,38 @@ describe("answering a lesson", () => {
     expect(await stars()).toBe(1);
   });
 
+  it("counts an answer once when it is sent again after a dropped network", async () => {
+    const exercise = lesson(first!).exercises[0]!;
+    if (exercise.type !== "choice") throw new Error("sample lessons are choice only");
+    const wrong = exercise.data.options.find((o) => o.id !== exercise.answer.optionId)!;
+    const input = {
+      lessonId: first!,
+      exerciseId: exercise.id,
+      response: { optionId: wrong.id },
+      requestId: "r1",
+    };
+    const once = await answerExercise(deps(), childId, input);
+    const again = await answerExercise(deps(), childId, input);
+    expect(again.verdict).toEqual(once.verdict);
+    expect(await db.attempt.count()).toBe(1);
+  });
+
+  it("still reports the new star when the last answer is sent again", async () => {
+    for (let i = 0; i < 4; i++) await answer(first!, i);
+    const exercise = lesson(first!).exercises[4]!;
+    const input = {
+      lessonId: first!,
+      exerciseId: exercise.id,
+      response: solve(exercise),
+      requestId: "last",
+    };
+    now = new Date();
+    await answerExercise(deps(), childId, input);
+    const again = await answerExercise(deps(), childId, input);
+    expect(again.completed).toEqual({ newStar: true, badge: null });
+    expect(await stars()).toBe(1);
+  });
+
   it("says when time is up, then refuses to start another question", async () => {
     await db.child.update({ where: { id: childId }, data: { dailyMinutes: 0 } });
     await expect(answer(first!, 0)).resolves.toMatchObject({ timeUp: true });

@@ -53,7 +53,7 @@ describe("recovering from mistakes", () => {
         exercise={toPublic(fixtures.choice)}
         grade={3}
         autoSpeak={false}
-        submit={() => Promise.reject(new Error("offline"))}
+        submit={() => Promise.reject(new Error("server said no"))}
         onDone={() => {}}
       />,
     );
@@ -61,6 +61,32 @@ describe("recovering from mistakes", () => {
     await user.click(screen.getByRole("button", { name: "5" }));
     await user.click(screen.getByRole("button", { name: "Kiểm tra" }));
     expect(screen.getByRole("status").textContent).toContain("Chưa gửi được");
+    cleanup();
+  });
+
+  it("waits for the network and sends the same answer again", async () => {
+    const sent: unknown[] = [];
+    render(
+      <ExercisePlayer
+        exercise={toPublic(fixtures.choice)}
+        grade={3}
+        autoSpeak={false}
+        submit={async (response, requestId) => {
+          sent.push([response, requestId]);
+          if (sent.length === 1) throw new TypeError("Failed to fetch");
+          return { correct: true, stage: "correct", wrongParts: [] };
+        }}
+        onDone={() => {}}
+      />,
+    );
+    const user = userEvent.setup();
+    await user.click(screen.getByRole("button", { name: "5" }));
+    await user.click(screen.getByRole("button", { name: "Kiểm tra" }));
+    expect(screen.getByRole("status").textContent).toContain("Đang chờ mạng");
+    fireEvent(window, new Event("online"));
+    expect(await screen.findByText("Đúng rồi!", { exact: false })).toBeDefined();
+    expect(sent).toHaveLength(2);
+    expect(sent[1]).toEqual(sent[0]);
     cleanup();
   });
 

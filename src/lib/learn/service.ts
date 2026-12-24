@@ -61,6 +61,19 @@ async function advance(
   return { newStar, badge };
 }
 
+async function earnedSince(
+  deps: Deps,
+  childId: string,
+  lessonId: string,
+  since: Date,
+): Promise<Completion> {
+  const rewards = await deps.db.reward.findMany({ where: { childId, earnedAt: { gte: since } } });
+  return {
+    newStar: rewards.some((r) => r.type === "star" && r.key === lessonId),
+    badge: rewards.find((r) => r.type === "badge")?.key ?? null,
+  };
+}
+
 /** True if this call is the one that earned it, even when two arrive together. */
 async function award(deps: Deps, data: { childId: string; type: string; key: string }) {
   try {
@@ -86,25 +99,36 @@ async function markStudied(deps: Deps, childId: string) {
 export async function answerExercise(
   deps: Deps,
   childId: string,
-  input: Target & { response: Response },
+  input: Target & { response: Response; requestId?: string },
 ): Promise<{ verdict: Verdict; completed?: Completion; timeUp: boolean }> {
   const state = await open(deps, childId, input);
   const where = { childId, exerciseId: input.exerciseId };
   const earlier = await deps.db.attempt.findMany({ where, orderBy: { tryNumber: "asc" } });
+  // Sent again after a dropped network: judge it as before and record nothing new.
+  const sent = input.requestId ? earlier.findIndex((a) => a.requestId === input.requestId) : -1;
+  const before = sent < 0 ? earlier : earlier.slice(0, sent);
   // Wrong tries since the last right one, so revising starts fresh.
-  const wrongs = earlier.length - 1 - earlier.findLastIndex((a) => a.correct);
+  const wrongs = before.length - 1 - before.findLastIndex((a) => a.correct);
   const verdict = judge(state.exercise, input.response, wrongs);
 
-  await deps.db.attempt.create({
-    data: {
-      ...where,
-      tryNumber: earlier.length + 1,
-      correct: verdict.correct,
-      needsReview: verdict.stage === "model" && wrongs === 2,
-    },
-  });
+  if (sent < 0) {
+    await deps.db.attempt.create({
+      data: {
+        ...where,
+        requestId: input.requestId,
+        tryNumber: earlier.length + 1,
+        correct: verdict.correct,
+        needsReview: verdict.stage === "model" && wrongs === 2,
+      },
+    });
+  }
   await markStudied(deps, childId);
-  const completed = verdict.correct ? await advance(deps, childId, state) : undefined;
+  let completed = verdict.correct ? await advance(deps, childId, state) : undefined;
+  // The reply that got lost may have been the one announcing a new star.
+  const last = state.index + 1 === state.lesson.exercises.length;
+  if (!completed && verdict.correct && last && sent >= 0) {
+    completed = await earnedSince(deps, childId, state.lesson.id, earlier[sent]!.createdAt);
+  }
   const timeUp = (await secondsLeft(deps.db, state.child, deps.now())) === 0;
   return { verdict, completed, timeUp };
 }

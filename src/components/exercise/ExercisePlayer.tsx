@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useAbortOnLeave } from "@/components/useAbortOnLeave";
 import type { Response } from "@/lib/exercise/grade";
 import type { Verdict } from "@/lib/exercise/judge";
 import type { PublicExercise } from "@/lib/exercise/public";
+import { sendWhenOnline } from "@/lib/offline";
 import { Choice } from "./Choice";
 import { DragDrop } from "./DragDrop";
 import { FillBlank } from "./FillBlank";
@@ -21,7 +23,8 @@ type Props = {
   exercise: PublicExercise;
   grade: number;
   autoSpeak: boolean;
-  submit: (response: Response) => Promise<Verdict>;
+  /** `requestId` stays the same when one answer is sent again. */
+  submit: (response: Response, requestId: string) => Promise<Verdict>;
   onDone: (outcome: Outcome) => void;
 };
 
@@ -88,17 +91,21 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
   const [audioFailed, setAudioFailed] = useState(false);
   const [busy, setBusy] = useState(false);
   const done = message?.kind === "correct";
+  const leaving = useAbortOnLeave();
   const { prompt } = exercise;
   // Grade 1 choices are a single action, so touching a card is the answer.
   const instant = grade === 1 && exercise.type === "choice";
 
+  // Without its recording a spelling or listening question cannot be answered.
+  function audioUnavailable() {
+    setAudioFailed(true);
+    setMessage({ kind: "ask", icon: "hint", text: "Chưa phát được âm thanh." });
+  }
+
   // Only a tap counts as a failure: browsers may block the automatic reading.
   const speak = () =>
     say(prompt.text, prompt.lang, prompt.audio).catch(() => {
-      // Without its recording a spelling or listening question cannot be answered.
-      if (!exercise.skill) return;
-      setAudioFailed(true);
-      setMessage({ kind: "ask", icon: "hint", text: "Chưa phát được âm thanh." });
+      if (exercise.skill) audioUnavailable();
     });
 
   useEffect(() => {
@@ -112,7 +119,13 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
     }
     setBusy(true);
     try {
-      const verdict = await submit(response!);
+      // Not randomUUID: it needs HTTPS, and a tablet may reach the server without it.
+      const requestId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const verdict = await sendWhenOnline(
+        () => submit(response!, requestId),
+        () => setMessage({ kind: "ask", icon: "retry", text: "Đang chờ mạng" }),
+        leaving(),
+      );
       setTries((n) => n + 1);
       setWrongParts(verdict.wrongParts);
       setMessage(
@@ -206,7 +219,7 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
         <h1 lang={prompt.lang}>{prompt.text}</h1>
       </div>
       {exercise.stimulus && (
-        <Stimulus data={exercise.stimulus} onUnavailable={() => setAudioFailed(true)} />
+        <Stimulus data={exercise.stimulus} lang={prompt.lang} onUnavailable={audioUnavailable} />
       )}
       {template}
       <div role="status" className="feedback" data-kind={message?.kind}>
@@ -242,6 +255,7 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
               <button
                 type="button"
                 className="button"
+                disabled={busy}
                 onClick={() => onDone({ tries, needsReview, skipped: true })}
               >
                 Bỏ qua câu này

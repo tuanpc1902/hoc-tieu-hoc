@@ -5,9 +5,11 @@ import { useRef, useState } from "react";
 import { useStudyClock } from "./useStudyClock";
 import { heartbeat, skipQuestion, submitAnswer } from "@/app/actions";
 import { ExercisePlayer, type Outcome } from "@/components/exercise/ExercisePlayer";
+import { useAbortOnLeave } from "@/components/useAbortOnLeave";
 import type { Response } from "@/lib/exercise/grade";
 import type { PublicExercise } from "@/lib/exercise/public";
 import type { Completion } from "@/lib/learn/service";
+import { isOffline, sendWhenOnline } from "@/lib/offline";
 
 type Props = {
   childId: string;
@@ -31,16 +33,18 @@ export function LessonRunner({
   const router = useRouter();
   const [index, setIndex] = useState(start);
   const completion = useRef<Completion>(undefined);
-  const [failed, setFailed] = useState(false);
+  const [notice, setNotice] = useState("");
+  const sending = useRef(false);
+  const leaving = useAbortOnLeave();
   const timeUp = useRef(false);
   useStudyClock(childId, timeUp);
   const exercise = exercises[index]!;
   const target = { childId, lessonId, exerciseId: exercise.id };
 
-  async function submit(response: Response) {
-    const result = await submitAnswer({ ...target, response }).catch(async (error) => {
+  async function submit(response: Response, requestId: string) {
+    const result = await submitAnswer({ ...target, response, requestId }).catch(async (error) => {
       // The server refuses new questions once the time is used up.
-      if ((await heartbeat(childId)).timeUp) router.push("/rest");
+      if (!isOffline(error) && (await heartbeat(childId)).timeUp) router.push("/rest");
       throw error;
     });
     completion.current = result.completed;
@@ -49,12 +53,22 @@ export function LessonRunner({
   }
 
   async function next(outcome: Outcome) {
-    setFailed(false);
+    setNotice("");
     if (outcome.skipped) {
+      if (sending.current) return;
+      sending.current = true;
       try {
-        completion.current = (await skipQuestion(target)).completed;
+        const result = await sendWhenOnline(
+          () => skipQuestion(target),
+          () => setNotice("Đang chờ mạng"),
+          leaving(),
+        );
+        completion.current = result.completed;
+        setNotice("");
       } catch {
-        return setFailed(true);
+        return setNotice("Chưa lưu được. Con bấm lại nhé.");
+      } finally {
+        sending.current = false;
       }
     }
     if (index + 1 < exercises.length) {
@@ -96,7 +110,7 @@ export function LessonRunner({
         onDone={next}
       />
       <p role="alert" className="text-center">
-        {failed && "Chưa lưu được. Con bấm lại nhé."}
+        {notice}
       </p>
     </main>
   );
