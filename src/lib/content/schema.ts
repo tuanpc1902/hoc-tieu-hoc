@@ -121,6 +121,8 @@ export const lessonSchema = z.strictObject({
   id,
   title: text,
   objective: text,
+  /** A worked example shown before the first try. */
+  example: z.strictObject({ text, stimulus: stimulus.optional() }).optional(),
   exercises: z.array(exerciseSchema),
 });
 

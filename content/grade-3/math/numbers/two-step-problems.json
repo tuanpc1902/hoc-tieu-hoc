@@ -1,0 +1,150 @@
+{
+  "id": "g3-math-two-step",
+  "title": "Bài toán hai bước",
+  "objective": "Giải bài toán có hai bước tính",
+  "example": {
+    "text": "2 hộp, mỗi hộp 5 bút là 10 bút. Tặng 3 bút thì còn 7 bút."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-twostep-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Có 4 hộp, mỗi hộp 6 bút. Lan tặng bạn 5 bút. Lan còn lại bao nhiêu bút?",
+        "lang": "vi"
+      },
+      "hint": "Tìm tổng số bút trước, rồi mới trừ.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "total",
+            "template": "Có tất cả {blank} bút."
+          },
+          {
+            "id": "left",
+            "template": "Còn lại {blank} bút."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "total": ["24"],
+          "left": ["19"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-twostep-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Có 3 hộp, mỗi hộp 8 bút. Lan tặng bạn 7 bút. Lan còn lại bao nhiêu bút?",
+        "lang": "vi"
+      },
+      "hint": "Tìm tổng số bút trước, rồi mới trừ.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "total",
+            "template": "Có tất cả {blank} bút."
+          },
+          {
+            "id": "left",
+            "template": "Còn lại {blank} bút."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "total": ["24"],
+          "left": ["17"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-twostep-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Có 5 hộp, mỗi hộp 5 bút. Lan tặng bạn 9 bút. Lan còn lại bao nhiêu bút?",
+        "lang": "vi"
+      },
+      "hint": "Tìm tổng số bút trước, rồi mới trừ.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "total",
+            "template": "Có tất cả {blank} bút."
+          },
+          {
+            "id": "left",
+            "template": "Còn lại {blank} bút."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "total": ["25"],
+          "left": ["16"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-twostep-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Có 6 hộp, mỗi hộp 4 bút. Lan tặng bạn 6 bút. Lan còn lại bao nhiêu bút?",
+        "lang": "vi"
+      },
+      "hint": "Tìm tổng số bút trước, rồi mới trừ.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "total",
+            "template": "Có tất cả {blank} bút."
+          },
+          {
+            "id": "left",
+            "template": "Còn lại {blank} bút."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "total": ["24"],
+          "left": ["18"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-twostep-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Có 2 hộp, mỗi hộp 9 bút. Lan tặng bạn 4 bút. Lan còn lại bao nhiêu bút?",
+        "lang": "vi"
+      },
+      "hint": "Tìm tổng số bút trước, rồi mới trừ.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "total",
+            "template": "Có tất cả {blank} bút."
+          },
+          {
+            "id": "left",
+            "template": "Còn lại {blank} bút."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "total": ["18"],
+          "left": ["14"]
+        }
+      }
+    }
+  ]
+}

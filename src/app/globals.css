@@ -264,3 +264,179 @@ h2 {
   width: 1.5rem;
   height: 1.5rem;
 }
+
+/* Student screens */
+.title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin: var(--space-4) 0;
+}
+
+.topic {
+  font-size: var(--text-md);
+  text-align: center;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: var(--target-child);
+  height: var(--target-child);
+  border-radius: var(--radius-pill);
+  background: var(--color-math);
+  color: var(--color-on-primary);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.avatar[data-color="vietnamese"] {
+  background: var(--color-vietnamese);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-6) 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-6);
+  border: var(--border-width) solid var(--color-border);
+  border-bottom-width: var(--press-depth);
+  border-radius: var(--radius-md);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.card.resume {
+  flex-direction: row;
+}
+
+.card.unavailable {
+  border-style: dashed;
+  border-bottom-width: var(--border-width);
+  cursor: default;
+}
+
+.card[data-subject="math"] {
+  border-color: var(--color-math);
+}
+
+.card[data-subject="vietnamese"] {
+  border-color: var(--color-vietnamese);
+}
+
+.card[data-subject="english"] {
+  border-color: var(--color-english);
+}
+
+.sample {
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.path {
+  max-width: 26rem;
+  margin: 0 auto;
+}
+
+.path li {
+  padding: var(--space-3) 0;
+}
+
+.lesson-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  width: 100%;
+  text-align: left;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.path li:nth-child(even) {
+  margin-left: var(--space-12);
+}
+
+.node {
+  width: var(--target-child);
+  padding: 0;
+}
+
+.node[data-lesson="done"] {
+  background: var(--color-star);
+  border-color: var(--color-star-outline);
+}
+
+.node[data-lesson="started"] {
+  border-color: var(--color-primary);
+  border-width: 6px;
+}
+
+.node[data-lesson="locked"] {
+  border-style: dashed;
+}
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  flex: 1;
+}
+
+.dots {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.dots i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+}
+
+.dots i[data-on="true"] {
+  background: var(--color-primary);
+}
+
+.star {
+  font-size: var(--text-glyph);
+  line-height: 1;
+  color: var(--color-star);
+  -webkit-text-stroke: 2px var(--color-star-outline);
+  overflow-wrap: anywhere;
+}
+
+.star.new {
+  display: inline-block;
+  animation: stick var(--duration-reward) ease-out;
+}
+
+@keyframes stick {
+  from {
+    transform: scale(2) rotate(-20deg);
+    opacity: 0;
+  }
+}
+
+.badge-new {
+  font-weight: 700;
+}
