@@ -28,7 +28,7 @@
         "options": [
           {
             "id": "o2",
-            "text": "Bên trái bàn"
+            "text": "Ở bên trái bàn"
           },
           {
             "id": "o1",
@@ -65,7 +65,7 @@
           },
           {
             "id": "o2",
-            "text": "Bên phải bàn"
+            "text": "Ở bên phải bàn"
           },
           {
             "id": "o0",
@@ -81,7 +81,7 @@
       "id": "g1-math-position-003",
       "type": "choice",
       "prompt": {
-        "text": "Quả bóng ở bên nào cái bàn?",
+        "text": "Quả bóng ở bên nào của cái bàn?",
         "lang": "vi"
       },
       "stimulus": {
@@ -157,12 +157,12 @@
           {
             "id": "o2",
             "image": "img/pos-under.svg",
-            "alt": "Hình thứ ba"
+            "alt": "Hình thứ hai"
           },
           {
             "id": "o1",
             "image": "img/pos-left.svg",
-            "alt": "Hình thứ hai"
+            "alt": "Hình thứ ba"
           }
         ]
       },

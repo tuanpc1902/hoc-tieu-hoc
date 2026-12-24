@@ -132,7 +132,7 @@
       "id": "g3-math-tables-005",
       "type": "fill-blank",
       "prompt": {
-        "text": "Thứ Ba mượn nhiều hơn Thứ Tư mấy cuốn?",
+        "text": "Thứ Ba mượn nhiều hơn thứ Tư mấy cuốn?",
         "lang": "vi"
       },
       "stimulus": {
@@ -140,7 +140,7 @@
         "headers": ["Ngày", "Thứ Hai", "Thứ Ba", "Thứ Tư"],
         "rows": [["Số sách mượn", "4", "7", "5"]]
       },
-      "hint": "Lấy 7 trừ 5.",
+      "hint": "Tìm số của thứ Ba và thứ Tư, rồi làm phép trừ.",
       "data": {
         "input": "keypad",
         "steps": [
@@ -160,7 +160,7 @@
       "id": "g3-math-tables-006",
       "type": "fill-blank",
       "prompt": {
-        "text": "Thứ Hai và Thứ Tư mượn mấy cuốn?",
+        "text": "Thứ Hai và thứ Tư mượn tất cả mấy cuốn?",
         "lang": "vi"
       },
       "stimulus": {
@@ -168,7 +168,7 @@
         "headers": ["Ngày", "Thứ Hai", "Thứ Ba", "Thứ Tư"],
         "rows": [["Số sách mượn", "4", "7", "5"]]
       },
-      "hint": "Cộng 4 với 5.",
+      "hint": "Tìm số của thứ Hai và thứ Tư, rồi làm phép cộng.",
       "data": {
         "input": "keypad",
         "steps": [

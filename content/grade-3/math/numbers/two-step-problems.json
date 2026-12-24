@@ -10,7 +10,7 @@
       "id": "g3-math-twostep-001",
       "type": "fill-blank",
       "prompt": {
-        "text": "Có 4 hộp, mỗi hộp 6 bút. Lan tặng bạn 5 bút. Lan còn lại bao nhiêu bút?",
+        "text": "Lan có 4 hộp, mỗi hộp 6 bút. Lan tặng bạn 5 bút. Lan còn lại bao nhiêu bút?",
         "lang": "vi"
       },
       "hint": "Tìm tổng số bút trước, rồi mới trừ.",
@@ -38,7 +38,7 @@
       "id": "g3-math-twostep-002",
       "type": "fill-blank",
       "prompt": {
-        "text": "Có 3 hộp, mỗi hộp 8 bút. Lan tặng bạn 7 bút. Lan còn lại bao nhiêu bút?",
+        "text": "Lan có 3 hộp, mỗi hộp 8 bút. Lan tặng bạn 7 bút. Lan còn lại bao nhiêu bút?",
         "lang": "vi"
       },
       "hint": "Tìm tổng số bút trước, rồi mới trừ.",
@@ -66,7 +66,7 @@
       "id": "g3-math-twostep-003",
       "type": "fill-blank",
       "prompt": {
-        "text": "Có 5 hộp, mỗi hộp 5 bút. Lan tặng bạn 9 bút. Lan còn lại bao nhiêu bút?",
+        "text": "Lan có 5 hộp, mỗi hộp 5 bút. Lan tặng bạn 9 bút. Lan còn lại bao nhiêu bút?",
         "lang": "vi"
       },
       "hint": "Tìm tổng số bút trước, rồi mới trừ.",
@@ -94,7 +94,7 @@
       "id": "g3-math-twostep-004",
       "type": "fill-blank",
       "prompt": {
-        "text": "Có 6 hộp, mỗi hộp 4 bút. Lan tặng bạn 6 bút. Lan còn lại bao nhiêu bút?",
+        "text": "Lan có 6 hộp, mỗi hộp 4 bút. Lan tặng bạn 6 bút. Lan còn lại bao nhiêu bút?",
         "lang": "vi"
       },
       "hint": "Tìm tổng số bút trước, rồi mới trừ.",
@@ -122,7 +122,7 @@
       "id": "g3-math-twostep-005",
       "type": "fill-blank",
       "prompt": {
-        "text": "Có 2 hộp, mỗi hộp 9 bút. Lan tặng bạn 4 bút. Lan còn lại bao nhiêu bút?",
+        "text": "Lan có 2 hộp, mỗi hộp 9 bút. Lan tặng bạn 4 bút. Lan còn lại bao nhiêu bút?",
         "lang": "vi"
       },
       "hint": "Tìm tổng số bút trước, rồi mới trừ.",

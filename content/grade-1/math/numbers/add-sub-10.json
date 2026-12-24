@@ -16,7 +16,7 @@
       "id": "g1-math-add-sub-10-001",
       "type": "choice",
       "prompt": {
-        "text": "Có 3 con chim, thêm 2 con. Phép tính nào đúng?",
+        "text": "Có 3 con chim, thêm 2 con. Phép tính nào hợp với câu chuyện này?",
         "lang": "vi"
       },
       "hint": "Thêm vào thì làm phép cộng.",

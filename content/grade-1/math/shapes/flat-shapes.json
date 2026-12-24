@@ -126,7 +126,7 @@
       "id": "g1-math-flat-shapes-004",
       "type": "match",
       "prompt": {
-        "text": "Nối đồ vật với hình.",
+        "text": "Nối đồ vật với hình hoặc khối.",
         "lang": "vi"
       },
       "hint": "Nhìn hình dạng bên ngoài.",
@@ -174,7 +174,7 @@
           {
             "id": "o1",
             "image": "img/cuboid.svg",
-            "alt": "Khối thứ hai"
+            "alt": "Khối thứ nhất"
           },
           {
             "id": "o2",
@@ -184,7 +184,7 @@
           {
             "id": "o0",
             "image": "img/cube.svg",
-            "alt": "Khối thứ nhất"
+            "alt": "Khối thứ ba"
           }
         ]
       },

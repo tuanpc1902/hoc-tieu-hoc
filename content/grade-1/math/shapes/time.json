@@ -117,7 +117,7 @@
         "text": "Xếp các ngày theo thứ tự.",
         "lang": "vi"
       },
-      "hint": "Sau thứ Hai là thứ Ba.",
+      "hint": "Đọc lần lượt các ngày trong tuần, bắt đầu từ ngày đầu tuần học.",
       "data": {
         "items": [
           {
@@ -145,7 +145,7 @@
         "text": "Ngày sau thứ Bảy là ngày nào?",
         "lang": "vi"
       },
-      "hint": "Cuối tuần có thứ Bảy và Chủ nhật.",
+      "hint": "Đọc lần lượt các ngày trong tuần đến thứ Bảy, rồi đọc tiếp.",
       "data": {
         "options": [
           {
