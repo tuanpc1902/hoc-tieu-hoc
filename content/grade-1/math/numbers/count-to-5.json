@@ -2,6 +2,15 @@
   "id": "g1-math-count-to-5",
   "title": "Đếm đến 5",
   "objective": "Đếm và chọn số từ 1 đến 5",
+  "example": {
+    "text": "Đếm: một, hai, ba. Có 3 quả cam.",
+    "stimulus": {
+      "kind": "objects",
+      "object": "orange",
+      "count": 3,
+      "alt": "Ba quả cam"
+    }
+  },
   "exercises": [
     {
       "id": "g1-math-count-001",

@@ -64,6 +64,8 @@ export async function validateContent(contentDir: string, mediaDir: string): Pro
     const lesson = await load(file, lessonSchema);
     if (!lesson) return;
     claim(file, lesson.id);
+    const picture = lesson.example?.stimulus;
+    if (picture?.kind === "image" || picture?.kind === "audio") await checkMedia(file, picture.src);
     const count = lesson.exercises.length;
     if (count < 5 || count > grade.exercisesPerLesson) {
       report(file, `needs 5 to ${grade.exercisesPerLesson} exercises, got ${count}`);
