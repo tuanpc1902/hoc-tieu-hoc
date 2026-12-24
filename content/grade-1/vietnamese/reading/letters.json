@@ -1,0 +1,186 @@
+{
+  "id": "g1-viet-letters",
+  "title": "Chữ hoa và chữ thường",
+  "objective": "Nhận ra chữ hoa, chữ thường đã học",
+  "example": {
+    "text": "Chữ A hoa và chữ a thường cùng một âm."
+  },
+  "exercises": [
+    {
+      "id": "g1-viet-letters-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Tìm chữ a.",
+        "lang": "vi"
+      },
+      "hint": "Chữ a không có dấu phụ.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "â"
+          },
+          {
+            "id": "o1",
+            "text": "ă"
+          },
+          {
+            "id": "o0",
+            "text": "a"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-letters-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Tìm chữ ơ.",
+        "lang": "vi"
+      },
+      "hint": "Chữ ơ có râu nhỏ.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "ô"
+          },
+          {
+            "id": "o1",
+            "text": "o"
+          },
+          {
+            "id": "o0",
+            "text": "ơ"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-letters-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Tìm chữ đ.",
+        "lang": "vi"
+      },
+      "hint": "Chữ đ có nét ngang.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "b"
+          },
+          {
+            "id": "o0",
+            "text": "đ"
+          },
+          {
+            "id": "o1",
+            "text": "d"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-letters-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối chữ hoa với chữ thường.",
+        "lang": "vi"
+      },
+      "hint": "Đọc to từng âm rồi chọn lại nhé.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "A"
+          },
+          {
+            "id": "l1",
+            "text": "B"
+          },
+          {
+            "id": "l2",
+            "text": "Đ"
+          }
+        ],
+        "right": [
+          {
+            "id": "r2",
+            "text": "đ"
+          },
+          {
+            "id": "r1",
+            "text": "b"
+          },
+          {
+            "id": "r0",
+            "text": "a"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-viet-letters-005",
+      "type": "match",
+      "prompt": {
+        "text": "Nối chữ hoa với chữ thường.",
+        "lang": "vi"
+      },
+      "hint": "Đọc to từng âm rồi chọn lại nhé.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "E"
+          },
+          {
+            "id": "l1",
+            "text": "Ê"
+          },
+          {
+            "id": "l2",
+            "text": "M"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "text": "e"
+          },
+          {
+            "id": "r2",
+            "text": "m"
+          },
+          {
+            "id": "r1",
+            "text": "ê"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    }
+  ]
+}

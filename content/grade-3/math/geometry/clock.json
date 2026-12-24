@@ -1,0 +1,202 @@
+{
+  "id": "g3-math-clock",
+  "title": "Đồng hồ và lịch",
+  "objective": "Đọc giờ đến từng phút và xem lịch",
+  "example": {
+    "text": "Kim dài chỉ từng phút, kim ngắn chỉ giờ."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-clock-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Đồng hồ chỉ mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "clock",
+        "hour": 8,
+        "minute": 17
+      },
+      "hint": "Xem kim ngắn trước.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "8 giờ 17 phút"
+          },
+          {
+            "id": "o1",
+            "text": "8 giờ 3 phút"
+          },
+          {
+            "id": "o3",
+            "text": "9 giờ 17 phút"
+          },
+          {
+            "id": "o2",
+            "text": "3 giờ 40 phút"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-clock-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Đồng hồ chỉ mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "clock",
+        "hour": 2,
+        "minute": 45
+      },
+      "hint": "Kim dài chỉ số 9 là 45 phút.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "2 giờ 45 phút"
+          },
+          {
+            "id": "o2",
+            "text": "3 giờ 45 phút"
+          },
+          {
+            "id": "o3",
+            "text": "2 giờ 9 phút"
+          },
+          {
+            "id": "o1",
+            "text": "9 giờ 10 phút"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-clock-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "1 giờ có bao nhiêu phút?",
+        "lang": "vi"
+      },
+      "hint": "Kim dài đi một vòng.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} phút"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["60"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-clock-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Tháng nào có 30 ngày?",
+        "lang": "vi"
+      },
+      "hint": "Đếm trên mu bàn tay.",
+      "data": {
+        "options": [
+          {
+            "id": "o3",
+            "text": "Tháng Năm"
+          },
+          {
+            "id": "o2",
+            "text": "Tháng Ba"
+          },
+          {
+            "id": "o1",
+            "text": "Tháng Một"
+          },
+          {
+            "id": "o0",
+            "text": "Tháng Tư"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-clock-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Một năm có bao nhiêu tháng?",
+        "lang": "vi"
+      },
+      "hint": "Từ tháng Một đến tháng Mười hai.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} tháng"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["12"]
+        }
+      }
+    },
+    {
+      "id": "g3-math-clock-006",
+      "type": "choice",
+      "prompt": {
+        "text": "Theo lịch, ngày 10 là thứ mấy?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "table",
+        "headers": ["Hai", "Ba", "Tư", "Năm", "Sáu", "Bảy", "CN"],
+        "rows": [
+          ["1", "2", "3", "4", "5", "6", "7"],
+          ["8", "9", "10", "11", "12", "13", "14"]
+        ]
+      },
+      "hint": "Tìm số 10 rồi nhìn lên đầu cột.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Thứ Ba"
+          },
+          {
+            "id": "o0",
+            "text": "Thứ Tư"
+          },
+          {
+            "id": "o2",
+            "text": "Thứ Năm"
+          },
+          {
+            "id": "o3",
+            "text": "Thứ Hai"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

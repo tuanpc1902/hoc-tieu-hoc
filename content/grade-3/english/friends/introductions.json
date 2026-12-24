@@ -1,0 +1,183 @@
+{
+  "id": "g3-eng-introductions",
+  "title": "Giới thiệu bản thân",
+  "objective": "Hỏi và trả lời về tên, tuổi, sở thích",
+  "example": {
+    "text": "What’s your name? My name is Mai."
+  },
+  "exercises": [
+    {
+      "id": "g3-eng-introductions-001",
+      "type": "choice",
+      "prompt": {
+        "text": "What’s your name?",
+        "lang": "en"
+      },
+      "hint": "Câu hỏi về tên.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "My name is Mai."
+          },
+          {
+            "id": "o2",
+            "text": "I like football."
+          },
+          {
+            "id": "o1",
+            "text": "I’m eight."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-introductions-002",
+      "type": "choice",
+      "prompt": {
+        "text": "How old are you?",
+        "lang": "en"
+      },
+      "hint": "Câu hỏi về tuổi.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "I’m eight."
+          },
+          {
+            "id": "o1",
+            "text": "I’m fine."
+          },
+          {
+            "id": "o2",
+            "text": "I’m Mai."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-introductions-003",
+      "type": "choice",
+      "prompt": {
+        "text": "How are you?",
+        "lang": "en"
+      },
+      "hint": "Câu hỏi thăm sức khỏe.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "My name is Ben."
+          },
+          {
+            "id": "o1",
+            "text": "I’m eight."
+          },
+          {
+            "id": "o0",
+            "text": "I’m fine, thank you."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-introductions-004",
+      "type": "match",
+      "prompt": {
+        "text": "Match the question and the answer.",
+        "lang": "en"
+      },
+      "hint": "Name là tên, old là tuổi, like là thích.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "What’s your name?"
+          },
+          {
+            "id": "l1",
+            "text": "How old are you?"
+          },
+          {
+            "id": "l2",
+            "text": "What do you like?"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "text": "I’m Nam."
+          },
+          {
+            "id": "r2",
+            "text": "I like drawing."
+          },
+          {
+            "id": "r1",
+            "text": "I’m nine."
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g3-eng-introductions-005",
+      "type": "order",
+      "prompt": {
+        "text": "Put the words in order.",
+        "lang": "en"
+      },
+      "hint": "Bắt đầu bằng “My”.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "My"
+          },
+          {
+            "id": "i2",
+            "text": "is"
+          },
+          {
+            "id": "i3",
+            "text": "Lucy."
+          },
+          {
+            "id": "i1",
+            "text": "name"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2", "i3"]]
+      }
+    },
+    {
+      "id": "g3-eng-introductions-006",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Introduce yourself to someone at home.",
+        "lang": "en"
+      },
+      "data": {
+        "checklist": ["Con nói tên", "Con nói tuổi", "Con nói một điều con thích"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "g3-viet-words",
+  "title": "Từ, dấu câu và so sánh",
+  "objective": "Nhận biết từ chỉ sự vật, hoạt động, đặc điểm, dấu câu và so sánh",
+  "example": {
+    "text": "“Trăng tròn như quả bóng” so sánh trăng với quả bóng."
+  },
+  "exercises": [
+    {
+      "id": "g3-viet-words-001",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với loại từ.",
+        "lang": "vi"
+      },
+      "hint": "Hỏi: từ đó chỉ việc làm, tính chất hay đồ vật?",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "chạy"
+          },
+          {
+            "id": "l1",
+            "text": "xanh"
+          },
+          {
+            "id": "l2",
+            "text": "cây"
+          }
+        ],
+        "right": [
+          {
+            "id": "r0",
+            "text": "hoạt động"
+          },
+          {
+            "id": "r2",
+            "text": "sự vật"
+          },
+          {
+            "id": "r1",
+            "text": "đặc điểm"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g3-viet-words-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền dấu câu.",
+        "lang": "vi"
+      },
+      "hint": "Đây là câu hỏi.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["!", ".", "?"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Bạn đi đâu{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["?"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-words-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền dấu câu.",
+        "lang": "vi"
+      },
+      "hint": "Câu bộc lộ cảm xúc.",
+      "data": {
+        "input": "tiles",
+        "tiles": [".", "!", "?"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "Ôi, bông hoa đẹp quá{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["!"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-words-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Trong “Trăng tròn như quả bóng”, trăng được so sánh với:",
+        "lang": "vi"
+      },
+      "hint": "Tìm từ đứng sau “như”.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "quả bóng"
+          },
+          {
+            "id": "o1",
+            "text": "bầu trời"
+          },
+          {
+            "id": "o2",
+            "text": "ngôi sao"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-words-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Từ nào chỉ đặc điểm?",
+        "lang": "vi"
+      },
+      "hint": "Đặc điểm cho biết ai đó thế nào.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "quét nhà"
+          },
+          {
+            "id": "o0",
+            "text": "chăm chỉ"
+          },
+          {
+            "id": "o3",
+            "text": "đọc"
+          },
+          {
+            "id": "o2",
+            "text": "bàn ghế"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-words-006",
+      "type": "choice",
+      "prompt": {
+        "text": "Câu nào có hình ảnh so sánh?",
+        "lang": "vi"
+      },
+      "hint": "Tìm từ “như”.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Lá bàng đỏ như ngọn lửa."
+          },
+          {
+            "id": "o1",
+            "text": "Lá bàng rụng đầy sân."
+          },
+          {
+            "id": "o2",
+            "text": "Em nhặt lá bàng."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

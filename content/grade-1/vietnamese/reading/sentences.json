@@ -1,0 +1,178 @@
+{
+  "id": "g1-viet-sentences",
+  "title": "Đọc câu ngắn",
+  "objective": "Đọc câu và tìm chi tiết",
+  "example": {
+    "text": "Câu “Bé tưới cây” nói về việc bé làm."
+  },
+  "exercises": [
+    {
+      "id": "g1-viet-sentences-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Ai tưới cây?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Đọc",
+        "paragraphs": ["Bé tưới cây."]
+      },
+      "hint": "Đọc tiếng đầu tiên của câu.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Mẹ"
+          },
+          {
+            "id": "o0",
+            "text": "Bé"
+          },
+          {
+            "id": "o2",
+            "text": "Bà"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-sentences-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Bà làm gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Đọc",
+        "paragraphs": ["Bà kể chuyện cho bé nghe."]
+      },
+      "hint": "Đọc lại câu.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Bà nấu cơm"
+          },
+          {
+            "id": "o2",
+            "text": "Bà đi chợ"
+          },
+          {
+            "id": "o0",
+            "text": "Bà kể chuyện"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-sentences-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Con mèo nằm ở đâu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Đọc",
+        "paragraphs": ["Con mèo nằm trên ghế."]
+      },
+      "hint": "Tìm chữ sau “nằm”.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Ngoài sân"
+          },
+          {
+            "id": "o0",
+            "text": "Trên ghế"
+          },
+          {
+            "id": "o1",
+            "text": "Dưới bàn"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-sentences-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Tranh nào đúng với câu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Đọc",
+        "paragraphs": ["Nhà bé có con chó."]
+      },
+      "hint": "Đọc tên con vật trong câu.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/dog.svg",
+            "alt": "Con chó"
+          },
+          {
+            "id": "o2",
+            "image": "img/fish.svg",
+            "alt": "Con cá"
+          },
+          {
+            "id": "o1",
+            "image": "img/cat.svg",
+            "alt": "Con mèo"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-sentences-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Bé vẽ gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Đọc",
+        "paragraphs": ["Bé vẽ một bông hoa."]
+      },
+      "hint": "Tìm hai tiếng cuối câu.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Ông mặt trời"
+          },
+          {
+            "id": "o0",
+            "text": "Bông hoa"
+          },
+          {
+            "id": "o1",
+            "text": "Ngôi nhà"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

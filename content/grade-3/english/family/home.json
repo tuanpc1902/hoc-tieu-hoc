@@ -1,0 +1,222 @@
+{
+  "id": "g3-eng-home",
+  "title": "Gia đình và nhà cửa",
+  "objective": "Người thân, phòng trong nhà và vị trí đồ vật",
+  "example": {
+    "text": "The cat is in the kitchen."
+  },
+  "exercises": [
+    {
+      "id": "g3-eng-home-001",
+      "type": "order",
+      "prompt": {
+        "text": "Put the words in order.",
+        "lang": "en"
+      },
+      "hint": "Start with: The cat.",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "is"
+          },
+          {
+            "id": "i2",
+            "text": "in the kitchen."
+          },
+          {
+            "id": "i0",
+            "text": "The cat"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g3-eng-home-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Read and answer.",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "My family",
+        "paragraphs": [
+          "This is my family. My dad is a doctor. My mum is a teacher.",
+          "I have one brother. His name is Ben. He is five."
+        ]
+      },
+      "hint": "Tìm câu “His name is”.",
+      "data": {
+        "input": "text",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "His name is {blank}."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["Ben"]
+        },
+        "caseSensitive": false
+      }
+    },
+    {
+      "id": "g3-eng-home-003",
+      "type": "choice",
+      "prompt": {
+        "text": "What is mum’s job?",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "My family",
+        "paragraphs": [
+          "This is my family. My dad is a doctor. My mum is a teacher.",
+          "I have one brother. His name is Ben. He is five."
+        ]
+      },
+      "hint": "Đọc câu về “My mum”.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "A doctor"
+          },
+          {
+            "id": "o2",
+            "text": "A farmer"
+          },
+          {
+            "id": "o0",
+            "text": "A teacher"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-home-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "How old is Ben?",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "My family",
+        "paragraphs": [
+          "This is my family. My dad is a doctor. My mum is a teacher.",
+          "I have one brother. His name is Ben. He is five."
+        ]
+      },
+      "hint": "Đọc câu cuối.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["one", "five", "nine"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "He is {blank}."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["five"]
+        }
+      }
+    },
+    {
+      "id": "g3-eng-home-005",
+      "type": "match",
+      "prompt": {
+        "text": "Match the words.",
+        "lang": "en"
+      },
+      "hint": "Bed là giường.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "kitchen"
+          },
+          {
+            "id": "l1",
+            "text": "bedroom"
+          },
+          {
+            "id": "l2",
+            "text": "bathroom"
+          },
+          {
+            "id": "l3",
+            "text": "living room"
+          }
+        ],
+        "right": [
+          {
+            "id": "r2",
+            "text": "phòng tắm"
+          },
+          {
+            "id": "r3",
+            "text": "phòng khách"
+          },
+          {
+            "id": "r1",
+            "text": "phòng ngủ"
+          },
+          {
+            "id": "r0",
+            "text": "nhà bếp"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      }
+    },
+    {
+      "id": "g3-eng-home-006",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Look and complete.",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-under.svg",
+        "alt": "Quả bóng và cái bàn"
+      },
+      "hint": "Under là ở dưới.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["under", "on", "in"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "The ball is {blank} the table."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["under"]
+        }
+      }
+    }
+  ]
+}

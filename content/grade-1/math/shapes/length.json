@@ -1,0 +1,166 @@
+{
+  "id": "g1-math-length",
+  "title": "Dài, ngắn và xăng-ti-mét",
+  "objective": "So sánh độ dài và đọc số đo trên thước",
+  "example": {
+    "text": "Đầu bút ở vạch 0, cuối bút ở vạch 6: bút dài 6 cm.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/ruler-6.svg",
+      "alt": "Bút chì dài 6 cm trên thước"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-length-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Bút chì dài mấy xăng-ti-mét?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ruler-6.svg",
+        "alt": "Bút chì đặt trên thước"
+      },
+      "hint": "Nhìn vạch ở đầu nhọn.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "5 cm"
+          },
+          {
+            "id": "o0",
+            "text": "6 cm"
+          },
+          {
+            "id": "o2",
+            "text": "7 cm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-length-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Bút chì dài mấy xăng-ti-mét?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ruler-4.svg",
+        "alt": "Bút chì đặt trên thước"
+      },
+      "hint": "Nhìn vạch ở đầu nhọn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "6 cm"
+          },
+          {
+            "id": "o0",
+            "text": "4 cm"
+          },
+          {
+            "id": "o1",
+            "text": "3 cm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-length-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Bút chì dài mấy xăng-ti-mét?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ruler-8.svg",
+        "alt": "Bút chì đặt trên thước"
+      },
+      "hint": "Nhìn vạch ở đầu nhọn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "9 cm"
+          },
+          {
+            "id": "o1",
+            "text": "7 cm"
+          },
+          {
+            "id": "o0",
+            "text": "8 cm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-length-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Số đo nào dài nhất?",
+        "lang": "vi"
+      },
+      "hint": "Số lớn hơn thì dài hơn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "7 cm"
+          },
+          {
+            "id": "o1",
+            "text": "5 cm"
+          },
+          {
+            "id": "o0",
+            "text": "9 cm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-length-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Cộng như cộng số, rồi giữ cm.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["7", "8", "9"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "5 cm + 3 cm = {blank} cm"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["8"]
+        }
+      }
+    }
+  ]
+}

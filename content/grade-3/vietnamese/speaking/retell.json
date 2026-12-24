@@ -1,0 +1,179 @@
+{
+  "id": "g3-viet-retell",
+  "title": "Hiểu và kể lại chuyện",
+  "objective": "Nắm sự việc và kể lại theo thứ tự",
+  "example": {
+    "text": "Nhớ ai làm gì, việc nào trước, việc nào sau."
+  },
+  "exercises": [
+    {
+      "id": "g3-viet-retell-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Nam gieo hạt gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Cây đậu",
+        "paragraphs": [
+          "Chủ nhật, Nam gieo một hạt đậu vào chậu đất.",
+          "Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên."
+        ]
+      },
+      "hint": "Đọc câu đầu.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Hạt đậu"
+          },
+          {
+            "id": "o2",
+            "text": "Hạt ngô"
+          },
+          {
+            "id": "o1",
+            "text": "Hạt lúa"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-retell-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Ngày nào Nam cũng làm gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Cây đậu",
+        "paragraphs": [
+          "Chủ nhật, Nam gieo một hạt đậu vào chậu đất.",
+          "Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên."
+        ]
+      },
+      "hint": "Đọc đoạn thứ hai.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Đổi chậu"
+          },
+          {
+            "id": "o2",
+            "text": "Nhổ cỏ"
+          },
+          {
+            "id": "o0",
+            "text": "Tưới nước"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-retell-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Sau mấy hôm thì mầm nhú lên?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Cây đậu",
+        "paragraphs": [
+          "Chủ nhật, Nam gieo một hạt đậu vào chậu đất.",
+          "Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên."
+        ]
+      },
+      "hint": "Tìm chữ “Năm”.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} hôm"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["5"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-retell-004",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp ba sự việc.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Cây đậu",
+        "paragraphs": [
+          "Chủ nhật, Nam gieo một hạt đậu vào chậu đất.",
+          "Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên."
+        ]
+      },
+      "hint": "Đọc từ đầu truyện.",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "Nam tưới nước"
+          },
+          {
+            "id": "i2",
+            "text": "Mầm xanh nhú lên"
+          },
+          {
+            "id": "i0",
+            "text": "Nam gieo hạt"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g3-viet-retell-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Kể lại câu chuyện cây đậu cho người thân nghe.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Cây đậu",
+        "paragraphs": [
+          "Chủ nhật, Nam gieo một hạt đậu vào chậu đất.",
+          "Ngày nào Nam cũng tưới nước. Năm hôm sau, một mầm xanh nhú lên."
+        ]
+      },
+      "data": {
+        "checklist": ["Con kể đủ ba sự việc", "Con kể đúng thứ tự", "Con nói rõ ràng"]
+      }
+    },
+    {
+      "id": "g3-viet-retell-006",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Kể một việc con đã chăm sóc cây hoặc con vật.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con nói việc đó là gì", "Con nói cảm nghĩ của con"]
+      }
+    }
+  ]
+}

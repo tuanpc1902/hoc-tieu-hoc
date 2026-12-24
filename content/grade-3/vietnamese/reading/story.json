@@ -1,0 +1,236 @@
+{
+  "id": "g3-viet-story",
+  "title": "Đọc truyện",
+  "objective": "Tìm chi tiết, nhận xét nhân vật và ý chính",
+  "example": {
+    "text": "Đọc cả đoạn, rồi tìm câu có thông tin cần trả lời."
+  },
+  "exercises": [
+    {
+      "id": "g3-viet-story-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Lan nhặt được gì?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Chiếc ví",
+        "paragraphs": [
+          "Trên đường đến lớp, Lan nhặt được một chiếc ví.",
+          "Lan không mở ví ra. Em mang ví đến nhờ cô giáo tìm người đánh mất.",
+          "Buổi chiều, một bác đến nhận ví và cảm ơn Lan."
+        ]
+      },
+      "hint": "Đọc câu đầu tiên.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Một cái mũ"
+          },
+          {
+            "id": "o0",
+            "text": "Một chiếc ví"
+          },
+          {
+            "id": "o1",
+            "text": "Một quyển sách"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-story-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Chi tiết nào cho thấy Lan muốn trả lại ví?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Chiếc ví",
+        "paragraphs": [
+          "Trên đường đến lớp, Lan nhặt được một chiếc ví.",
+          "Lan không mở ví ra. Em mang ví đến nhờ cô giáo tìm người đánh mất.",
+          "Buổi chiều, một bác đến nhận ví và cảm ơn Lan."
+        ]
+      },
+      "hint": "Xem Lan làm gì với chiếc ví.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Lan nhờ cô giáo tìm người đánh mất"
+          },
+          {
+            "id": "o1",
+            "text": "Lan đi đến lớp"
+          },
+          {
+            "id": "o2",
+            "text": "Lan nhìn chiếc ví"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-story-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Lan là người thế nào?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Chiếc ví",
+        "paragraphs": [
+          "Trên đường đến lớp, Lan nhặt được một chiếc ví.",
+          "Lan không mở ví ra. Em mang ví đến nhờ cô giáo tìm người đánh mất.",
+          "Buổi chiều, một bác đến nhận ví và cảm ơn Lan."
+        ]
+      },
+      "hint": "Lan không giữ đồ của người khác.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Lười biếng"
+          },
+          {
+            "id": "o3",
+            "text": "Nóng nảy"
+          },
+          {
+            "id": "o0",
+            "text": "Thật thà"
+          },
+          {
+            "id": "o2",
+            "text": "Nhút nhát"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-story-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Ai đến nhận ví?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Chiếc ví",
+        "paragraphs": [
+          "Trên đường đến lớp, Lan nhặt được một chiếc ví.",
+          "Lan không mở ví ra. Em mang ví đến nhờ cô giáo tìm người đánh mất.",
+          "Buổi chiều, một bác đến nhận ví và cảm ơn Lan."
+        ]
+      },
+      "hint": "Đọc câu cuối.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Một bác"
+          },
+          {
+            "id": "o2",
+            "text": "Mẹ của Lan"
+          },
+          {
+            "id": "o1",
+            "text": "Một bạn nhỏ"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-story-005",
+      "type": "order",
+      "prompt": {
+        "text": "Xếp sự việc theo truyện.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Chiếc ví",
+        "paragraphs": [
+          "Trên đường đến lớp, Lan nhặt được một chiếc ví.",
+          "Lan không mở ví ra. Em mang ví đến nhờ cô giáo tìm người đánh mất.",
+          "Buổi chiều, một bác đến nhận ví và cảm ơn Lan."
+        ]
+      },
+      "hint": "Đọc lại từ đầu.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "Lan nhặt được ví"
+          },
+          {
+            "id": "i2",
+            "text": "Bác đến nhận ví"
+          },
+          {
+            "id": "i1",
+            "text": "Lan nhờ cô giáo"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2"]]
+      }
+    },
+    {
+      "id": "g3-viet-story-006",
+      "type": "choice",
+      "prompt": {
+        "text": "Tên nào hợp với truyện nhất?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Chiếc ví",
+        "paragraphs": [
+          "Trên đường đến lớp, Lan nhặt được một chiếc ví.",
+          "Lan không mở ví ra. Em mang ví đến nhờ cô giáo tìm người đánh mất.",
+          "Buổi chiều, một bác đến nhận ví và cảm ơn Lan."
+        ]
+      },
+      "hint": "Nghĩ xem truyện nói về việc gì.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Buổi học vẽ"
+          },
+          {
+            "id": "o2",
+            "text": "Chuyến đi chơi"
+          },
+          {
+            "id": "o0",
+            "text": "Trả lại của rơi"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

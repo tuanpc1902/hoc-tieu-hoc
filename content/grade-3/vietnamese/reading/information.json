@@ -1,0 +1,210 @@
+{
+  "id": "g3-viet-information",
+  "title": "Đọc thông tin",
+  "objective": "Tìm ý chính và đọc thông tin trong bài và bảng",
+  "example": {
+    "text": "Với bảng, tìm đúng hàng rồi đúng cột."
+  },
+  "exercises": [
+    {
+      "id": "g3-viet-information-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Thư viện mở cửa ngày thứ Ba lúc mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "table",
+        "headers": ["Ngày", "Mở cửa", "Đóng cửa"],
+        "rows": [
+          ["Thứ Hai", "7 giờ", "16 giờ"],
+          ["Thứ Ba", "8 giờ", "17 giờ"]
+        ]
+      },
+      "hint": "Tìm hàng Thứ Ba, cột Mở cửa.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} giờ"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["8"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-information-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Thứ Hai thư viện đóng cửa lúc mấy giờ?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "table",
+        "headers": ["Ngày", "Mở cửa", "Đóng cửa"],
+        "rows": [
+          ["Thứ Hai", "7 giờ", "16 giờ"],
+          ["Thứ Ba", "8 giờ", "17 giờ"]
+        ]
+      },
+      "hint": "Tìm hàng Thứ Hai, cột Đóng cửa.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} giờ"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["16"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-information-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Mỗi lần được mượn mấy cuốn?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Thư viện trường em",
+        "paragraphs": [
+          "Thư viện mở cửa từ thứ Hai đến thứ Sáu.",
+          "Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự."
+        ]
+      },
+      "hint": "Đọc đoạn thứ hai.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} cuốn"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["2"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-information-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Được mượn trong bao nhiêu ngày?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Thư viện trường em",
+        "paragraphs": [
+          "Thư viện mở cửa từ thứ Hai đến thứ Sáu.",
+          "Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự."
+        ]
+      },
+      "hint": "Đọc đoạn thứ hai.",
+      "data": {
+        "input": "keypad",
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank} ngày"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["7"]
+        }
+      }
+    },
+    {
+      "id": "g3-viet-information-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Khi đọc ở thư viện, em cần:",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Thư viện trường em",
+        "paragraphs": [
+          "Thư viện mở cửa từ thứ Hai đến thứ Sáu.",
+          "Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự."
+        ]
+      },
+      "hint": "Đọc câu cuối.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "chạy nhảy"
+          },
+          {
+            "id": "o1",
+            "text": "nói thật to"
+          },
+          {
+            "id": "o0",
+            "text": "giữ trật tự"
+          },
+          {
+            "id": "o3",
+            "text": "ăn quà"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-viet-information-006",
+      "type": "choice",
+      "prompt": {
+        "text": "Bài viết chủ yếu nói về:",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "passage",
+        "title": "Thư viện trường em",
+        "paragraphs": [
+          "Thư viện mở cửa từ thứ Hai đến thứ Sáu.",
+          "Học sinh được mượn mỗi lần 2 cuốn sách trong 7 ngày. Khi đọc, các em giữ trật tự."
+        ]
+      },
+      "hint": "Xem nhan đề.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Sân chơi"
+          },
+          {
+            "id": "o2",
+            "text": "Bữa ăn trưa"
+          },
+          {
+            "id": "o0",
+            "text": "Quy định của thư viện"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

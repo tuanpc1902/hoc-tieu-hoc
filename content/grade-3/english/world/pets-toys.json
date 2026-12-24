@@ -1,0 +1,203 @@
+{
+  "id": "g3-eng-pets-toys",
+  "title": "Thú cưng, đồ chơi và màu sắc",
+  "objective": "Dùng từ và câu đơn về thú cưng, đồ chơi, màu sắc",
+  "example": {
+    "text": "There are two balls."
+  },
+  "exercises": [
+    {
+      "id": "g3-eng-pets-toys-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Complete the sentence.",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/balls-2.svg",
+        "alt": "Hai quả bóng"
+      },
+      "hint": "Two là số nhiều.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["am", "is", "are"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "There {blank} two balls."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["are"]
+        }
+      }
+    },
+    {
+      "id": "g3-eng-pets-toys-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Complete the sentence.",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/kite.svg",
+        "alt": "Cái diều"
+      },
+      "hint": "Một đồ vật dùng “is”.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["am", "is", "are"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "There {blank} a kite."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["is"]
+        }
+      }
+    },
+    {
+      "id": "g3-eng-pets-toys-003",
+      "type": "choice",
+      "prompt": {
+        "text": "What colour is the sun in the picture?",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/sun.svg",
+        "alt": "Mặt trời màu vàng"
+      },
+      "hint": "Yellow là màu vàng.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Yellow"
+          },
+          {
+            "id": "o1",
+            "text": "Green"
+          },
+          {
+            "id": "o2",
+            "text": "Blue"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-pets-toys-004",
+      "type": "match",
+      "prompt": {
+        "text": "Match the word and the picture.",
+        "lang": "en"
+      },
+      "hint": "Đọc từng từ.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "dog"
+          },
+          {
+            "id": "l1",
+            "text": "cat"
+          },
+          {
+            "id": "l2",
+            "text": "bird"
+          },
+          {
+            "id": "l3",
+            "text": "fish"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/cat.svg",
+            "alt": "Con mèo"
+          },
+          {
+            "id": "r0",
+            "image": "img/dog.svg",
+            "alt": "Con chó"
+          },
+          {
+            "id": "r3",
+            "image": "img/fish.svg",
+            "alt": "Con cá"
+          },
+          {
+            "id": "r2",
+            "image": "img/bird.svg",
+            "alt": "Con chim"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      }
+    },
+    {
+      "id": "g3-eng-pets-toys-005",
+      "type": "order",
+      "prompt": {
+        "text": "Put the words in order.",
+        "lang": "en"
+      },
+      "hint": "Ai có gì?",
+      "data": {
+        "items": [
+          {
+            "id": "i1",
+            "text": "have"
+          },
+          {
+            "id": "i3",
+            "text": "car."
+          },
+          {
+            "id": "i2",
+            "text": "a red"
+          },
+          {
+            "id": "i0",
+            "text": "I"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2", "i3"]]
+      }
+    },
+    {
+      "id": "g3-eng-pets-toys-006",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Say two sentences about your favourite toy.",
+        "lang": "en"
+      },
+      "data": {
+        "checklist": ["Con nói tên đồ chơi", "Con nói màu của nó"]
+      }
+    }
+  ]
+}

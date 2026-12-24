@@ -1,0 +1,185 @@
+{
+  "id": "g1-eng-school-things",
+  "title": "Đồ dùng học tập",
+  "objective": "Nhận biết book, pencil, bag",
+  "example": {
+    "text": "This is a book: đây là quyển sách.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/book.svg",
+      "alt": "Quyển sách"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-school-things-001",
+      "type": "choice",
+      "prompt": {
+        "text": "book",
+        "lang": "en"
+      },
+      "hint": "Book là quyển sách.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/pencil.svg",
+            "alt": "Bút chì"
+          },
+          {
+            "id": "o0",
+            "image": "img/book.svg",
+            "alt": "Quyển sách"
+          },
+          {
+            "id": "o2",
+            "image": "img/bag.svg",
+            "alt": "Cặp sách"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-school-things-002",
+      "type": "choice",
+      "prompt": {
+        "text": "pencil",
+        "lang": "en"
+      },
+      "hint": "Pencil là bút chì.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/pencil.svg",
+            "alt": "Bút chì"
+          },
+          {
+            "id": "o2",
+            "image": "img/ball.svg",
+            "alt": "Quả bóng"
+          },
+          {
+            "id": "o1",
+            "image": "img/book.svg",
+            "alt": "Quyển sách"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-school-things-003",
+      "type": "choice",
+      "prompt": {
+        "text": "bag",
+        "lang": "en"
+      },
+      "hint": "Bag là cái cặp.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/kite.svg",
+            "alt": "Cái diều"
+          },
+          {
+            "id": "o0",
+            "image": "img/bag.svg",
+            "alt": "Cặp sách"
+          },
+          {
+            "id": "o2",
+            "image": "img/book.svg",
+            "alt": "Quyển sách"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-school-things-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với hình.",
+        "lang": "vi"
+      },
+      "hint": "Đọc từng từ.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "book"
+          },
+          {
+            "id": "l1",
+            "text": "pencil"
+          },
+          {
+            "id": "l2",
+            "text": "bag"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/pencil.svg",
+            "alt": "Bút chì"
+          },
+          {
+            "id": "r2",
+            "image": "img/bag.svg",
+            "alt": "Cặp sách"
+          },
+          {
+            "id": "r0",
+            "image": "img/book.svg",
+            "alt": "Quyển sách"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-school-things-005",
+      "type": "choice",
+      "prompt": {
+        "text": "“Open your book.” nghĩa là gì?",
+        "lang": "vi"
+      },
+      "hint": "Open là mở.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Mở sách ra"
+          },
+          {
+            "id": "o2",
+            "text": "Đứng lên"
+          },
+          {
+            "id": "o1",
+            "text": "Gấp sách lại"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "g1-eng-family-words",
+  "title": "Người thân",
+  "objective": "Nhận biết từ chỉ người thân",
+  "example": {
+    "text": "Mum là mẹ, dad là bố."
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-family-words-001",
+      "type": "choice",
+      "prompt": {
+        "text": "“mum” là ai?",
+        "lang": "vi"
+      },
+      "hint": "Mum gần giống “má”.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Mẹ"
+          },
+          {
+            "id": "o1",
+            "text": "Bố"
+          },
+          {
+            "id": "o2",
+            "text": "Bà"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-family-words-002",
+      "type": "choice",
+      "prompt": {
+        "text": "“dad” là ai?",
+        "lang": "vi"
+      },
+      "hint": "Dad là người bố.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "Bố"
+          },
+          {
+            "id": "o1",
+            "text": "Mẹ"
+          },
+          {
+            "id": "o2",
+            "text": "Ông"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-family-words-003",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với nghĩa.",
+        "lang": "vi"
+      },
+      "hint": "Đọc to từng từ.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "mum"
+          },
+          {
+            "id": "l1",
+            "text": "dad"
+          },
+          {
+            "id": "l2",
+            "text": "baby"
+          }
+        ],
+        "right": [
+          {
+            "id": "r2",
+            "text": "em bé"
+          },
+          {
+            "id": "r1",
+            "text": "bố"
+          },
+          {
+            "id": "r0",
+            "text": "mẹ"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-family-words-004",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với nghĩa.",
+        "lang": "vi"
+      },
+      "hint": "Grandma là bà.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "grandma"
+          },
+          {
+            "id": "l1",
+            "text": "grandpa"
+          },
+          {
+            "id": "l2",
+            "text": "sister"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "text": "ông"
+          },
+          {
+            "id": "r2",
+            "text": "chị, em gái"
+          },
+          {
+            "id": "r0",
+            "text": "bà"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    },
+    {
+      "id": "g1-eng-family-words-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Con nói về mẹ thế nào?",
+        "lang": "vi"
+      },
+      "hint": "Mẹ là mum.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "This is my dad."
+          },
+          {
+            "id": "o2",
+            "text": "This is a book."
+          },
+          {
+            "id": "o0",
+            "text": "This is my mum."
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

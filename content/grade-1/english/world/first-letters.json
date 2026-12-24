@@ -1,0 +1,159 @@
+{
+  "id": "g1-eng-first-letters",
+  "title": "Chữ cái trong từ",
+  "objective": "Nhận diện và chép chữ cái trong từ quen",
+  "example": {
+    "text": "“cat” bắt đầu bằng chữ c.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/cat.svg",
+      "alt": "Con mèo"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-first-letters-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn chữ còn thiếu.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/cat.svg",
+        "alt": "Con mèo"
+      },
+      "hint": "Con mèo: cat.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["d", "b", "c"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}at"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["c"]
+        }
+      }
+    },
+    {
+      "id": "g1-eng-first-letters-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn chữ còn thiếu.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/dog.svg",
+        "alt": "Con chó"
+      },
+      "hint": "Con chó: dog.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["d", "b", "c"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}og"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["d"]
+        }
+      }
+    },
+    {
+      "id": "g1-eng-first-letters-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn chữ còn thiếu.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ball.svg",
+        "alt": "Quả bóng"
+      },
+      "hint": "Quả bóng: ball.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["p", "b", "d"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}all"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["b"]
+        }
+      }
+    },
+    {
+      "id": "g1-eng-first-letters-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Chọn chữ còn thiếu.",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/sun.svg",
+        "alt": "Mặt trời"
+      },
+      "hint": "Mặt trời: sun.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["t", "n", "m"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "su{blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["n"]
+        }
+      }
+    },
+    {
+      "id": "g1-eng-first-letters-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Từ nào bắt đầu bằng chữ b?",
+        "lang": "vi"
+      },
+      "hint": "Nhìn chữ đầu tiên.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "cat"
+          },
+          {
+            "id": "o2",
+            "text": "dog"
+          },
+          {
+            "id": "o0",
+            "text": "book"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

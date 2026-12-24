@@ -1,0 +1,149 @@
+{
+  "id": "g3-math-check-angle",
+  "title": "Dùng êke kiểm tra góc",
+  "objective": "Đặt êke đúng để kiểm tra góc vuông",
+  "example": {
+    "text": "Đỉnh góc vuông của êke trùng đỉnh góc cần kiểm tra."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-check-angle-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Hình nào đặt êke đúng?",
+        "lang": "vi"
+      },
+      "hint": "Đỉnh và một cạnh phải trùng nhau.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/eke-off.svg",
+            "alt": "Êke thứ hai"
+          },
+          {
+            "id": "o0",
+            "image": "img/eke-ok.svg",
+            "alt": "Êke thứ nhất"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-check-angle-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Êke dùng để kiểm tra:",
+        "lang": "vi"
+      },
+      "hint": "Êke có một góc vuông.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "nhiệt độ"
+          },
+          {
+            "id": "o1",
+            "text": "cân nặng"
+          },
+          {
+            "id": "o0",
+            "text": "góc vuông"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-check-angle-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Đỉnh góc vuông của êke cần đặt ở đâu?",
+        "lang": "vi"
+      },
+      "hint": "Đặt đỉnh trước, rồi đến cạnh.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Ngoài góc"
+          },
+          {
+            "id": "o0",
+            "text": "Trùng đỉnh của góc"
+          },
+          {
+            "id": "o1",
+            "text": "Ở giữa một cạnh"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-check-angle-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Góc nào trùng khít với góc vuông của êke?",
+        "lang": "vi"
+      },
+      "hint": "Tìm góc giống góc quyển vở.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/angle-acute.svg",
+            "alt": "Góc thứ hai"
+          },
+          {
+            "id": "o2",
+            "image": "img/angle-obtuse.svg",
+            "alt": "Góc thứ ba"
+          },
+          {
+            "id": "o0",
+            "image": "img/angle-right.svg",
+            "alt": "Góc thứ nhất"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-check-angle-005",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Dùng êke kiểm tra một góc bàn.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": [
+          "Con đặt đỉnh êke trùng đỉnh góc",
+          "Con đặt một cạnh êke dọc cạnh bàn",
+          "Con nói góc đó có vuông không"
+        ]
+      }
+    },
+    {
+      "id": "g3-math-check-angle-006",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Tìm ba đồ vật có góc vuông.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con tìm đủ ba đồ vật", "Con dùng êke kiểm tra lại"]
+      }
+    }
+  ]
+}

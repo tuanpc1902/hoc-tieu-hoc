@@ -1,0 +1,130 @@
+{
+  "id": "g1-math-measure",
+  "title": "Đo đồ vật quanh em",
+  "objective": "Dùng thước đo một vật nhỏ",
+  "example": {
+    "text": "Đặt đầu vật đúng vạch 0 rồi đọc số ở đầu kia.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/ruler-6.svg",
+      "alt": "Cách đặt thước"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-measure-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Đo đúng thì đầu vật đặt ở vạch nào?",
+        "lang": "vi"
+      },
+      "hint": "Bắt đầu đo từ số 0.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Vạch 5"
+          },
+          {
+            "id": "o0",
+            "text": "Vạch 0"
+          },
+          {
+            "id": "o1",
+            "text": "Vạch 1"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-measure-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Bút đặt từ vạch 0 đến vạch 4. Bút dài bao nhiêu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/ruler-4.svg",
+        "alt": "Bút chì trên thước"
+      },
+      "hint": "Đọc số ở đầu bên phải.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "4 cm"
+          },
+          {
+            "id": "o2",
+            "text": "3 cm"
+          },
+          {
+            "id": "o1",
+            "text": "5 cm"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-measure-003",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Dùng thước đo một cây bút ở nhà.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": [
+          "Con đặt đầu bút ở vạch 0",
+          "Con đọc số ở đầu kia",
+          "Con nói số đo có chữ xăng-ti-mét"
+        ]
+      }
+    },
+    {
+      "id": "g1-math-measure-004",
+      "type": "self-practice",
+      "prompt": {
+        "text": "Đo chiều dài một quyển vở nhỏ.",
+        "lang": "vi"
+      },
+      "data": {
+        "checklist": ["Con đặt thước thẳng theo mép vở", "Con đọc số đo"]
+      }
+    },
+    {
+      "id": "g1-math-measure-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Đơn vị nào dùng để ghi số đo trên thước này?",
+        "lang": "vi"
+      },
+      "hint": "Thước đo độ dài.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "cm"
+          },
+          {
+            "id": "o1",
+            "text": "giờ"
+          },
+          {
+            "id": "o2",
+            "text": "đồng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

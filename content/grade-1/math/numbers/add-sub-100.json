@@ -1,0 +1,138 @@
+{
+  "id": "g1-math-add-sub-100",
+  "title": "Cộng, trừ trong 100",
+  "objective": "Cộng, trừ không nhớ trong phạm vi 100",
+  "example": {
+    "text": "32 + 15: cộng đơn vị rồi cộng chục, được 47."
+  },
+  "exercises": [
+    {
+      "id": "g1-math-add-sub-100-001",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Cộng đơn vị trước, rồi cộng chục.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["46", "47", "57"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "32 + 15 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["47"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-add-sub-100-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Trừ đơn vị trước, rồi trừ chục.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["35", "55", "45"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "68 - 23 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["45"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-add-sub-100-003",
+      "type": "choice",
+      "prompt": {
+        "text": "40 + 30 bằng bao nhiêu?",
+        "lang": "vi"
+      },
+      "hint": "4 chục thêm 3 chục.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "60"
+          },
+          {
+            "id": "o2",
+            "text": "80"
+          },
+          {
+            "id": "o0",
+            "text": "70"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-add-sub-100-004",
+      "type": "choice",
+      "prompt": {
+        "text": "90 - 50 bằng bao nhiêu?",
+        "lang": "vi"
+      },
+      "hint": "9 chục bớt 5 chục.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "30"
+          },
+          {
+            "id": "o2",
+            "text": "50"
+          },
+          {
+            "id": "o0",
+            "text": "40"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-add-sub-100-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính lần lượt từ trái sang phải.",
+        "lang": "vi"
+      },
+      "hint": "8 trừ 2 trước, rồi cộng 1.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["5", "7", "6"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "8 - 2 + 1 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["7"]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "g3-eng-letters-words",
+  "title": "Chữ cái và từ quen thuộc",
+  "objective": "Nhận diện chữ cái đầu và dùng từ trong ngữ cảnh",
+  "example": {
+    "text": "Book begins with b."
+  },
+  "exercises": [
+    {
+      "id": "g3-eng-letters-words-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Which word begins with “b”?",
+        "lang": "en"
+      },
+      "hint": "Nhìn chữ cái đầu.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "dog"
+          },
+          {
+            "id": "o0",
+            "text": "book"
+          },
+          {
+            "id": "o1",
+            "text": "cat"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-letters-words-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Which word begins with “s”?",
+        "lang": "en"
+      },
+      "hint": "Nhìn chữ cái đầu.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "tree"
+          },
+          {
+            "id": "o0",
+            "text": "sun"
+          },
+          {
+            "id": "o1",
+            "text": "moon"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-letters-words-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Complete the word.",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/house.svg",
+        "alt": "Ngôi nhà"
+      },
+      "hint": "Ngôi nhà: house.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["l", "h", "m"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "{blank}ouse"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["h"]
+        }
+      }
+    },
+    {
+      "id": "g3-eng-letters-words-004",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Complete the word.",
+        "lang": "en"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/tree.svg",
+        "alt": "Cái cây"
+      },
+      "hint": "Cái cây: tree.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["l", "r", "h"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "t{blank}ee"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["r"]
+        }
+      }
+    },
+    {
+      "id": "g3-eng-letters-words-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Which one is a flower?",
+        "lang": "en"
+      },
+      "hint": "Flower là hoa.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/flower.svg",
+            "alt": "Bông hoa"
+          },
+          {
+            "id": "o1",
+            "image": "img/car.svg",
+            "alt": "Ô tô"
+          },
+          {
+            "id": "o2",
+            "image": "img/house.svg",
+            "alt": "Ngôi nhà"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-letters-words-006",
+      "type": "choice",
+      "prompt": {
+        "text": "I read a ___.",
+        "lang": "en"
+      },
+      "hint": "Read là đọc.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "book"
+          },
+          {
+            "id": "o2",
+            "text": "ball"
+          },
+          {
+            "id": "o1",
+            "text": "car"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

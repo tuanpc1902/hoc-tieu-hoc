@@ -1,5 +1,13 @@
 {
   "id": "g1-math-numbers",
   "title": "Số và phép tính",
-  "lessons": ["count-to-5", "count-to-10"]
+  "lessons": [
+    "count-to-5",
+    "count-to-10",
+    "count-to-20",
+    "tens-units",
+    "compare",
+    "add-sub-10",
+    "add-sub-100"
+  ]
 }

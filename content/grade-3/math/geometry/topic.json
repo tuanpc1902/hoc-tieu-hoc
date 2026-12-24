@@ -1,0 +1,5 @@
+{
+  "id": "g3-math-geometry",
+  "title": "Hình học và đo lường",
+  "lessons": ["angles-shapes", "perimeter-area", "units", "clock", "money"]
+}

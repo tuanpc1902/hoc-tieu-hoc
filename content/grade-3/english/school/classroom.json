@@ -1,0 +1,208 @@
+{
+  "id": "g3-eng-classroom",
+  "title": "Lớp học của em",
+  "objective": "Đồ dùng, phòng học và chỉ dẫn quen thuộc",
+  "example": {
+    "text": "These are my pencils: đây là những cây bút chì của tôi."
+  },
+  "exercises": [
+    {
+      "id": "g3-eng-classroom-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Which one is a book?",
+        "lang": "en"
+      },
+      "hint": "Book là sách.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/book.svg",
+            "alt": "Quyển sách"
+          },
+          {
+            "id": "o1",
+            "image": "img/bag.svg",
+            "alt": "Cặp sách"
+          },
+          {
+            "id": "o2",
+            "image": "img/pencil.svg",
+            "alt": "Bút chì"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-classroom-002",
+      "type": "choice",
+      "prompt": {
+        "text": "“Stand up, please.” nghĩa là gì?",
+        "lang": "en"
+      },
+      "hint": "Stand là đứng.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Mời ngồi xuống"
+          },
+          {
+            "id": "o2",
+            "text": "Mời mở sách"
+          },
+          {
+            "id": "o0",
+            "text": "Mời đứng lên"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-classroom-003",
+      "type": "choice",
+      "prompt": {
+        "text": "“Sit down, please.” nghĩa là gì?",
+        "lang": "en"
+      },
+      "hint": "Sit là ngồi.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Mời im lặng"
+          },
+          {
+            "id": "o1",
+            "text": "Mời đứng lên"
+          },
+          {
+            "id": "o0",
+            "text": "Mời ngồi xuống"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-eng-classroom-004",
+      "type": "match",
+      "prompt": {
+        "text": "Match the words.",
+        "lang": "en"
+      },
+      "hint": "Play là chơi.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "library"
+          },
+          {
+            "id": "l1",
+            "text": "classroom"
+          },
+          {
+            "id": "l2",
+            "text": "playground"
+          },
+          {
+            "id": "l3",
+            "text": "computer room"
+          }
+        ],
+        "right": [
+          {
+            "id": "r3",
+            "text": "phòng máy tính"
+          },
+          {
+            "id": "r1",
+            "text": "lớp học"
+          },
+          {
+            "id": "r2",
+            "text": "sân chơi"
+          },
+          {
+            "id": "r0",
+            "text": "thư viện"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      }
+    },
+    {
+      "id": "g3-eng-classroom-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Complete the sentence.",
+        "lang": "en"
+      },
+      "hint": "Pencils là số nhiều.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["is", "are", "am"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "These {blank} my pencils."
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["are"]
+        }
+      }
+    },
+    {
+      "id": "g3-eng-classroom-006",
+      "type": "order",
+      "prompt": {
+        "text": "Put the words in order.",
+        "lang": "en"
+      },
+      "hint": "Câu xin phép bắt đầu bằng “May”.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "May"
+          },
+          {
+            "id": "i3",
+            "text": "out?"
+          },
+          {
+            "id": "i1",
+            "text": "I"
+          },
+          {
+            "id": "i2",
+            "text": "go"
+          }
+        ]
+      },
+      "answer": {
+        "orders": [["i0", "i1", "i2", "i3"]]
+      }
+    }
+  ]
+}

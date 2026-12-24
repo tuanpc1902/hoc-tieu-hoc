@@ -1,0 +1,174 @@
+{
+  "id": "g1-math-position",
+  "title": "Vị trí",
+  "objective": "Nhận biết trên, dưới, trái, phải, ở giữa",
+  "example": {
+    "text": "Quả bóng này ở dưới cái bàn.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/pos-under.svg",
+      "alt": "Quả bóng dưới bàn"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-position-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng ở đâu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-under.svg",
+        "alt": "Cái bàn và quả bóng"
+      },
+      "hint": "Nhìn xem bóng cao hay thấp hơn mặt bàn.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Bên trái bàn"
+          },
+          {
+            "id": "o1",
+            "text": "Ở trên bàn"
+          },
+          {
+            "id": "o0",
+            "text": "Ở dưới bàn"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-position-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng ở đâu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-above.svg",
+        "alt": "Cái bàn và quả bóng"
+      },
+      "hint": "Nhìn mặt bàn.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Ở dưới bàn"
+          },
+          {
+            "id": "o2",
+            "text": "Bên phải bàn"
+          },
+          {
+            "id": "o0",
+            "text": "Ở trên bàn"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-position-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng ở bên nào cái bàn?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-left.svg",
+        "alt": "Cái bàn và quả bóng"
+      },
+      "hint": "Tay con viết bài thường là tay phải.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "Bên phải"
+          },
+          {
+            "id": "o0",
+            "text": "Bên trái"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-position-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Quả bóng ở đâu?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "image",
+        "src": "img/pos-between.svg",
+        "alt": "Hai cái hộp và quả bóng"
+      },
+      "hint": "Mỗi bên có một cái hộp.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "Ở trong hộp"
+          },
+          {
+            "id": "o1",
+            "text": "Ở trên hộp"
+          },
+          {
+            "id": "o0",
+            "text": "Ở giữa hai hộp"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-position-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Chọn hình quả bóng ở bên phải bàn.",
+        "lang": "vi"
+      },
+      "hint": "Bên phải là phía tay phải của con.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "image": "img/pos-right.svg",
+            "alt": "Hình thứ nhất"
+          },
+          {
+            "id": "o2",
+            "image": "img/pos-under.svg",
+            "alt": "Hình thứ ba"
+          },
+          {
+            "id": "o1",
+            "image": "img/pos-left.svg",
+            "alt": "Hình thứ hai"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "g3-math-chance",
+  "title": "Khả năng xảy ra",
+  "objective": "Mô tả khả năng của một lần thử",
+  "example": {
+    "text": "Túi chỉ có bóng đỏ thì chắc chắn lấy được bóng đỏ."
+  },
+  "exercises": [
+    {
+      "id": "g3-math-chance-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Túi chỉ có bóng đỏ. Lấy được bóng đỏ là:",
+        "lang": "vi"
+      },
+      "hint": "Trong túi không có màu khác.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "có thể"
+          },
+          {
+            "id": "o0",
+            "text": "chắc chắn"
+          },
+          {
+            "id": "o2",
+            "text": "không thể"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-chance-002",
+      "type": "choice",
+      "prompt": {
+        "text": "Túi chỉ có bóng đỏ. Lấy được bóng xanh là:",
+        "lang": "vi"
+      },
+      "hint": "Trong túi không có bóng xanh.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "có thể"
+          },
+          {
+            "id": "o1",
+            "text": "chắc chắn"
+          },
+          {
+            "id": "o0",
+            "text": "không thể"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-chance-003",
+      "type": "choice",
+      "prompt": {
+        "text": "Túi có bóng đỏ và bóng xanh. Lấy được bóng đỏ là:",
+        "lang": "vi"
+      },
+      "hint": "Còn có bóng màu khác.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "chắc chắn"
+          },
+          {
+            "id": "o2",
+            "text": "không thể"
+          },
+          {
+            "id": "o0",
+            "text": "có thể"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-chance-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Tung một đồng xu. Kết quả có thể là:",
+        "lang": "vi"
+      },
+      "hint": "Đồng xu có hai mặt.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "chỉ ngửa"
+          },
+          {
+            "id": "o1",
+            "text": "chỉ sấp"
+          },
+          {
+            "id": "o0",
+            "text": "sấp hoặc ngửa"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-chance-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Gieo một con xúc xắc thường. Ra số 7 là:",
+        "lang": "vi"
+      },
+      "hint": "Xúc xắc có các mặt từ 1 đến 6.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "không thể"
+          },
+          {
+            "id": "o1",
+            "text": "có thể"
+          },
+          {
+            "id": "o2",
+            "text": "chắc chắn"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g3-math-chance-006",
+      "type": "choice",
+      "prompt": {
+        "text": "Sau thứ Hai là thứ Ba. Điều này:",
+        "lang": "vi"
+      },
+      "hint": "Thứ tự các ngày không đổi.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "text": "không thể"
+          },
+          {
+            "id": "o1",
+            "text": "có thể"
+          },
+          {
+            "id": "o0",
+            "text": "chắc chắn"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

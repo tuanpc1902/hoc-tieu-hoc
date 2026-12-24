@@ -1,0 +1,189 @@
+{
+  "id": "g1-viet-rhymes",
+  "title": "Ghép âm và vần",
+  "objective": "Ghép âm đầu với vần thành tiếng",
+  "example": {
+    "text": "b đứng trước an thành ban."
+  },
+  "exercises": [
+    {
+      "id": "g1-viet-rhymes-001",
+      "type": "drag-drop",
+      "prompt": {
+        "text": "Ghép thành tiếng “ban”.",
+        "lang": "vi"
+      },
+      "hint": "Âm đầu đứng trước, vần đứng sau.",
+      "data": {
+        "items": [
+          {
+            "id": "x0",
+            "text": "d"
+          },
+          {
+            "id": "i1",
+            "text": "an"
+          },
+          {
+            "id": "i0",
+            "text": "b"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t0",
+            "label": "Âm đầu"
+          },
+          {
+            "id": "t1",
+            "label": "Vần"
+          }
+        ]
+      },
+      "answer": {
+        "placements": {
+          "t0": ["i0"],
+          "t1": ["i1"]
+        }
+      }
+    },
+    {
+      "id": "g1-viet-rhymes-002",
+      "type": "drag-drop",
+      "prompt": {
+        "text": "Ghép thành tiếng “mẹ”.",
+        "lang": "vi"
+      },
+      "hint": "Âm đầu đứng trước.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "m"
+          },
+          {
+            "id": "x0",
+            "text": "n"
+          },
+          {
+            "id": "i1",
+            "text": "ẹ"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t0",
+            "label": "Âm đầu"
+          },
+          {
+            "id": "t1",
+            "label": "Vần và dấu"
+          }
+        ]
+      },
+      "answer": {
+        "placements": {
+          "t0": ["i0"],
+          "t1": ["i1"]
+        }
+      }
+    },
+    {
+      "id": "g1-viet-rhymes-003",
+      "type": "drag-drop",
+      "prompt": {
+        "text": "Ghép thành tiếng “cá”.",
+        "lang": "vi"
+      },
+      "hint": "Âm đầu đứng trước.",
+      "data": {
+        "items": [
+          {
+            "id": "i0",
+            "text": "c"
+          },
+          {
+            "id": "i1",
+            "text": "á"
+          },
+          {
+            "id": "x0",
+            "text": "ch"
+          }
+        ],
+        "targets": [
+          {
+            "id": "t0",
+            "label": "Âm đầu"
+          },
+          {
+            "id": "t1",
+            "label": "Vần và dấu"
+          }
+        ]
+      },
+      "answer": {
+        "placements": {
+          "t0": ["i0"],
+          "t1": ["i1"]
+        }
+      }
+    },
+    {
+      "id": "g1-viet-rhymes-004",
+      "type": "choice",
+      "prompt": {
+        "text": "b + a thành tiếng nào?",
+        "lang": "vi"
+      },
+      "hint": "Đọc to từng âm rồi chọn lại nhé.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "ba"
+          },
+          {
+            "id": "o1",
+            "text": "ab"
+          },
+          {
+            "id": "o2",
+            "text": "da"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-viet-rhymes-005",
+      "type": "choice",
+      "prompt": {
+        "text": "Tiếng nào có vần “an”?",
+        "lang": "vi"
+      },
+      "hint": "Vần an kết thúc bằng n.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "lam"
+          },
+          {
+            "id": "o2",
+            "text": "la"
+          },
+          {
+            "id": "o0",
+            "text": "lan"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    }
+  ]
+}

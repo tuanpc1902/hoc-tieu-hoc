@@ -1,0 +1,150 @@
+{
+  "id": "g1-math-add-sub-10",
+  "title": "Cộng, trừ trong 10",
+  "objective": "Thêm, bớt bằng tranh và tính trong phạm vi 10",
+  "example": {
+    "text": "Có 3 quả, thêm 2 quả là 5 quả: 3 + 2 = 5.",
+    "stimulus": {
+      "kind": "objects",
+      "object": "orange",
+      "count": 5,
+      "alt": "Năm quả cam"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-math-add-sub-10-001",
+      "type": "choice",
+      "prompt": {
+        "text": "Có 3 con chim, thêm 2 con. Phép tính nào đúng?",
+        "lang": "vi"
+      },
+      "hint": "Thêm vào thì làm phép cộng.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "text": "3 - 2 = 1"
+          },
+          {
+            "id": "o2",
+            "text": "3 + 2 = 6"
+          },
+          {
+            "id": "o0",
+            "text": "3 + 2 = 5"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-add-sub-10-002",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Đếm thêm 3 bắt đầu từ 4.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["7", "8", "6"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "4 + 3 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["7"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-add-sub-10-003",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Tính.",
+        "lang": "vi"
+      },
+      "hint": "Bớt đi 4 từ 9.",
+      "data": {
+        "input": "tiles",
+        "tiles": ["4", "5", "6"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "9 - 4 = {blank}"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["5"]
+        }
+      }
+    },
+    {
+      "id": "g1-math-add-sub-10-004",
+      "type": "choice",
+      "prompt": {
+        "text": "Có 8 quả cam, ăn 3 quả. Còn mấy quả?",
+        "lang": "vi"
+      },
+      "stimulus": {
+        "kind": "objects",
+        "object": "orange",
+        "count": 8,
+        "alt": "Các quả cam"
+      },
+      "hint": "Che đi 3 quả rồi đếm.",
+      "data": {
+        "options": [
+          {
+            "id": "o0",
+            "text": "5"
+          },
+          {
+            "id": "o2",
+            "text": "4"
+          },
+          {
+            "id": "o1",
+            "text": "6"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-math-add-sub-10-005",
+      "type": "fill-blank",
+      "prompt": {
+        "text": "Điền số.",
+        "lang": "vi"
+      },
+      "hint": "6 cần thêm mấy để được 10?",
+      "data": {
+        "input": "tiles",
+        "tiles": ["5", "3", "4"],
+        "steps": [
+          {
+            "id": "s0",
+            "template": "6 + {blank} = 10"
+          }
+        ]
+      },
+      "answer": {
+        "blanks": {
+          "s0": ["4"]
+        }
+      }
+    }
+  ]
+}

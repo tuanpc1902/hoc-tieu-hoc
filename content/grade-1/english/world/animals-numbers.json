@@ -1,0 +1,188 @@
+{
+  "id": "g1-eng-animals-numbers",
+  "title": "Con vật và số đếm",
+  "objective": "Nhận biết số đến 5 và vài con vật",
+  "example": {
+    "text": "one, two, three: một, hai, ba.",
+    "stimulus": {
+      "kind": "image",
+      "src": "img/balls-3.svg",
+      "alt": "Ba quả bóng"
+    }
+  },
+  "exercises": [
+    {
+      "id": "g1-eng-animals-numbers-001",
+      "type": "choice",
+      "prompt": {
+        "text": "three",
+        "lang": "en"
+      },
+      "hint": "Đếm: one, two, three.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/balls-2.svg",
+            "alt": "Hai quả bóng"
+          },
+          {
+            "id": "o2",
+            "image": "img/balls-4.svg",
+            "alt": "Bốn quả bóng"
+          },
+          {
+            "id": "o0",
+            "image": "img/balls-3.svg",
+            "alt": "Ba quả bóng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-animals-numbers-002",
+      "type": "choice",
+      "prompt": {
+        "text": "five",
+        "lang": "en"
+      },
+      "hint": "Five là số năm.",
+      "data": {
+        "options": [
+          {
+            "id": "o1",
+            "image": "img/balls-3.svg",
+            "alt": "Ba quả bóng"
+          },
+          {
+            "id": "o2",
+            "image": "img/balls-4.svg",
+            "alt": "Bốn quả bóng"
+          },
+          {
+            "id": "o0",
+            "image": "img/balls-5.svg",
+            "alt": "Năm quả bóng"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-animals-numbers-003",
+      "type": "choice",
+      "prompt": {
+        "text": "cat",
+        "lang": "en"
+      },
+      "hint": "Cat là con mèo.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "image": "img/bird.svg",
+            "alt": "Con chim"
+          },
+          {
+            "id": "o1",
+            "image": "img/dog.svg",
+            "alt": "Con chó"
+          },
+          {
+            "id": "o0",
+            "image": "img/cat.svg",
+            "alt": "Con mèo"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-animals-numbers-004",
+      "type": "choice",
+      "prompt": {
+        "text": "fish",
+        "lang": "en"
+      },
+      "hint": "Fish là con cá.",
+      "data": {
+        "options": [
+          {
+            "id": "o2",
+            "image": "img/dog.svg",
+            "alt": "Con chó"
+          },
+          {
+            "id": "o0",
+            "image": "img/fish.svg",
+            "alt": "Con cá"
+          },
+          {
+            "id": "o1",
+            "image": "img/cat.svg",
+            "alt": "Con mèo"
+          }
+        ]
+      },
+      "answer": {
+        "optionId": "o0"
+      }
+    },
+    {
+      "id": "g1-eng-animals-numbers-005",
+      "type": "match",
+      "prompt": {
+        "text": "Nối từ với hình.",
+        "lang": "vi"
+      },
+      "hint": "Đọc từng từ.",
+      "data": {
+        "left": [
+          {
+            "id": "l0",
+            "text": "dog"
+          },
+          {
+            "id": "l1",
+            "text": "bird"
+          },
+          {
+            "id": "l2",
+            "text": "ball"
+          }
+        ],
+        "right": [
+          {
+            "id": "r1",
+            "image": "img/bird.svg",
+            "alt": "Con chim"
+          },
+          {
+            "id": "r0",
+            "image": "img/dog.svg",
+            "alt": "Con chó"
+          },
+          {
+            "id": "r2",
+            "image": "img/ball.svg",
+            "alt": "Quả bóng"
+          }
+        ]
+      },
+      "answer": {
+        "pairs": [
+          ["l0", "r0"],
+          ["l1", "r1"],
+          ["l2", "r2"]
+        ]
+      }
+    }
+  ]
+}
