@@ -8,7 +8,7 @@ import { answerExercise, skipExercise } from "@/lib/learn/service";
 import { chooseProfile, student } from "@/lib/session";
 
 const id = z.string().min(1).max(100);
-const target = z.object({ lessonId: id, exerciseId: id });
+const target = z.object({ childId: id, lessonId: id, exerciseId: id });
 const response: z.ZodType<Response> = z.union([
   z.strictObject({ optionId: id }),
   z.strictObject({ placements: z.record(id, z.array(id).max(20)) }),
@@ -23,19 +23,21 @@ export async function selectProfile(form: FormData) {
   redirect("/learn");
 }
 
-async function deps() {
+async function deps(expected: string) {
   const { child, curriculum } = await student();
+  // Another tab may have switched profiles since this screen was opened.
+  if (child.id !== expected) throw new Error("Profile changed");
   return { childId: child.id, deps: { db, curriculum, now: () => new Date() } };
 }
 
 export async function submitAnswer(input: unknown) {
   const parsed = target.extend({ response }).parse(input);
-  const { childId, deps: d } = await deps();
+  const { childId, deps: d } = await deps(parsed.childId);
   return answerExercise(d, childId, parsed);
 }
 
 export async function skipQuestion(input: unknown) {
   const parsed = target.parse(input);
-  const { childId, deps: d } = await deps();
+  const { childId, deps: d } = await deps(parsed.childId);
   return skipExercise(d, childId, parsed);
 }

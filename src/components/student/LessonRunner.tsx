@@ -9,6 +9,7 @@ import type { PublicExercise } from "@/lib/exercise/public";
 import type { Completion } from "@/lib/learn/service";
 
 type Props = {
+  childId: string;
   lessonId: string;
   exercises: PublicExercise[];
   start: number;
@@ -17,12 +18,21 @@ type Props = {
   exitHref: string;
 };
 
-export function LessonRunner({ lessonId, exercises, start, grade, autoSpeak, exitHref }: Props) {
+export function LessonRunner({
+  childId,
+  lessonId,
+  exercises,
+  start,
+  grade,
+  autoSpeak,
+  exitHref,
+}: Props) {
   const router = useRouter();
   const [index, setIndex] = useState(start);
   const completion = useRef<Completion>(undefined);
+  const [failed, setFailed] = useState(false);
   const exercise = exercises[index]!;
-  const target = { lessonId, exerciseId: exercise.id };
+  const target = { childId, lessonId, exerciseId: exercise.id };
 
   async function submit(response: Response) {
     const result = await submitAnswer({ ...target, response });
@@ -31,7 +41,14 @@ export function LessonRunner({ lessonId, exercises, start, grade, autoSpeak, exi
   }
 
   async function next(outcome: Outcome) {
-    if (outcome.skipped) completion.current = (await skipQuestion(target)).completed;
+    setFailed(false);
+    if (outcome.skipped) {
+      try {
+        completion.current = (await skipQuestion(target)).completed;
+      } catch {
+        return setFailed(true);
+      }
+    }
     if (index + 1 < exercises.length) return setIndex(index + 1);
     const done = completion.current;
     const query = new URLSearchParams();
@@ -67,6 +84,9 @@ export function LessonRunner({ lessonId, exercises, start, grade, autoSpeak, exi
         submit={submit}
         onDone={next}
       />
+      <p role="alert" className="text-center">
+        {failed && "Chưa lưu được. Con bấm lại nhé."}
+      </p>
     </main>
   );
 }

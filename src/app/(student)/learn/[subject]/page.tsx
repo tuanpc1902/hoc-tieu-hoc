@@ -16,7 +16,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ subjec
 
   return (
     <main className="mx-auto max-w-3xl p-4">
-      <TopBar back="/learn" label="Quay lại trang chủ" child={child.nickname} />
+      <TopBar back="/learn" label="Quay lại trang chủ" child={child} />
       <h1 className="title">{subject.title}</h1>
       {subject.topics.map((topic) => {
         const states = lessonStates(

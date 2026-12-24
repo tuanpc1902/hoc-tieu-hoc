@@ -116,4 +116,18 @@ describe("answering a lesson", () => {
       "cannot be skipped",
     );
   });
+
+  it("finishes a lesson whose bookmark is past the end after content got shorter", async () => {
+    await db.lessonProgress.create({
+      data: { childId, lessonId: first!, status: "in-progress", nextExerciseIndex: 9 },
+    });
+    expect((await finish(first!)).completed).toEqual({ newStar: true, badge: null });
+  });
+
+  it("survives two finishes arriving together", async () => {
+    for (let i = 0; i < 4; i++) await answer(first!, i);
+    const both = await Promise.all([answer(first!, 4), answer(first!, 4)]);
+    expect(both.every((r) => r.verdict.correct)).toBe(true);
+    expect(await stars()).toBe(1);
+  });
 });

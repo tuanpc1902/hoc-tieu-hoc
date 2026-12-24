@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { Mascot } from "@/components/student/Mascot";
 import { openLesson } from "@/lib/learn/open-lesson";
 
@@ -10,7 +11,8 @@ type Props = {
 export default async function DonePage({ params, searchParams }: Props) {
   const { lessonId } = await params;
   const { star, badge } = await searchParams;
-  const { subject, next } = await openLesson(lessonId);
+  const { subject, next, completed } = await openLesson(lessonId);
+  if (!completed) redirect(`/lesson/${lessonId}`);
 
   return (
     <main className="mx-auto max-w-3xl p-4 text-center">

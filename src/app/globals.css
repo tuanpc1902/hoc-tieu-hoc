@@ -297,6 +297,10 @@ h2 {
   font-weight: 700;
 }
 
+.avatar[data-color="vietnamese"] {
+  background: var(--color-vietnamese);
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));

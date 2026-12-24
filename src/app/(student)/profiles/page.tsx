@@ -17,7 +17,9 @@ export default async function ProfilesPage() {
         <form action={selectProfile} className="cards">
           {children.map((child) => (
             <button key={child.id} className="card" name="childId" value={child.id}>
-              <span className="avatar">{child.nickname.charAt(0)}</span>
+              <span className="avatar" data-color={child.avatar}>
+                {child.nickname.charAt(0)}
+              </span>
               <strong>{child.nickname}</strong>
               <span>Lớp {child.grade}</span>
             </button>

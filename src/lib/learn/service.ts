@@ -1,5 +1,5 @@
 /** Saves what a child does. Every rule is enforced here, never trusted from the browser. */
-import type { PrismaClient } from "../../generated/prisma/client";
+import { Prisma, type PrismaClient } from "../../generated/prisma/client";
 import { findLesson, type Curriculum } from "../content/load";
 import type { Response } from "../exercise/grade";
 import { judge, type Verdict } from "../exercise/judge";
@@ -31,8 +31,11 @@ async function advance(
   state: Awaited<ReturnType<typeof open>>,
 ): Promise<Completion | undefined> {
   const { lesson, index, row } = state;
+  const saved = row?.nextExerciseIndex ?? 0;
+  // A bookmark past the end means the lesson got shorter: start again, as the screen does.
+  const bookmark = saved < lesson.exercises.length ? saved : 0;
   // Only the question the child is on moves the bookmark.
-  if (index !== (row?.nextExerciseIndex ?? 0)) return;
+  if (index !== bookmark) return;
   const finished = index + 1 === lesson.exercises.length;
   const completed = finished || row?.status === "completed";
   const data = {
@@ -48,14 +51,24 @@ async function advance(
   });
   if (!finished) return;
 
-  const star = { childId, type: "star", key: lesson.id };
-  if (await deps.db.reward.findUnique({ where: { childId_type_key: star } })) {
-    return { newStar: false, badge: null };
-  }
-  await deps.db.reward.create({ data: star });
+  const newStar = await award(deps, { childId, type: "star", key: lesson.id });
+  if (!newStar) return { newStar, badge: null };
   const badge = badgeFor(await deps.db.reward.count({ where: { childId, type: "star" } }));
-  if (badge) await deps.db.reward.create({ data: { childId, type: "badge", key: badge } });
-  return { newStar: true, badge };
+  if (badge) await award(deps, { childId, type: "badge", key: badge });
+  return { newStar, badge };
+}
+
+/** True if this call is the one that earned it, even when two arrive together. */
+async function award(deps: Deps, data: { childId: string; type: string; key: string }) {
+  try {
+    await deps.db.reward.create({ data });
+    return true;
+  } catch (error) {
+    if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === "P2002") {
+      return false;
+    }
+    throw error;
+  }
 }
 
 async function markStudied(deps: Deps, childId: string) {

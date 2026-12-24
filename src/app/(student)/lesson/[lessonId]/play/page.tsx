@@ -4,11 +4,12 @@ import { openLesson } from "@/lib/learn/open-lesson";
 
 export default async function PlayPage({ params }: { params: Promise<{ lessonId: string }> }) {
   const { lessonId } = await params;
-  const { curriculum, subject, lesson, start } = await openLesson(lessonId);
+  const { child, curriculum, subject, lesson, start } = await openLesson(lessonId);
 
   return (
     <LessonRunner
       key={lesson.id}
+      childId={child.id}
       lessonId={lesson.id}
       exercises={lesson.exercises.map(toPublic)}
       start={start < lesson.exercises.length ? start : 0}

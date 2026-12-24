@@ -9,7 +9,7 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
 
   return (
     <main className="mx-auto max-w-3xl p-4">
-      <TopBar back={`/learn/${subject.slug}`} label="Quay lại bản đồ" child={child.nickname} />
+      <TopBar back={`/learn/${subject.slug}`} label="Quay lại bản đồ" child={child} />
       <h1 className="title">{lesson.title}</h1>
       <ExampleCard
         text={lesson.example?.text ?? lesson.objective}

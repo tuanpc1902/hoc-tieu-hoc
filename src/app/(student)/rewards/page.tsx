@@ -18,7 +18,7 @@ export default async function RewardsPage() {
 
   return (
     <main className="mx-auto max-w-3xl p-4 text-center">
-      <TopBar back="/learn" label="Quay lại trang chủ" child={child.nickname} />
+      <TopBar back="/learn" label="Quay lại trang chủ" child={child} />
       <h1 className="title">Phiếu bé ngoan</h1>
       <section className="exercise">
         {stars === 0 ? (

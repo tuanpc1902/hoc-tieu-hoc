@@ -14,7 +14,7 @@ export default async function LearnPage() {
 
   return (
     <main className="mx-auto max-w-3xl p-4">
-      <TopBar back="/profiles" label="Quay lại chọn hồ sơ" child={child.nickname} />
+      <TopBar back="/profiles" label="Quay lại chọn hồ sơ" child={child} />
       <h1 className="title">Chào {child.nickname}!</h1>
       {resume && (
         <Link className="card resume" href={`/lesson/${resume.lesson.id}/play`}>

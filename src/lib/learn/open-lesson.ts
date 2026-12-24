@@ -16,5 +16,6 @@ export async function openLesson(lessonId: string) {
   if (state === "locked") redirect(`/learn/${found.subject.slug}`);
   const next = found.topic.lessons[ids.indexOf(lessonId) + 1];
   const row = progress.find((p) => p.lessonId === lessonId);
-  return { child, curriculum, ...found, next, start: row?.nextExerciseIndex ?? 0 };
+  const completed = state === "done";
+  return { child, curriculum, ...found, next, completed, start: row?.nextExerciseIndex ?? 0 };
 }
