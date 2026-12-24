@@ -1,0 +1,84 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// Only user data lives here. Curriculum content stays in content/ and is referenced by id.
+// See docs/design/07-architecture.md
+
+model Parent {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  passwordHash   String
+  pinHash        String
+  pinFailures    Int       @default(0)
+  pinLockedUntil DateTime?
+  createdAt      DateTime  @default(now())
+  children       Child[]
+}
+
+model Child {
+  id           String           @id @default(cuid())
+  parentId     String
+  parent       Parent           @relation(fields: [parentId], references: [id], onDelete: Cascade)
+  nickname     String
+  grade        Int
+  avatar       String
+  dailyMinutes Int              @default(20)
+  createdAt    DateTime         @default(now())
+  progress     LessonProgress[]
+  attempts     Attempt[]
+  usage        DailyUsage[]
+  rewards      Reward[]
+
+  @@index([parentId])
+}
+
+model LessonProgress {
+  childId           String
+  child             Child     @relation(fields: [childId], references: [id], onDelete: Cascade)
+  lessonId          String
+  status            String // "in-progress" | "completed"
+  nextExerciseIndex Int       @default(0)
+  completedAt       DateTime?
+
+  @@id([childId, lessonId])
+}
+
+model Attempt {
+  id          String   @id @default(cuid())
+  childId     String
+  child       Child    @relation(fields: [childId], references: [id], onDelete: Cascade)
+  exerciseId  String
+  tryNumber   Int
+  correct     Boolean
+  needsReview Boolean  @default(false)
+  createdAt   DateTime @default(now())
+
+  @@index([childId, createdAt])
+}
+
+model DailyUsage {
+  childId       String
+  child         Child  @relation(fields: [childId], references: [id], onDelete: Cascade)
+  // Calendar day in Asia/Ho_Chi_Minh, "YYYY-MM-DD".
+  localDate     String
+  activeSeconds Int    @default(0)
+  extraMinutes  Int    @default(0)
+
+  @@id([childId, localDate])
+}
+
+model Reward {
+  childId  String
+  child    Child    @relation(fields: [childId], references: [id], onDelete: Cascade)
+  type     String // "star" | "badge"
+  key      String
+  earnedAt DateTime @default(now())
+
+  @@id([childId, type, key])
+}
