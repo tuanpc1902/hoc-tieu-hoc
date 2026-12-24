@@ -6,3 +6,5 @@ prisma/migrations
 AGENTS.md
 tsconfig.json
 .claude
+test-results
+playwright-report

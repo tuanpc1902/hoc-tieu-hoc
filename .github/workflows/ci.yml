@@ -20,6 +20,26 @@ jobs:
       - run: npm run db:deploy
       - run: npm run check
 
+  e2e:
+    runs-on: ubuntu-latest
+    env:
+      NEXT_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      # Builds the app and runs it on a throwaway database (playwright.config.ts).
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report/
+
   # Production runs on PostgreSQL: make sure the same models are valid there.
   postgres-schema:
     runs-on: ubuntu-latest
