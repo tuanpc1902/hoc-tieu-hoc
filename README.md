@@ -1,6 +1,6 @@
 # Học Tiểu học
 
-Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng), M2 (khuôn bài tập), M3 (luồng học sinh) và M4 (nội dung, chờ người duyệt: `docs/dev/content-review.md`).
+Website học Toán, Tiếng Việt, Tiếng Anh cho lớp 1 và lớp 3. Đã xong M1 (nền móng), M2 (khuôn bài tập), M3 (luồng học sinh), M4 (nội dung, chờ người duyệt: `docs/dev/content-review.md`) và M5 (phụ huynh).
 
 ## Chạy
 
@@ -22,7 +22,7 @@ npm run db:seed
 npm run dev
 ```
 
-Bản hiện tại **chưa có đăng nhập** (làm ở M5): chỉ chạy trên máy cá nhân, không đưa lên mạng.
+Trước đó thêm `AUTH_SECRET` vào `.env` (xem `.env.example`). Tài khoản demo sau khi seed: `demo@example.invalid` / `demo-password`, PIN `2580`. Chỉ dùng ở máy cá nhân.
 
 Xem thử từng dạng bài tại `/sandbox` (chỉ có khi chạy `npm run dev`).
 

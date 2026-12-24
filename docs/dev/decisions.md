@@ -67,3 +67,16 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 | Tranh là SVG đơn giản tự vẽ trong `public/media/img/`; tiền vẫn là thẻ chữ. | Chưa có tranh được duyệt. |
 | Góc, hình khối, thước, nhiệt kế dùng `image` thay vì thêm loại hình vào schema. | Không phải đổi code khi thêm hình mới. |
 | Nội dung **chưa được duyệt** (Q10). | Cần người rà kiến thức, đáp án, chính tả trước khi phát hành. |
+
+## 2026-12-24 · M5: phụ huynh
+
+| Quyết định | Lý do |
+|---|---|
+| Auth.js `5.0.0-beta.32`, chỉ email và mật khẩu, không mở route `/api/auth`. | 07 chọn Auth.js; bản 5 còn beta nên ghim đúng phiên bản. |
+| Argon2id của Node 24 thay vì thư viện ngoài. | Không thêm phụ thuộc biên dịch. Cần Node từ 24.7. |
+| Sai mật khẩu 5 lần cũng chờ 1 phút, đếm riêng với PIN. | 07 chỉ nói về PIN. |
+| Mở khóa bằng cookie ký, hết hạn sau 5 phút không thao tác; rời khỏi `/parent` là khóa. | F6. |
+| Cho thêm giờ mỗi lần 10 phút. | Thiết kế chưa chốt số phút. |
+| Hết giờ vẫn làm nốt đúng một câu (`graceExerciseId`). | Để server thực thi được "lưu sau câu đang làm". |
+| "Nên ôn" hết khi sau đó làm đúng ngay lần đầu. | Thiết kế chưa nói khi nào gỡ. |
+| Đăng ký không xác minh email, không có đổi mật khẩu hay xóa tài khoản. | Chưa có dịch vụ gửi mail. Cần bổ sung trước khi phát hành công khai. |
