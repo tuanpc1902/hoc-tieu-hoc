@@ -18,3 +18,17 @@
 ## Trạng thái
 
 Đã lập bảng skill và lưu hai prompt. M1 đang chờ bộ thiết kế hoàn chỉnh, các câu hỏi mở được chốt và xác nhận nguồn Git nếu dự án sẽ dùng một repo riêng. Chưa áp dụng các skill triển khai hoặc kiểm thử.
+
+## Cập nhật khi làm M1 (Claude Code)
+
+Bảng trên lập theo bộ skill của Codex, không có trong Claude Code. Đã đối chiếu danh sách skill đang có và dùng:
+
+| Phần việc | Skill sẽ dùng | Lý do |
+|---|---|---|
+| Logic có test (schema nội dung, chấm điểm, mở khóa, giờ học) | `mattpocock-skills:tdd` | Viết test trước, từng lát nhỏ. |
+| Giao diện | `frontend-design:frontend-design` | Giữ hướng thiết kế đã duyệt. |
+| Tự review cuối milestone | `code-review` | Tìm lỗi và hồi quy trước khi báo cáo. |
+| Viết gọn, tránh làm thừa | `andrej-karpathy-skills:karpathy-guidelines` | Thay đổi nhỏ, có tiêu chí kiểm chứng. |
+| Chạy và kiểm tra app | `run` | Mở app thật để kiểm tra. |
+| Debug | `mattpocock-skills:diagnosing-bugs` | Dùng khi gặp lỗi khó. |
+| Lập kế hoạch milestone, CI, database | Không có skill phù hợp | Theo roadmap và best practice. |
