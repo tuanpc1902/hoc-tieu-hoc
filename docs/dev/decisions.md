@@ -45,3 +45,4 @@ Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao c�
 | Lớp 1 chỉ chấm ngay khi chạm với trắc nghiệm. | Đó là khuôn một thao tác. |
 | Tranh tiền, đồ vật đếm và hình học là hình giữ chỗ. | Chưa có hình minh họa được duyệt. |
 | Ô trả tiền (chấm theo tổng) nhận nhiều thẻ; ô khác nhận một thẻ. | Theo mục 2 của 06. |
+| Hình học hiện chỉ có vuông, chữ nhật, tam giác, tròn. Góc và hình khối cần bổ sung trước M4. | Tên hình chưa vẽ được sẽ bị báo lỗi thay vì hiện ô trống. |
