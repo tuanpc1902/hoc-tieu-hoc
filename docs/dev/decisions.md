@@ -1,0 +1,22 @@
+# Quyết định kỹ thuật và các đề xuất chờ duyệt
+
+## 2026-12-24 · Đối chiếu prompt xây dựng với thiết kế nháp
+
+| Điểm cần chốt | Đề xuất | Lý do và trạng thái |
+|---|---|---|
+| Q04 · Thời gian học | Áp dụng số phút tối đa theo ngày cho từng hồ sơ. Khi hết thời lượng, lưu tiến độ sau câu đang làm và tạm dừng phiên học. | Prompt xây dựng yêu cầu giới hạn mỗi ngày. Brief nháp đề xuất mục tiêu theo buổi với lời nhắc nghỉ. Cần duyệt cách thực thi trước khi cập nhật đặc tả. |
+| Thứ tự mở khóa | Dùng thứ tự bài đã biên tập trong từng chủ đề. Khi hoàn thành một bài, mở bài kế tiếp trong chủ đề và cho phép ôn các bài đã mở. | Prompt xây dựng yêu cầu tiến độ tuần tự. Thiết kế hiện tại chưa quy định điều kiện mở khóa hoặc phạm vi áp dụng. Cần duyệt trước khi vẽ luồng và đặc tả tiến độ. |
+| Nơi triển khai Git | Dùng `/home/nex/Projects` để lưu tài liệu hiện tại. Xác nhận repo đích trước khi tạo nhánh M1. | Git chưa nhận thư mục này là một repo hoạt động. Cần biết đích để thực hiện đúng yêu cầu về nhánh và commit. |
+
+Các đề xuất trên chưa được áp dụng vào thiết kế hoặc ứng dụng.
+
+## 2026-12-24 · Thư mục dự án
+
+Dự án được chuyển sang `/home/nex/Projects/hoc-tieu-hoc` (bản sao của `docs/` và `AGENTS.md`). Làm việc trong thư mục này. Đề xuất ở dòng "Nơi triển khai Git" phía trên không còn áp dụng; việc khởi tạo repo Git vẫn chờ xác nhận.
+
+## 2026-12-24 · Người dùng duyệt mặc định đợt 1
+
+- Q01–Q06 theo mặc định trong `docs/design/09-open-questions.md`.
+- Q04: giới hạn số phút theo ngày cho từng hồ sơ (thay cho "mỗi buổi").
+- Mở khóa bài tuần tự trong từng chủ đề; bài đã mở luôn ôn lại được.
+- Còn mở: Q07–Q10, repo Git.
