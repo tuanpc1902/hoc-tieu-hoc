@@ -1,18 +1,20 @@
+import Link from "next/link";
 import { selectProfile } from "@/app/actions";
 import { Mascot } from "@/components/student/Mascot";
-import { profiles } from "@/lib/session";
+import { profiles, signedInParent } from "@/lib/session";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Ai học hôm nay?" };
 
 export default async function ProfilesPage() {
+  const signedIn = await signedInParent();
   const children = await profiles();
   return (
     <main className="mx-auto max-w-3xl p-4 text-center">
       <Mascot />
       <h1 className="title">Ai học hôm nay?</h1>
       {children.length === 0 ? (
-        <p>Chưa có hồ sơ. Phụ huynh chạy lệnh npm run db:seed để tạo hồ sơ mẫu.</p>
+        <p>{signedIn ? "Chưa có hồ sơ." : "Phụ huynh đăng nhập để tạo hồ sơ cho con."}</p>
       ) : (
         <form action={selectProfile} className="cards">
           {children.map((child) => (
@@ -26,6 +28,11 @@ export default async function ProfilesPage() {
           ))}
         </form>
       )}
+      <p>
+        <Link className="button" href={signedIn ? "/parent/unlock" : "/parent/setup"}>
+          Phụ huynh
+        </Link>
+      </p>
     </main>
   );
 }
