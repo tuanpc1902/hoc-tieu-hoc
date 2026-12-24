@@ -74,10 +74,10 @@ async function earnedSince(
   };
 }
 
-/** True if this call is the one that earned it, even when two arrive together. */
-async function award(deps: Deps, data: { childId: string; type: string; key: string }) {
+/** False when the row is already there. */
+async function created(create: Promise<unknown>) {
   try {
-    await deps.db.reward.create({ data });
+    await create;
     return true;
   } catch (error) {
     if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === "P2002") {
@@ -86,6 +86,14 @@ async function award(deps: Deps, data: { childId: string; type: string; key: str
     throw error;
   }
 }
+
+/** A resend may overlap the request it repeats. */
+const recordOnce = (deps: Deps, data: Prisma.AttemptUncheckedCreateInput) =>
+  created(deps.db.attempt.create({ data }));
+
+/** True if this call is the one that earned it, even when two arrive together. */
+const award = (deps: Deps, data: { childId: string; type: string; key: string }) =>
+  created(deps.db.reward.create({ data }));
 
 async function markStudied(deps: Deps, childId: string) {
   const key = { childId, localDate: localDate(deps.now()) };
@@ -112,14 +120,12 @@ export async function answerExercise(
   const verdict = judge(state.exercise, input.response, wrongs);
 
   if (sent < 0) {
-    await deps.db.attempt.create({
-      data: {
-        ...where,
-        requestId: input.requestId,
-        tryNumber: earlier.length + 1,
-        correct: verdict.correct,
-        needsReview: verdict.stage === "model" && wrongs === 2,
-      },
+    await recordOnce(deps, {
+      ...where,
+      requestId: input.requestId,
+      tryNumber: earlier.length + 1,
+      correct: verdict.correct,
+      needsReview: verdict.stage === "model" && wrongs === 2,
     });
   }
   await markStudied(deps, childId);

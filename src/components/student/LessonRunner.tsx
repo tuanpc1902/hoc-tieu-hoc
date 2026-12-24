@@ -35,6 +35,8 @@ export function LessonRunner({
   const completion = useRef<Completion>(undefined);
   const [notice, setNotice] = useState("");
   const sending = useRef(false);
+  // True until the latest answer or skip has reached the server.
+  const unsent = useRef(false);
   const leaving = useAbortOnLeave();
   const timeUp = useRef(false);
   useStudyClock(childId, timeUp);
@@ -42,11 +44,13 @@ export function LessonRunner({
   const target = { childId, lessonId, exerciseId: exercise.id };
 
   async function submit(response: Response, requestId: string) {
+    unsent.current = true;
     const result = await submitAnswer({ ...target, response, requestId }).catch(async (error) => {
       // The server refuses new questions once the time is used up.
       if (!isOffline(error) && (await heartbeat(childId)).timeUp) router.push("/rest");
       throw error;
     });
+    unsent.current = false;
     completion.current = result.completed;
     if (result.timeUp) timeUp.current = true;
     return result.verdict;
@@ -57,12 +61,14 @@ export function LessonRunner({
     if (outcome.skipped) {
       if (sending.current) return;
       sending.current = true;
+      unsent.current = true;
       try {
         const result = await sendWhenOnline(
           () => skipQuestion(target),
           () => setNotice("Đang chờ mạng"),
           leaving(),
         );
+        unsent.current = false;
         completion.current = result.completed;
         setNotice("");
       } catch {
@@ -83,7 +89,8 @@ export function LessonRunner({
   }
 
   function leave() {
-    if (window.confirm("Nghỉ ở đây nhé? Bài của con đã được lưu.")) router.push(exitHref);
+    const saved = unsent.current ? "Câu vừa làm chưa lưu được." : "Bài của con đã được lưu.";
+    if (window.confirm(`Nghỉ ở đây nhé? ${saved}`)) router.push(exitHref);
   }
 
   return (

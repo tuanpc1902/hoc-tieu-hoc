@@ -28,6 +28,8 @@ type Props = {
   onDone: (outcome: Outcome) => void;
 };
 
+const WAITING = "Đang chờ mạng";
+
 type Message = { kind: "correct" | "retry" | "hint" | "model"; icon: IconName; text: string };
 
 function messageFor(verdict: Verdict, type: PublicExercise["type"]): Message {
@@ -99,7 +101,12 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
   // Without its recording a spelling or listening question cannot be answered.
   function audioUnavailable() {
     setAudioFailed(true);
-    setMessage({ kind: "ask", icon: "hint", text: "Chưa phát được âm thanh." });
+    // Success and waiting messages stay: the screen depends on the first, the child on both.
+    setMessage((now) =>
+      now?.kind === "correct" || now?.text === WAITING
+        ? now
+        : { kind: "ask", icon: "hint", text: "Chưa phát được âm thanh." },
+    );
   }
 
   // Only a tap counts as a failure: browsers may block the automatic reading.
@@ -123,7 +130,7 @@ export function ExercisePlayer({ exercise, grade, autoSpeak, submit, onDone }: P
       const requestId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       const verdict = await sendWhenOnline(
         () => submit(response!, requestId),
-        () => setMessage({ kind: "ask", icon: "retry", text: "Đang chờ mạng" }),
+        () => setMessage({ kind: "ask", icon: "retry", text: WAITING }),
         leaving(),
       );
       setTries((n) => n + 1);

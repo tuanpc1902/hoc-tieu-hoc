@@ -130,6 +130,21 @@ describe("answering a lesson", () => {
     expect(await db.attempt.count()).toBe(1);
   });
 
+  it("counts it once even when the two sends overlap", async () => {
+    const exercise = lesson(first!).exercises[0]!;
+    const input = {
+      lessonId: first!,
+      exerciseId: exercise.id,
+      response: solve(exercise),
+      requestId: "r2",
+    };
+    await Promise.all([
+      answerExercise(deps(), childId, input),
+      answerExercise(deps(), childId, input),
+    ]);
+    expect(await db.attempt.count()).toBe(1);
+  });
+
   it("still reports the new star when the last answer is sent again", async () => {
     for (let i = 0; i < 4; i++) await answer(first!, i);
     const exercise = lesson(first!).exercises[4]!;
@@ -139,7 +154,6 @@ describe("answering a lesson", () => {
       response: solve(exercise),
       requestId: "last",
     };
-    now = new Date();
     await answerExercise(deps(), childId, input);
     const again = await answerExercise(deps(), childId, input);
     expect(again.completed).toEqual({ newStar: true, badge: null });

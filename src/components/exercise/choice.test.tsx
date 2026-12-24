@@ -50,6 +50,16 @@ describe("choice exercise", () => {
     expect(feedback()).toContain("Con trả lời");
   });
 
+  it("keeps the next button when the clip fails after a right answer", async () => {
+    vi.spyOn(HTMLMediaElement.prototype, "play").mockRejectedValue(new Error("no audio"));
+    const { press, feedback, button } = play(fixtures.listen);
+    await press("3");
+    await press("Kiểm tra");
+    await press("Nghe");
+    expect(feedback()).toContain("Đúng rồi");
+    expect(button("Câu tiếp")).toBeDefined();
+  });
+
   it("lets the child skip, without showing the answer, when audio fails", async () => {
     // jsdom cannot play media: stand in for a browser that fails to load the clip.
     vi.spyOn(HTMLMediaElement.prototype, "play").mockRejectedValue(new Error("no audio"));

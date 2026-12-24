@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 // The config is loaded again in every worker: keep the first folder.
-const dir = (process.env.E2E_DIR ??= mkdtempSync(join(tmpdir(), "learn-e2e-")));
+const dir = (process.env.HOC_TIEU_HOC_E2E_DIR ??= mkdtempSync(join(tmpdir(), "learn-e2e-")));
 process.env.DATABASE_URL = `file:${join(dir, "e2e.db")}`;
 
 const PORT = 3100;
